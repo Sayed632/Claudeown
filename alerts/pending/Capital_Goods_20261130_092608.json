@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-11-30T09:26:08.545615+05:30",
+  "stocks": [
+    {
+      "ticker": "ENRIN.NS",
+      "alert_price": 3340.300048828125,
+      "alert_pct_move": 7.682142128566248,
+      "alert_relative_volume": 18.523633548562582
+    },
+    {
+      "ticker": "PRAJIND.NS",
+      "alert_price": 247.1300048828125,
+      "alert_pct_move": -3.328897874805945,
+      "alert_relative_volume": 8.630193548448302
+    },
+    {
+      "ticker": "APLAPOLLO.NS",
+      "alert_price": 1561.0,
+      "alert_pct_move": 3.4117257369990064,
+      "alert_relative_volume": 7.59078127988815
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1561.699951171875,
+      "alert_pct_move": 3.9746971485935423,
+      "alert_relative_volume": 6.463464633537492
+    },
+    {
+      "ticker": "BEML.NS",
+      "alert_price": 2305.199951171875,
+      "alert_pct_move": -1.7433248702915183,
+      "alert_relative_volume": 5.903464645180864
+    },
+    {
+      "ticker": "MAHSEAMLES.NS",
+      "alert_price": 462.5,
+      "alert_pct_move": -1.9399966108114854,
+      "alert_relative_volume": 5.011718071400229
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 807.9500122070312,
+      "alert_pct_move": 2.0138904301807132,
+      "alert_relative_volume": 4.719294298067389
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2182.0,
+      "alert_pct_move": 1.7723880597014925,
+      "alert_relative_volume": 4.502190751046492
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 764.0,
+      "alert_pct_move": 1.6836394257146843,
+      "alert_relative_volume": 4.350602574941409
+    },
+    {
+      "ticker": "HAL.NS",
+      "alert_price": 5162.89990234375,
+      "alert_pct_move": 1.752067448635199,
+      "alert_relative_volume": 4.135006998411727
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 25765.0,
+      "alert_pct_move": 1.1979575805184604,
+      "alert_relative_volume": 3.9331016412134234
+    },
+    {
+      "ticker": "BDL.NS",
+      "alert_price": 1100.0,
+      "alert_pct_move": 2.088167053364269,
+      "alert_relative_volume": 3.4114921047623064
+    }
+  ]
+}
