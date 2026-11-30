@@ -1,0 +1,18 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-11-30T09:25:47.313855+05:30",
+  "stocks": [
+    {
+      "ticker": "VTL.NS",
+      "alert_price": 538.4000244140625,
+      "alert_pct_move": 2.182577238023198,
+      "alert_relative_volume": 4.372671256756981
+    },
+    {
+      "ticker": "ALOKINDS.NS",
+      "alert_price": 7.989999771118164,
+      "alert_pct_move": 1.2674259356750892,
+      "alert_relative_volume": 3.0189170741167564
+    }
+  ]
+}
