@@ -1,0 +1,42 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-11-30T09:25:57.909083+05:30",
+  "stocks": [
+    {
+      "ticker": "HAPPSTMNDS.NS",
+      "alert_price": 283.04998779296875,
+      "alert_pct_move": -2.5645480919212567,
+      "alert_relative_volume": 16.466441720062566
+    },
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4357.39990234375,
+      "alert_pct_move": 3.080045917286509,
+      "alert_relative_volume": 7.669206645523979
+    },
+    {
+      "ticker": "IKS.NS",
+      "alert_price": 1603.699951171875,
+      "alert_pct_move": 1.0714060958686271,
+      "alert_relative_volume": 4.972491480567307
+    },
+    {
+      "ticker": "AFFLE.NS",
+      "alert_price": 1671.699951171875,
+      "alert_pct_move": 1.6725459686578785,
+      "alert_relative_volume": 4.131496331406806
+    },
+    {
+      "ticker": "COFORGE.NS",
+      "alert_price": 2032.699951171875,
+      "alert_pct_move": -1.8493504987023175,
+      "alert_relative_volume": 4.047679160146435
+    },
+    {
+      "ticker": "LATENTVIEW.NS",
+      "alert_price": 198.89999389648438,
+      "alert_pct_move": 1.7651557954005974,
+      "alert_relative_volume": 3.932736600477758
+    }
+  ]
+}
