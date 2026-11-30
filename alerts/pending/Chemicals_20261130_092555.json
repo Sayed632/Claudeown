@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-11-30T09:25:55.991151+05:30",
+  "stocks": [
+    {
+      "ticker": "ALKYLAMINE.NS",
+      "alert_price": 1595.0999755859375,
+      "alert_pct_move": 6.021932574671817,
+      "alert_relative_volume": 12.512191420185983
+    },
+    {
+      "ticker": "SOLARINDS.NS",
+      "alert_price": 19833.0,
+      "alert_pct_move": 1.9691516709511567,
+      "alert_relative_volume": 4.511689332416687
+    }
+  ]
+}
