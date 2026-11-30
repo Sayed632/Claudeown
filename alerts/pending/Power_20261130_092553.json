@@ -1,0 +1,12 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-11-30T09:25:53.319023+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENSOL.NS",
+      "alert_price": 1368.699951171875,
+      "alert_pct_move": 2.3709761534685865,
+      "alert_relative_volume": 6.514786233909202
+    }
+  ]
+}
