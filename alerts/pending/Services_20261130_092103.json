@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-11-30T09:21:03.786750+05:30",
+  "stocks": [
+    {
+      "ticker": "IGIL.NS",
+      "alert_price": 444.29998779296875,
+      "alert_pct_move": 3.409750751681379,
+      "alert_relative_volume": 3.6898509932285997
+    }
+  ]
+}
