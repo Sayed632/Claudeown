@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-11-30T09:26:03.434506+05:30",
+  "stocks": [
+    {
+      "ticker": "AGARWALEYE.NS",
+      "alert_price": 603.0,
+      "alert_pct_move": 3.724094834998769,
+      "alert_relative_volume": 12.427616872374093
+    },
+    {
+      "ticker": "CONCORDBIO.NS",
+      "alert_price": 562.4000244140625,
+      "alert_pct_move": 2.366217586878442,
+      "alert_relative_volume": 8.957777108827441
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "alert_price": 2042.0,
+      "alert_pct_move": 1.2896825396825395,
+      "alert_relative_volume": 3.0630320837797647
+    }
+  ]
+}
