@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-11-30T09:21:12.302162+05:30",
+  "stocks": [
+    {
+      "ticker": "AGARWALEYE.NS",
+      "alert_price": 600.8499755859375,
+      "alert_pct_move": 3.354261773271104,
+      "alert_relative_volume": 16.478044737719458
+    },
+    {
+      "ticker": "CONCORDBIO.NS",
+      "alert_price": 562.5,
+      "alert_pct_move": 2.3844148168556565,
+      "alert_relative_volume": 11.172921287066044
+    },
+    {
+      "ticker": "GLAXO.NS",
+      "alert_price": 2829.39990234375,
+      "alert_pct_move": 2.1296564423817,
+      "alert_relative_volume": 3.536673174955163
+    }
+  ]
+}
