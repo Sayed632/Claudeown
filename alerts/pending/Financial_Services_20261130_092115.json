@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-11-30T09:21:15.294643+05:30",
+  "stocks": [
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 779.0499877929688,
+      "alert_pct_move": 1.1162275877317476,
+      "alert_relative_volume": 8.840690452952616
+    },
+    {
+      "ticker": "BAJAJHLDNG.NS",
+      "alert_price": 12080.0,
+      "alert_pct_move": 3.221396223190635,
+      "alert_relative_volume": 6.995648860159505
+    },
+    {
+      "ticker": "TATAINVEST.NS",
+      "alert_price": 590.8499755859375,
+      "alert_pct_move": 1.9146141588507977,
+      "alert_relative_volume": 5.887280253826356
+    },
+    {
+      "ticker": "MAHSCOOTER.NS",
+      "alert_price": 12697.0,
+      "alert_pct_move": 1.1793768427763167,
+      "alert_relative_volume": 5.841866396609279
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 376.1000061035156,
+      "alert_pct_move": 1.3473457067541212,
+      "alert_relative_volume": 5.461767112248574
+    },
+    {
+      "ticker": "ANGELONE.NS",
+      "alert_price": 386.95001220703125,
+      "alert_pct_move": 2.912237289104056,
+      "alert_relative_volume": 5.086498178882541
+    },
+    {
+      "ticker": "CDSL.NS",
+      "alert_price": 1476.199951171875,
+      "alert_pct_move": 1.5966931295165177,
+      "alert_relative_volume": 4.986321317148223
+    },
+    {
+      "ticker": "BSE.NS",
+      "alert_price": 4048.0,
+      "alert_pct_move": 2.6108998732572877,
+      "alert_relative_volume": 4.823266660888267
+    },
+    {
+      "ticker": "FEDERALBNK.NS",
+      "alert_price": 365.6499938964844,
+      "alert_pct_move": 1.5694427490234375,
+      "alert_relative_volume": 4.222002308285291
+    },
+    {
+      "ticker": "SHRIRAMFIN.NS",
+      "alert_price": 935.5499877929688,
+      "alert_pct_move": 1.304817302974418,
+      "alert_relative_volume": 3.764294993252683
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 166.42999267578125,
+      "alert_pct_move": 2.41845703125,
+      "alert_relative_volume": 3.544877169429863
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 168.4600067138672,
+      "alert_pct_move": 1.244069554547718,
+      "alert_relative_volume": 3.4356956705549235
+    }
+  ]
+}
