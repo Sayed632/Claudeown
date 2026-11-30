@@ -1,14 +1,17 @@
 {
   "HAPPSTMNDS.NS": {
-    "date": "2026-11-27"
+    "date": "2026-11-30"
   },
-  "INTELLECT.NS": {
-    "date": "2026-11-27"
+  "LTTS.NS": {
+    "date": "2026-11-30"
+  },
+  "IKS.NS": {
+    "date": "2026-11-30"
+  },
+  "LATENTVIEW.NS": {
+    "date": "2026-11-30"
   },
   "COFORGE.NS": {
-    "date": "2026-11-27"
-  },
-  "NETWEB.NS": {
-    "date": "2026-11-27"
+    "date": "2026-11-30"
   }
 }
