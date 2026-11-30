@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-11-30T09:25:59.398801+05:30",
+  "stocks": [
+    {
+      "ticker": "MRF.NS",
+      "alert_price": 131205.0,
+      "alert_pct_move": 2.50390625,
+      "alert_relative_volume": 12.805305890607773
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 21030.0,
+      "alert_pct_move": 4.217255562713712,
+      "alert_relative_volume": 6.406589213306505
+    },
+    {
+      "ticker": "SCHAEFFLER.NS",
+      "alert_price": 3615.89990234375,
+      "alert_pct_move": -1.1752166265181472,
+      "alert_relative_volume": 4.437332474694906
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "alert_price": 899.75,
+      "alert_pct_move": 2.3606370875995446,
+      "alert_relative_volume": 3.1930209177162814
+    }
+  ]
+}
