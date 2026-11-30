@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-11-30T09:26:17.236216+05:30",
+  "stocks": [
+    {
+      "ticker": "MAHSCOOTER.NS",
+      "alert_price": 12728.0,
+      "alert_pct_move": 1.426408478763248,
+      "alert_relative_volume": 7.9751322155958135
+    },
+    {
+      "ticker": "BAJAJHLDNG.NS",
+      "alert_price": 12077.0,
+      "alert_pct_move": 3.1957617704862002,
+      "alert_relative_volume": 7.854904631744531
+    },
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 780.9500122070312,
+      "alert_pct_move": 1.3628398771675918,
+      "alert_relative_volume": 6.25443872609476
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 374.95001220703125,
+      "alert_pct_move": 1.0374578389097882,
+      "alert_relative_volume": 5.040070127122658
+    },
+    {
+      "ticker": "ANGELONE.NS",
+      "alert_price": 386.8999938964844,
+      "alert_pct_move": 2.8989345469373338,
+      "alert_relative_volume": 4.497036027188423
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 169.64999389648438,
+      "alert_pct_move": 1.9592490647239886,
+      "alert_relative_volume": 4.316888495178321
+    },
+    {
+      "ticker": "TATAINVEST.NS",
+      "alert_price": 590.5999755859375,
+      "alert_pct_move": 1.8714921234907287,
+      "alert_relative_volume": 4.2838669700665415
+    },
+    {
+      "ticker": "CDSL.NS",
+      "alert_price": 1471.199951171875,
+      "alert_pct_move": 1.2525775066672402,
+      "alert_relative_volume": 4.1423124717858775
+    },
+    {
+      "ticker": "BSE.NS",
+      "alert_price": 4020.10009765625,
+      "alert_pct_move": 1.9036780141001266,
+      "alert_relative_volume": 3.9422239082185264
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 165.64999389648438,
+      "alert_pct_move": 1.9384577824519231,
+      "alert_relative_volume": 3.268902679628002
+    },
+    {
+      "ticker": "SHRIRAMFIN.NS",
+      "alert_price": 936.2000122070312,
+      "alert_pct_move": 1.3752043537662426,
+      "alert_relative_volume": 3.148845936906174
+    },
+    {
+      "ticker": "FEDERALBNK.NS",
+      "alert_price": 364.75,
+      "alert_pct_move": 1.3194444444444444,
+      "alert_relative_volume": 3.0796866431270025
+    }
+  ]
+}
