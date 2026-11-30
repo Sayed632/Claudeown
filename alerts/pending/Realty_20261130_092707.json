@@ -1,0 +1,18 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-11-30T09:27:07.639369+05:30",
+  "stocks": [
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1291.199951171875,
+      "alert_pct_move": 3.1474597225518797,
+      "alert_relative_volume": 6.39700269078013
+    },
+    {
+      "ticker": "OBEROIRLTY.NS",
+      "alert_price": 1934.0999755859375,
+      "alert_pct_move": 2.376668726156324,
+      "alert_relative_volume": 3.427074329240589
+    }
+  ]
+}
