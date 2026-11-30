@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-11-30T09:21:06.230127+05:30",
+  "stocks": [
+    {
+      "ticker": "MRF.NS",
+      "alert_price": 131620.0,
+      "alert_pct_move": 2.828125,
+      "alert_relative_volume": 16.388786795415815
+    },
+    {
+      "ticker": "SCHAEFFLER.NS",
+      "alert_price": 3611.800048828125,
+      "alert_pct_move": -1.2872681618170165,
+      "alert_relative_volume": 4.693911779898648
+    },
+    {
+      "ticker": "CEATLTD.NS",
+      "alert_price": 3636.5,
+      "alert_pct_move": 2.3731785931789764,
+      "alert_relative_volume": 4.210426607622814
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 20642.0,
+      "alert_pct_move": 2.2944645423460033,
+      "alert_relative_volume": 3.084076223327132
+    }
+  ]
+}
