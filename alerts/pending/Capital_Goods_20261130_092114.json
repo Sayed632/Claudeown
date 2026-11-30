@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-11-30T09:21:14.619353+05:30",
+  "stocks": [
+    {
+      "ticker": "ENRIN.NS",
+      "alert_price": 3326.10009765625,
+      "alert_pct_move": 7.224374521478079,
+      "alert_relative_volume": 18.92405899438755
+    },
+    {
+      "ticker": "APLAPOLLO.NS",
+      "alert_price": 1565.800048828125,
+      "alert_pct_move": 3.729715059829414,
+      "alert_relative_volume": 9.558543500887414
+    },
+    {
+      "ticker": "PRAJIND.NS",
+      "alert_price": 245.92999267578125,
+      "alert_pct_move": -3.798312758977566,
+      "alert_relative_volume": 8.962912509926504
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 802.3499755859375,
+      "alert_pct_move": 1.3068150992345329,
+      "alert_relative_volume": 6.291018335097408
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 25740.0,
+      "alert_pct_move": 1.0997643362136684,
+      "alert_relative_volume": 6.11389458373989
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1548.699951171875,
+      "alert_pct_move": 3.1091844987932755,
+      "alert_relative_volume": 5.830866874396693
+    },
+    {
+      "ticker": "BEML.NS",
+      "alert_price": 2313.89990234375,
+      "alert_pct_move": -1.3724987840317615,
+      "alert_relative_volume": 5.602977169371934
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2172.199951171875,
+      "alert_pct_move": 1.3152962300314832,
+      "alert_relative_volume": 4.973318283114077
+    },
+    {
+      "ticker": "MAHSEAMLES.NS",
+      "alert_price": 459.20001220703125,
+      "alert_pct_move": -2.6396653981905045,
+      "alert_relative_volume": 4.518405083315364
+    },
+    {
+      "ticker": "ACE.NS",
+      "alert_price": 1342.800048828125,
+      "alert_pct_move": 1.2898920031741783,
+      "alert_relative_volume": 4.200860194078481
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 295.8999938964844,
+      "alert_pct_move": 1.5094318684337478,
+      "alert_relative_volume": 3.9673079698265066
+    },
+    {
+      "ticker": "HAL.NS",
+      "alert_price": 5135.39990234375,
+      "alert_pct_move": 1.2100887336174615,
+      "alert_relative_volume": 3.377456347225373
+    }
+  ]
+}
