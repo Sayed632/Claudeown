@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-11-30T09:21:11.057415+05:30",
+  "stocks": [
+    {
+      "ticker": "GODFRYPHLP.NS",
+      "alert_price": 1875.699951171875,
+      "alert_pct_move": 4.3795187073942685,
+      "alert_relative_volume": 25.270208007371927
+    },
+    {
+      "ticker": "TRIVENI.NS",
+      "alert_price": 231.89999389648438,
+      "alert_pct_move": -2.636660917126412,
+      "alert_relative_volume": 11.940564827360397
+    }
+  ]
+}
