@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-11-30T09:21:10.762428+05:30",
+  "stocks": [
+    {
+      "ticker": "ITCHOTELS.NS",
+      "alert_price": 195.38999938964844,
+      "alert_pct_move": 5.810676656961837,
+      "alert_relative_volume": 53.960353076284484
+    }
+  ]
+}
