@@ -1,0 +1,30 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-11-30T09:25:52.155363+05:30",
+  "stocks": [
+    {
+      "ticker": "RAILTEL.NS",
+      "alert_price": 250.9499969482422,
+      "alert_pct_move": 1.706245992279822,
+      "alert_relative_volume": 28.427487253472624
+    },
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 178.49000549316406,
+      "alert_pct_move": 3.484467714806077,
+      "alert_relative_volume": 5.877547344118331
+    },
+    {
+      "ticker": "TTML.NS",
+      "alert_price": 33.25,
+      "alert_pct_move": -1.6563186943062402,
+      "alert_relative_volume": 3.5274689428772836
+    },
+    {
+      "ticker": "TEJASNET.NS",
+      "alert_price": 407.70001220703125,
+      "alert_pct_move": 1.2919284986413042,
+      "alert_relative_volume": 3.0121363352337513
+    }
+  ]
+}
