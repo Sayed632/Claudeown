@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-11-30T09:21:08.958221+05:30",
+  "stocks": [
+    {
+      "ticker": "CAMPUS.NS",
+      "alert_price": 184.44000244140625,
+      "alert_pct_move": -3.0640677459103327,
+      "alert_relative_volume": 21.688215518413273
+    }
+  ]
+}
