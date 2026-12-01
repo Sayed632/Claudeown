@@ -1,0 +1,72 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-01T09:21:07.733478+05:30",
+  "stocks": [
+    {
+      "ticker": "AGARWALEYE.NS",
+      "alert_price": 575.4000244140625,
+      "alert_pct_move": -5.895819294016558,
+      "alert_relative_volume": 163.18754993907763
+    },
+    {
+      "ticker": "ALKEM.NS",
+      "alert_price": 5248.0,
+      "alert_pct_move": 2.3001949317738792,
+      "alert_relative_volume": 26.70400957298814
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1390.0,
+      "alert_pct_move": 1.6899535571988575,
+      "alert_relative_volume": 7.874948713682817
+    },
+    {
+      "ticker": "ONESOURCE.NS",
+      "alert_price": 1564.800048828125,
+      "alert_pct_move": 2.435197292270103,
+      "alert_relative_volume": 7.873402724107422
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2351.39990234375,
+      "alert_pct_move": 2.052853725218525,
+      "alert_relative_volume": 6.066328740202141
+    },
+    {
+      "ticker": "CAPLIPOINT.NS",
+      "alert_price": 2112.0,
+      "alert_pct_move": 3.0495242742132227,
+      "alert_relative_volume": 5.284295850340585
+    },
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 784.0,
+      "alert_pct_move": 3.8823356723268616,
+      "alert_relative_volume": 4.820223051690065
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "alert_price": 2137.699951171875,
+      "alert_pct_move": 1.2648010976729038,
+      "alert_relative_volume": 4.665250410332773
+    },
+    {
+      "ticker": "ZYDUSLIFE.NS",
+      "alert_price": 1192.0,
+      "alert_pct_move": 1.240018284627031,
+      "alert_relative_volume": 3.815185692528696
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "alert_price": 1932.4000244140625,
+      "alert_pct_move": -1.9086282023318528,
+      "alert_relative_volume": 3.4659097123522256
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "alert_price": 11961.0,
+      "alert_pct_move": -1.6243780071554879,
+      "alert_relative_volume": 3.061340672405201
+    }
+  ]
+}
