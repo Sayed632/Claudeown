@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-01T09:21:15.392719+05:30",
+  "stocks": [
+    {
+      "ticker": "TATACONSUM.NS",
+      "alert_price": 1127.4000244140625,
+      "alert_pct_move": 1.3666673178839712,
+      "alert_relative_volume": 4.5768868911520135
+    },
+    {
+      "ticker": "MARICO.NS",
+      "alert_price": 932.0,
+      "alert_pct_move": 1.7800576144672449,
+      "alert_relative_volume": 3.7481976118931115
+    }
+  ]
+}
