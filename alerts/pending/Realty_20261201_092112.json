@@ -1,0 +1,24 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-01T09:21:12.118902+05:30",
+  "stocks": [
+    {
+      "ticker": "PHOENIXLTD.NS",
+      "alert_price": 2360.800048828125,
+      "alert_pct_move": 1.252356748536214,
+      "alert_relative_volume": 28.773398153007573
+    },
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1315.5999755859375,
+      "alert_pct_move": 5.0966547586844175,
+      "alert_relative_volume": 6.696135250774228
+    },
+    {
+      "ticker": "PRESTIGE.NS",
+      "alert_price": 1861.4000244140625,
+      "alert_pct_move": -1.6121359271849531,
+      "alert_relative_volume": 5.419698509793942
+    }
+  ]
+}
