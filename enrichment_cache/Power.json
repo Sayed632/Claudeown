@@ -1,5 +1,14 @@
 {
+  "RPOWER.NS": {
+    "date": "2026-12-01"
+  },
   "ADANIENSOL.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
+  },
+  "JSWENERGY.NS": {
+    "date": "2026-12-01"
+  },
+  "ADANIGREEN.NS": {
+    "date": "2026-12-01"
   }
 }

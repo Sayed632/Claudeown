@@ -1,0 +1,30 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-01T09:21:05.055433+05:30",
+  "stocks": [
+    {
+      "ticker": "RPOWER.NS",
+      "alert_price": 17.6200008392334,
+      "alert_pct_move": 3.2825403916862403,
+      "alert_relative_volume": 12.839502147858823
+    },
+    {
+      "ticker": "ADANIENSOL.NS",
+      "alert_price": 1301.5,
+      "alert_pct_move": -2.0618574693866605,
+      "alert_relative_volume": 6.751756713908624
+    },
+    {
+      "ticker": "JSWENERGY.NS",
+      "alert_price": 494.3999938964844,
+      "alert_pct_move": 3.3876999740517633,
+      "alert_relative_volume": 5.76398585518074
+    },
+    {
+      "ticker": "ADANIGREEN.NS",
+      "alert_price": 1260.9000244140625,
+      "alert_pct_move": -1.090368989775319,
+      "alert_relative_volume": 4.196710235292676
+    }
+  ]
+}
