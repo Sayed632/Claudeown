@@ -1,8 +1,14 @@
 {
-  "ALKYLAMINE.NS": {
-    "date": "2026-11-30"
+  "TATACHEM.NS": {
+    "date": "2026-12-01"
   },
-  "SOLARINDS.NS": {
-    "date": "2026-11-30"
+  "SWANCORP.NS": {
+    "date": "2026-12-01"
+  },
+  "BASF.NS": {
+    "date": "2026-12-01"
+  },
+  "ALKYLAMINE.NS": {
+    "date": "2026-12-01"
   }
 }
