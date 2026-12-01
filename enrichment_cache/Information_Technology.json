@@ -1,20 +1,17 @@
 {
-  "HAPPSTMNDS.NS": {
-    "date": "2026-11-30"
+  "TECHM.NS": {
+    "date": "2026-12-01"
   },
   "LTTS.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
-  "IKS.NS": {
-    "date": "2026-11-30"
+  "PERSISTENT.NS": {
+    "date": "2026-12-01"
   },
-  "LATENTVIEW.NS": {
-    "date": "2026-11-30"
+  "OFSS.NS": {
+    "date": "2026-12-01"
   },
-  "COFORGE.NS": {
-    "date": "2026-11-30"
-  },
-  "AFFLE.NS": {
-    "date": "2026-11-30"
+  "NEWGEN.NS": {
+    "date": "2026-12-01"
   }
 }

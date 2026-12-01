@@ -1,0 +1,36 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-01T09:21:14.369648+05:30",
+  "stocks": [
+    {
+      "ticker": "TECHM.NS",
+      "alert_price": 916.1500244140625,
+      "alert_pct_move": -3.6138848591202,
+      "alert_relative_volume": 7.777348448082599
+    },
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4350.7001953125,
+      "alert_pct_move": 2.9215555046800934,
+      "alert_relative_volume": 6.694042035846989
+    },
+    {
+      "ticker": "PERSISTENT.NS",
+      "alert_price": 6246.0,
+      "alert_pct_move": -1.1708860759493671,
+      "alert_relative_volume": 3.737919449777669
+    },
+    {
+      "ticker": "OFSS.NS",
+      "alert_price": 9633.0,
+      "alert_pct_move": 4.14054054054054,
+      "alert_relative_volume": 3.2721530900264493
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 413.6000061035156,
+      "alert_pct_move": -1.441674700574667,
+      "alert_relative_volume": 3.0397182128646127
+    }
+  ]
+}
