@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-01T09:26:02.099296+05:30",
+  "stocks": [
+    {
+      "ticker": "TECHM.NS",
+      "alert_price": 921.3499755859375,
+      "alert_pct_move": -3.066809512263282,
+      "alert_relative_volume": 7.360709379672251
+    },
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4336.7998046875,
+      "alert_pct_move": 2.5927234176544065,
+      "alert_relative_volume": 5.943634989445224
+    }
+  ]
+}
