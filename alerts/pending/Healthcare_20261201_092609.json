@@ -1,0 +1,72 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-01T09:26:09.324994+05:30",
+  "stocks": [
+    {
+      "ticker": "AGARWALEYE.NS",
+      "alert_price": 574.4000244140625,
+      "alert_pct_move": -6.059364960879905,
+      "alert_relative_volume": 114.54746900127154
+    },
+    {
+      "ticker": "ALKEM.NS",
+      "alert_price": 5226.0,
+      "alert_pct_move": 1.8713450292397662,
+      "alert_relative_volume": 15.067856384967513
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2376.199951171875,
+      "alert_pct_move": 3.129197971432126,
+      "alert_relative_volume": 8.53706309501182
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1392.4000244140625,
+      "alert_pct_move": 1.8655351192147993,
+      "alert_relative_volume": 8.145965114680166
+    },
+    {
+      "ticker": "LAURUSLABS.NS",
+      "alert_price": 2547.39990234375,
+      "alert_pct_move": -1.0218770380032014,
+      "alert_relative_volume": 6.873703969262551
+    },
+    {
+      "ticker": "ONESOURCE.NS",
+      "alert_price": 1564.0,
+      "alert_pct_move": 2.3828243647425196,
+      "alert_relative_volume": 5.543196352146692
+    },
+    {
+      "ticker": "CAPLIPOINT.NS",
+      "alert_price": 2120.10009765625,
+      "alert_pct_move": 3.444747385032935,
+      "alert_relative_volume": 5.333050886575097
+    },
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 779.5999755859375,
+      "alert_pct_move": 3.2993193290257468,
+      "alert_relative_volume": 4.596846910790297
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1036.300048828125,
+      "alert_pct_move": 2.2698175577058706,
+      "alert_relative_volume": 3.51097366196833
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "alert_price": 11926.0,
+      "alert_pct_move": -1.9122424641197517,
+      "alert_relative_volume": 3.1638988987199466
+    },
+    {
+      "ticker": "RAINBOW.NS",
+      "alert_price": 1259.199951171875,
+      "alert_pct_move": -1.0685180023972891,
+      "alert_relative_volume": 3.0030342391555473
+    }
+  ]
+}
