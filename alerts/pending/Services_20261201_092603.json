@@ -1,0 +1,36 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-01T09:26:03.203667+05:30",
+  "stocks": [
+    {
+      "ticker": "IGIL.NS",
+      "alert_price": 479.0,
+      "alert_pct_move": 11.486094915529204,
+      "alert_relative_volume": 12.84665348582133
+    },
+    {
+      "ticker": "BLUEDART.NS",
+      "alert_price": 4732.0,
+      "alert_pct_move": 4.2520378938092085,
+      "alert_relative_volume": 11.561375420263438
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1583.5999755859375,
+      "alert_pct_move": 1.5193250080739817,
+      "alert_relative_volume": 4.151938373122039
+    },
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 254.49000549316406,
+      "alert_pct_move": 2.114599248313923,
+      "alert_relative_volume": 3.616430688749308
+    },
+    {
+      "ticker": "GMRAIRPORT.NS",
+      "alert_price": 101.37000274658203,
+      "alert_pct_move": -1.534720008252641,
+      "alert_relative_volume": 3.2365412944203396
+    }
+  ]
+}
