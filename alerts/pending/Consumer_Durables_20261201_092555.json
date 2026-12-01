@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-01T09:25:55.920408+05:30",
+  "stocks": [
+    {
+      "ticker": "HAVELLS.NS",
+      "alert_price": 1135.800048828125,
+      "alert_pct_move": 2.315113395856295,
+      "alert_relative_volume": 3.5660695471412485
+    }
+  ]
+}
