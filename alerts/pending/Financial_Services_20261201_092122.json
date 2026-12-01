@@ -1,0 +1,72 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-01T09:21:22.892567+05:30",
+  "stocks": [
+    {
+      "ticker": "TATAINVEST.NS",
+      "alert_price": 650.0,
+      "alert_pct_move": 9.363174341716789,
+      "alert_relative_volume": 76.96862642687199
+    },
+    {
+      "ticker": "MAHSCOOTER.NS",
+      "alert_price": 13269.0,
+      "alert_pct_move": 5.737508964857758,
+      "alert_relative_volume": 19.124210632956984
+    },
+    {
+      "ticker": "BAJAJHLDNG.NS",
+      "alert_price": 12846.0,
+      "alert_pct_move": 2.2933588150979456,
+      "alert_relative_volume": 11.420129406921605
+    },
+    {
+      "ticker": "ANANDRATHI.NS",
+      "alert_price": 2475.199951171875,
+      "alert_pct_move": 1.4426209496670082,
+      "alert_relative_volume": 8.076795331844142
+    },
+    {
+      "ticker": "ICICIGI.NS",
+      "alert_price": 1756.199951171875,
+      "alert_pct_move": 1.0181162595268909,
+      "alert_relative_volume": 7.544134601725961
+    },
+    {
+      "ticker": "FEDERALBNK.NS",
+      "alert_price": 366.95001220703125,
+      "alert_pct_move": -2.8204432532675265,
+      "alert_relative_volume": 6.488853171413083
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 158.00999450683594,
+      "alert_pct_move": 1.438011281335642,
+      "alert_relative_volume": 4.909204090048272
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1883.0,
+      "alert_pct_move": 3.8438178621855625,
+      "alert_relative_volume": 4.874419738701923
+    },
+    {
+      "ticker": "ABCAPITAL.NS",
+      "alert_price": 424.45001220703125,
+      "alert_pct_move": 3.44870212894142,
+      "alert_relative_volume": 4.537625144107458
+    },
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4056.5,
+      "alert_pct_move": -1.0778694663663813,
+      "alert_relative_volume": 4.3122477849495215
+    },
+    {
+      "ticker": "SUNDARMFIN.NS",
+      "alert_price": 4256.0,
+      "alert_pct_move": 1.979203996479283,
+      "alert_relative_volume": 3.6243603253356382
+    }
+  ]
+}
