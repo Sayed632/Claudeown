@@ -1,0 +1,66 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-01T09:21:18.412384+05:30",
+  "stocks": [
+    {
+      "ticker": "TIMKEN.NS",
+      "alert_price": 3205.0,
+      "alert_pct_move": 3.9066299238126114,
+      "alert_relative_volume": 6.444142255784514
+    },
+    {
+      "ticker": "PRAJIND.NS",
+      "alert_price": 250.00999450683594,
+      "alert_pct_move": 1.7169133552928952,
+      "alert_relative_volume": 6.15465405455807
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1333.5999755859375,
+      "alert_pct_move": 1.1068973150824488,
+      "alert_relative_volume": 6.012128989526844
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1837.199951171875,
+      "alert_pct_move": 2.0043293584629236,
+      "alert_relative_volume": 5.562707956267979
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4426.7998046875,
+      "alert_pct_move": 3.0638760334994206,
+      "alert_relative_volume": 4.893046339235449
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 819.3499755859375,
+      "alert_pct_move": 1.4549282262514966,
+      "alert_relative_volume": 4.363214376551336
+    },
+    {
+      "ticker": "ESCORTS.NS",
+      "alert_price": 2628.300048828125,
+      "alert_pct_move": 2.0183984401837476,
+      "alert_relative_volume": 4.03089278152216
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3692.699951171875,
+      "alert_pct_move": -1.0000013090650133,
+      "alert_relative_volume": 3.991767124842847
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2227.0,
+      "alert_pct_move": 1.5920761274115303,
+      "alert_relative_volume": 3.827137094821582
+    },
+    {
+      "ticker": "JYOTICNC.NS",
+      "alert_price": 1096.0,
+      "alert_pct_move": 3.528075825304951,
+      "alert_relative_volume": 3.4617896247945716
+    }
+  ]
+}

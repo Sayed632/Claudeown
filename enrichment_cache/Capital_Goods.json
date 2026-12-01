@@ -1,44 +1,32 @@
 {
-  "ENRIN.NS": {
-    "date": "2026-11-30"
-  },
-  "APLAPOLLO.NS": {
-    "date": "2026-11-30"
+  "TIMKEN.NS": {
+    "date": "2026-12-01"
   },
   "PRAJIND.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
+  },
+  "SHYAMMETL.NS": {
+    "date": "2026-12-01"
+  },
+  "ZENTEC.NS": {
+    "date": "2026-12-01"
+  },
+  "DATAPATTNS.NS": {
+    "date": "2026-12-01"
   },
   "GRAPHITE.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
-  "PTCIL.NS": {
-    "date": "2026-11-30"
+  "ESCORTS.NS": {
+    "date": "2026-12-01"
   },
-  "SYRMA.NS": {
-    "date": "2026-11-30"
-  },
-  "BEML.NS": {
-    "date": "2026-11-30"
+  "SIEMENS.NS": {
+    "date": "2026-12-01"
   },
   "GRSE.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
-  "MAHSEAMLES.NS": {
-    "date": "2026-11-30"
-  },
-  "ACE.NS": {
-    "date": "2026-11-30"
-  },
-  "TARIL.NS": {
-    "date": "2026-11-30"
-  },
-  "HAL.NS": {
-    "date": "2026-11-30"
-  },
-  "TITAGARH.NS": {
-    "date": "2026-11-30"
-  },
-  "BDL.NS": {
-    "date": "2026-11-30"
+  "JYOTICNC.NS": {
+    "date": "2026-12-01"
   }
 }
