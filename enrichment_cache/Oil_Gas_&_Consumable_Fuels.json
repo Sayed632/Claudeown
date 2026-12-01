@@ -1,8 +1,14 @@
 {
-  "AEGISLOG.NS": {
-    "date": "2026-11-30"
+  "AEGISVOPAK.NS": {
+    "date": "2026-12-01"
+  },
+  "CHENNPETRO.NS": {
+    "date": "2026-12-01"
   },
   "BPCL.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
+  },
+  "IGL.NS": {
+    "date": "2026-12-01"
   }
 }
