@@ -1,17 +1,23 @@
 {
-  "MRF.NS": {
-    "date": "2026-11-30"
-  },
-  "SCHAEFFLER.NS": {
-    "date": "2026-11-30"
-  },
-  "CEATLTD.NS": {
-    "date": "2026-11-30"
+  "TMPV.NS": {
+    "date": "2026-12-01"
   },
   "FORCEMOT.NS": {
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
-  "SONACOMS.NS": {
-    "date": "2026-11-30"
+  "RKFORGE.NS": {
+    "date": "2026-12-01"
+  },
+  "BALKRISIND.NS": {
+    "date": "2026-12-01"
+  },
+  "MRF.NS": {
+    "date": "2026-12-01"
+  },
+  "HEROMOTOCO.NS": {
+    "date": "2026-12-01"
+  },
+  "MOTHERSON.NS": {
+    "date": "2026-12-01"
   }
 }

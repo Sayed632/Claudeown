@@ -1,0 +1,48 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-01T09:21:15.194173+05:30",
+  "stocks": [
+    {
+      "ticker": "TMPV.NS",
+      "alert_price": 271.5,
+      "alert_pct_move": 4.082803775077557,
+      "alert_relative_volume": 8.202690193757697
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 21640.0,
+      "alert_pct_move": 2.37971329895444,
+      "alert_relative_volume": 7.718436185570102
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 809.7999877929688,
+      "alert_pct_move": 3.455763371826094,
+      "alert_relative_volume": 7.258244190926631
+    },
+    {
+      "ticker": "BALKRISIND.NS",
+      "alert_price": 2448.800048828125,
+      "alert_pct_move": 3.7407349641230674,
+      "alert_relative_volume": 4.836857292297097
+    },
+    {
+      "ticker": "MRF.NS",
+      "alert_price": 133585.0,
+      "alert_pct_move": 4.36328125,
+      "alert_relative_volume": 4.374053193977042
+    },
+    {
+      "ticker": "HEROMOTOCO.NS",
+      "alert_price": 5543.0,
+      "alert_pct_move": -2.7714436063848447,
+      "alert_relative_volume": 4.046056016588967
+    },
+    {
+      "ticker": "MOTHERSON.NS",
+      "alert_price": 169.9499969482422,
+      "alert_pct_move": -1.723238219946105,
+      "alert_relative_volume": 3.0422470144609406
+    }
+  ]
+}
