@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-01T09:25:57.763145+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIVENI.NS",
+      "alert_price": 241.85000610351562,
+      "alert_pct_move": 3.6026403247747982,
+      "alert_relative_volume": 4.441292107996049
+    },
+    {
+      "ticker": "TATACONSUM.NS",
+      "alert_price": 1128.199951171875,
+      "alert_pct_move": 1.438590244779414,
+      "alert_relative_volume": 4.063869758784103
+    }
+  ]
+}
