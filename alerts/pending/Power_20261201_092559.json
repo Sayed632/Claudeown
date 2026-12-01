@@ -1,0 +1,54 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-01T09:25:59.340877+05:30",
+  "stocks": [
+    {
+      "ticker": "RPOWER.NS",
+      "alert_price": 18.040000915527344,
+      "alert_pct_move": 5.744440095331658,
+      "alert_relative_volume": 17.149722938068372
+    },
+    {
+      "ticker": "POWERGRID.NS",
+      "alert_price": 275.3500061035156,
+      "alert_pct_move": -1.5728307047307863,
+      "alert_relative_volume": 13.89608427445877
+    },
+    {
+      "ticker": "NHPC.NS",
+      "alert_price": 78.6500015258789,
+      "alert_pct_move": -1.0318355130597339,
+      "alert_relative_volume": 11.629997970675168
+    },
+    {
+      "ticker": "JSWENERGY.NS",
+      "alert_price": 497.8500061035156,
+      "alert_pct_move": 4.109157966306603,
+      "alert_relative_volume": 10.142457839044358
+    },
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 13.3100004196167,
+      "alert_pct_move": 1.680674289261292,
+      "alert_relative_volume": 5.6460864864462295
+    },
+    {
+      "ticker": "ADANIENSOL.NS",
+      "alert_price": 1304.5,
+      "alert_pct_move": -1.8361068527198605,
+      "alert_relative_volume": 5.520821432980832
+    },
+    {
+      "ticker": "ADANIGREEN.NS",
+      "alert_price": 1257.4000244140625,
+      "alert_pct_move": -1.3649218502978313,
+      "alert_relative_volume": 4.56284179252438
+    },
+    {
+      "ticker": "NTPC.NS",
+      "alert_price": 329.1000061035156,
+      "alert_pct_move": -1.8637244330542084,
+      "alert_relative_volume": 3.0373671969950404
+    }
+  ]
+}
