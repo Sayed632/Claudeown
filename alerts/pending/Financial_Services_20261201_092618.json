@@ -1,0 +1,66 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-01T09:26:18.679931+05:30",
+  "stocks": [
+    {
+      "ticker": "TATAINVEST.NS",
+      "alert_price": 670.4000244140625,
+      "alert_pct_move": 12.795499613363553,
+      "alert_relative_volume": 149.59645668979024
+    },
+    {
+      "ticker": "MAHSCOOTER.NS",
+      "alert_price": 13121.0,
+      "alert_pct_move": 4.558132122081441,
+      "alert_relative_volume": 27.552632144468877
+    },
+    {
+      "ticker": "BAJAJHLDNG.NS",
+      "alert_price": 12695.0,
+      "alert_pct_move": 1.0909380474597865,
+      "alert_relative_volume": 16.479970609333538
+    },
+    {
+      "ticker": "ANANDRATHI.NS",
+      "alert_price": 2471.10009765625,
+      "alert_pct_move": 1.2745941662397542,
+      "alert_relative_volume": 7.481523757874938
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1880.4000244140625,
+      "alert_pct_move": 3.7004342237404098,
+      "alert_relative_volume": 6.928957555675357
+    },
+    {
+      "ticker": "FEDERALBNK.NS",
+      "alert_price": 367.0,
+      "alert_pct_move": -2.807204960852074,
+      "alert_relative_volume": 6.288430074928315
+    },
+    {
+      "ticker": "ICICIGI.NS",
+      "alert_price": 1755.9000244140625,
+      "alert_pct_move": 1.000864217087288,
+      "alert_relative_volume": 5.284651938982371
+    },
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4031.10009765625,
+      "alert_pct_move": -1.6972734982140292,
+      "alert_relative_volume": 4.070662268990776
+    },
+    {
+      "ticker": "ABCAPITAL.NS",
+      "alert_price": 422.79998779296875,
+      "alert_pct_move": 3.0465513945633638,
+      "alert_relative_volume": 3.6504588651304863
+    },
+    {
+      "ticker": "SUNDARMFIN.NS",
+      "alert_price": 4264.2001953125,
+      "alert_pct_move": 2.175691165319605,
+      "alert_relative_volume": 3.0359542664206303
+    }
+  ]
+}
