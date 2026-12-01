@@ -1,0 +1,36 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-01T09:26:03.601822+05:30",
+  "stocks": [
+    {
+      "ticker": "ITCHOTELS.NS",
+      "alert_price": 203.0500030517578,
+      "alert_pct_move": 3.4755172362578945,
+      "alert_relative_volume": 19.375830049885064
+    },
+    {
+      "ticker": "EIHOTEL.NS",
+      "alert_price": 361.95001220703125,
+      "alert_pct_move": 3.6660514203937837,
+      "alert_relative_volume": 7.652608384164869
+    },
+    {
+      "ticker": "NYKAA.NS",
+      "alert_price": 359.5,
+      "alert_pct_move": 2.5238859995897336,
+      "alert_relative_volume": 4.941971432569305
+    },
+    {
+      "ticker": "VMM.NS",
+      "alert_price": 97.37999725341797,
+      "alert_pct_move": 1.2792467062083275,
+      "alert_relative_volume": 3.3421563621347707
+    },
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 375.6499938964844,
+      "alert_pct_move": -1.6107894429318874,
+      "alert_relative_volume": 3.185135548308542
+    }
+  ]
+}
