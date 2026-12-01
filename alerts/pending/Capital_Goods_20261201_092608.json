@@ -1,0 +1,72 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-01T09:26:08.533376+05:30",
+  "stocks": [
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1860.0,
+      "alert_pct_move": 3.27022515198808,
+      "alert_relative_volume": 9.084798184976203
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4483.89990234375,
+      "alert_pct_move": 4.393269194697479,
+      "alert_relative_volume": 7.3365337443688565
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 823.2000122070312,
+      "alert_pct_move": 1.9316539243052187,
+      "alert_relative_volume": 5.41368696914288
+    },
+    {
+      "ticker": "TIMKEN.NS",
+      "alert_price": 3196.0,
+      "alert_pct_move": 3.6148484357270223,
+      "alert_relative_volume": 4.99163025071438
+    },
+    {
+      "ticker": "PRAJIND.NS",
+      "alert_price": 252.35000610351562,
+      "alert_pct_move": 2.6689503220523996,
+      "alert_relative_volume": 4.768731581602497
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1335.9000244140625,
+      "alert_pct_move": 1.28127554314348,
+      "alert_relative_volume": 4.754901960784314
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2246.0,
+      "alert_pct_move": 2.4588248685075422,
+      "alert_relative_volume": 4.278498493678897
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1953.699951171875,
+      "alert_pct_move": 1.2279767446567358,
+      "alert_relative_volume": 3.825081240727947
+    },
+    {
+      "ticker": "ESCORTS.NS",
+      "alert_price": 2605.89990234375,
+      "alert_pct_move": 1.1489288108770175,
+      "alert_relative_volume": 3.3048853720146387
+    },
+    {
+      "ticker": "BEL.NS",
+      "alert_price": 415.3500061035156,
+      "alert_pct_move": 1.14452995906193,
+      "alert_relative_volume": 3.052194862935521
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 302.75,
+      "alert_pct_move": 1.2711114359604547,
+      "alert_relative_volume": 3.031507363027011
+    }
+  ]
+}
