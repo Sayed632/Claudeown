@@ -1,0 +1,24 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-01T09:26:05.533425+05:30",
+  "stocks": [
+    {
+      "ticker": "AFCONS.NS",
+      "alert_price": 228.52999877929688,
+      "alert_pct_move": 5.815621376858951,
+      "alert_relative_volume": 103.07965641432043
+    },
+    {
+      "ticker": "NCC.NS",
+      "alert_price": 131.3800048828125,
+      "alert_pct_move": 1.061542217548077,
+      "alert_relative_volume": 23.538497220172186
+    },
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 307.70001220703125,
+      "alert_pct_move": 2.5154151138016423,
+      "alert_relative_volume": 3.113835802735016
+    }
+  ]
+}
