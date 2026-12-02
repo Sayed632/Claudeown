@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-02T09:21:11.953218+05:30",
+  "stocks": [
+    {
+      "ticker": "VBL.NS",
+      "alert_price": 427.5,
+      "alert_pct_move": -1.0645697844340296,
+      "alert_relative_volume": 3.1104811338020073
+    }
+  ]
+}
