@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-02T09:26:15.805684+05:30",
+  "stocks": [
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 780.9000244140625,
+      "alert_pct_move": 1.0350627179841043,
+      "alert_relative_volume": 13.418595993957078
+    },
+    {
+      "ticker": "ABCAPITAL.NS",
+      "alert_price": 421.8500061035156,
+      "alert_pct_move": -1.2407790866674226,
+      "alert_relative_volume": 10.79022620999271
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1749.0999755859375,
+      "alert_pct_move": -3.6839220492325166,
+      "alert_relative_volume": 3.4957594490356487
+    },
+    {
+      "ticker": "NIACL.NS",
+      "alert_price": 147.0,
+      "alert_pct_move": -1.2693931072578402,
+      "alert_relative_volume": 3.284153319734316
+    },
+    {
+      "ticker": "POONAWALLA.NS",
+      "alert_price": 513.7000122070312,
+      "alert_pct_move": -1.3632825945379863,
+      "alert_relative_volume": 3.2664046838635237
+    }
+  ]
+}
