@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-02T09:25:57.230155+05:30",
+  "stocks": [
+    {
+      "ticker": "VEDL.NS",
+      "alert_price": 239.07000732421875,
+      "alert_pct_move": -1.8273640235581363,
+      "alert_relative_volume": 4.2956751052174
+    },
+    {
+      "ticker": "GRAVITA.NS",
+      "alert_price": 1498.9000244140625,
+      "alert_pct_move": 1.641016752116716,
+      "alert_relative_volume": 3.54138233661772
+    }
+  ]
+}
