@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-02T09:21:02.678466+05:30",
+  "stocks": [
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1313.0,
+      "alert_pct_move": 1.6411170746669999,
+      "alert_relative_volume": 5.707530006729129
+    }
+  ]
+}
