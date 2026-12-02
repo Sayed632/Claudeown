@@ -1,0 +1,60 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-02T09:21:23.917178+05:30",
+  "stocks": [
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1970.0999755859375,
+      "alert_pct_move": 3.184409218191232,
+      "alert_relative_volume": 16.222778169355482
+    },
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2402.39990234375,
+      "alert_pct_move": 1.7190216223329229,
+      "alert_relative_volume": 8.281270878578052
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 26575.0,
+      "alert_pct_move": 1.4312977099236641,
+      "alert_relative_volume": 7.533069702214754
+    },
+    {
+      "ticker": "APARINDS.NS",
+      "alert_price": 14924.0,
+      "alert_pct_move": 2.42964996568291,
+      "alert_relative_volume": 6.8907767774056135
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 770.75,
+      "alert_pct_move": 1.4812376563528638,
+      "alert_relative_volume": 5.792627867770134
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7459.0,
+      "alert_pct_move": 1.9964446875427322,
+      "alert_relative_volume": 5.661332831288988
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 304.3999938964844,
+      "alert_pct_move": 1.8230411329365863,
+      "alert_relative_volume": 5.479297394340312
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1737.5,
+      "alert_pct_move": -1.0197119838845494,
+      "alert_relative_volume": 3.2752788546631506
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1364.4000244140625,
+      "alert_pct_move": -1.8558428761319075,
+      "alert_relative_volume": 3.16596538374643
+    }
+  ]
+}

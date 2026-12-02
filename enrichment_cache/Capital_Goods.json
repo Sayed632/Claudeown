@@ -1,41 +1,29 @@
 {
-  "TIMKEN.NS": {
-    "date": "2026-12-01"
-  },
-  "PRAJIND.NS": {
-    "date": "2026-12-01"
-  },
-  "SHYAMMETL.NS": {
-    "date": "2026-12-01"
-  },
   "ZENTEC.NS": {
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
-  "DATAPATTNS.NS": {
-    "date": "2026-12-01"
+  "WELCORP.NS": {
+    "date": "2026-12-02"
   },
-  "GRAPHITE.NS": {
-    "date": "2026-12-01"
+  "PTCIL.NS": {
+    "date": "2026-12-02"
   },
-  "ESCORTS.NS": {
-    "date": "2026-12-01"
+  "APARINDS.NS": {
+    "date": "2026-12-02"
   },
-  "SIEMENS.NS": {
-    "date": "2026-12-01"
+  "TITAGARH.NS": {
+    "date": "2026-12-02"
   },
-  "GRSE.NS": {
-    "date": "2026-12-01"
-  },
-  "JYOTICNC.NS": {
-    "date": "2026-12-01"
-  },
-  "MAZDOCK.NS": {
-    "date": "2026-12-01"
-  },
-  "BEL.NS": {
-    "date": "2026-12-01"
+  "ABB.NS": {
+    "date": "2026-12-02"
   },
   "TARIL.NS": {
-    "date": "2026-12-01"
+    "date": "2026-12-02"
+  },
+  "RRKABEL.NS": {
+    "date": "2026-12-02"
+  },
+  "SHYAMMETL.NS": {
+    "date": "2026-12-02"
   }
 }
