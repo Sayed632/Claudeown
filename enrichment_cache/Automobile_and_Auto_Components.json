@@ -1,26 +1,8 @@
 {
-  "TMPV.NS": {
-    "date": "2026-12-01"
-  },
-  "FORCEMOT.NS": {
-    "date": "2026-12-01"
-  },
   "RKFORGE.NS": {
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
-  "BALKRISIND.NS": {
-    "date": "2026-12-01"
-  },
-  "MRF.NS": {
-    "date": "2026-12-01"
-  },
-  "HEROMOTOCO.NS": {
-    "date": "2026-12-01"
-  },
-  "MOTHERSON.NS": {
-    "date": "2026-12-01"
-  },
-  "OLAELEC.NS": {
-    "date": "2026-12-01"
+  "SCHAEFFLER.NS": {
+    "date": "2026-12-02"
   }
 }
