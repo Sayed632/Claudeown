@@ -1,0 +1,12 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-02T09:25:58.036171+05:30",
+  "stocks": [
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4281.89990234375,
+      "alert_pct_move": 1.7924617221859027,
+      "alert_relative_volume": 3.6297917579932344
+    }
+  ]
+}
