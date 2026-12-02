@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-02T09:26:09.052098+05:30",
+  "stocks": [
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 2010.0,
+      "alert_pct_move": 5.274181563745406,
+      "alert_relative_volume": 30.485446022395294
+    },
+    {
+      "ticker": "APLAPOLLO.NS",
+      "alert_price": 1618.699951171875,
+      "alert_pct_move": 1.9717731054820826,
+      "alert_relative_volume": 19.638297536192784
+    },
+    {
+      "ticker": "APARINDS.NS",
+      "alert_price": 14942.0,
+      "alert_pct_move": 2.553191489361702,
+      "alert_relative_volume": 10.887642671345052
+    },
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2388.0,
+      "alert_pct_move": 1.1093213070630115,
+      "alert_relative_volume": 6.896098128131214
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7508.0,
+      "alert_pct_move": 2.666484342950909,
+      "alert_relative_volume": 6.876901813428859
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 776.25,
+      "alert_pct_move": 2.205398288347597,
+      "alert_relative_volume": 5.7727904785233815
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 26540.0,
+      "alert_pct_move": 1.297709923664122,
+      "alert_relative_volume": 5.485702816595667
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 305.25,
+      "alert_pct_move": 2.1073716460014165,
+      "alert_relative_volume": 4.739114612989832
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3764.39990234375,
+      "alert_pct_move": 1.5046055982893436,
+      "alert_relative_volume": 3.953842044180213
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1733.9000244140625,
+      "alert_pct_move": -1.2247920531490546,
+      "alert_relative_volume": 3.6848946049914573
+    },
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 460.29998779296875,
+      "alert_pct_move": 1.4658864732624237,
+      "alert_relative_volume": 3.2450045117363437
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4489.89990234375,
+      "alert_pct_move": 1.5814457543834841,
+      "alert_relative_volume": 3.1996096511780263
+    }
+  ]
+}
