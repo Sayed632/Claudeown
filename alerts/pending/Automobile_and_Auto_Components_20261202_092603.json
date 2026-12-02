@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-02T09:26:03.168303+05:30",
+  "stocks": [
+    {
+      "ticker": "JBMA.NS",
+      "alert_price": 475.6000061035156,
+      "alert_pct_move": 1.0088138342204291,
+      "alert_relative_volume": 4.1840787165789255
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 820.0,
+      "alert_pct_move": 1.3221317642931283,
+      "alert_relative_volume": 3.7776843506478355
+    },
+    {
+      "ticker": "OLECTRA.NS",
+      "alert_price": 1004.2999877929688,
+      "alert_pct_move": 1.8250025573130522,
+      "alert_relative_volume": 3.3040704606340205
+    },
+    {
+      "ticker": "SCHAEFFLER.NS",
+      "alert_price": 3797.89990234375,
+      "alert_pct_move": 3.790444715311491,
+      "alert_relative_volume": 3.18081310021204
+    }
+  ]
+}
