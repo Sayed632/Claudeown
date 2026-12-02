@@ -1,0 +1,18 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-02T09:21:04.448313+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIDENT.NS",
+      "alert_price": 24.350000381469727,
+      "alert_pct_move": 2.699288577434818,
+      "alert_relative_volume": 4.463843261212016
+    },
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 289.79998779296875,
+      "alert_pct_move": 2.4028225416850706,
+      "alert_relative_volume": 4.191958499834178
+    }
+  ]
+}
