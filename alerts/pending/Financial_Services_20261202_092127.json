@@ -1,0 +1,30 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-02T09:21:27.389284+05:30",
+  "stocks": [
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4044.0,
+      "alert_pct_move": 1.3533834586466165,
+      "alert_relative_volume": 3.971770104346337
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1760.4000244140625,
+      "alert_pct_move": -3.061672664423871,
+      "alert_relative_volume": 3.372429432548417
+    },
+    {
+      "ticker": "IFCI.NS",
+      "alert_price": 56.470001220703125,
+      "alert_pct_move": -1.258956851363876,
+      "alert_relative_volume": 3.117781541406662
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 150.02000427246094,
+      "alert_pct_move": -3.691339694606762,
+      "alert_relative_volume": 3.100447668445027
+    }
+  ]
+}
