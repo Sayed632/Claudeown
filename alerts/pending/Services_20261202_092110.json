@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-02T09:21:10.214871+05:30",
+  "stocks": [
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1656.5,
+      "alert_pct_move": 1.7943802799553095,
+      "alert_relative_volume": 7.238185192387941
+    }
+  ]
+}
