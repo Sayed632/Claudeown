@@ -1,0 +1,18 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-02T09:21:09.045629+05:30",
+  "stocks": [
+    {
+      "ticker": "AEGISVOPAK.NS",
+      "alert_price": 304.95001220703125,
+      "alert_pct_move": 1.261835758779086,
+      "alert_relative_volume": 9.573319511792626
+    },
+    {
+      "ticker": "BPCL.NS",
+      "alert_price": 297.8500061035156,
+      "alert_pct_move": -1.5697289835397705,
+      "alert_relative_volume": 3.2224151284363924
+    }
+  ]
+}
