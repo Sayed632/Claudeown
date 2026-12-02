@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-02T09:26:05.216300+05:30",
+  "stocks": [
+    {
+      "ticker": "EMCURE.NS",
+      "alert_price": 2255.39990234375,
+      "alert_pct_move": -2.9142177463985295,
+      "alert_relative_volume": 132.98151529200337
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2420.39990234375,
+      "alert_pct_move": -1.0142339818156567,
+      "alert_relative_volume": 6.039761381229506
+    }
+  ]
+}
