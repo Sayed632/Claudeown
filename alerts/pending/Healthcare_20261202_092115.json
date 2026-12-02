@@ -1,0 +1,12 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-02T09:21:15.741873+05:30",
+  "stocks": [
+    {
+      "ticker": "EMCURE.NS",
+      "alert_price": 2244.0,
+      "alert_pct_move": -3.404937124149459,
+      "alert_relative_volume": 180.9315594344435
+    }
+  ]
+}
