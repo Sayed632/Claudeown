@@ -1,17 +1,5 @@
 {
-  "TECHM.NS": {
-    "date": "2026-12-01"
-  },
-  "LTTS.NS": {
-    "date": "2026-12-01"
-  },
-  "PERSISTENT.NS": {
-    "date": "2026-12-01"
-  },
-  "OFSS.NS": {
-    "date": "2026-12-01"
-  },
-  "NEWGEN.NS": {
-    "date": "2026-12-01"
+  "NETWEB.NS": {
+    "date": "2026-12-02"
   }
 }
