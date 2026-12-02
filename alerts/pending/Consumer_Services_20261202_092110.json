@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-02T09:21:10.013583+05:30",
+  "stocks": [
+    {
+      "ticker": "MANYAVAR.NS",
+      "alert_price": 485.5,
+      "alert_pct_move": 3.5954350417077916,
+      "alert_relative_volume": 5.907784150677667
+    }
+  ]
+}
