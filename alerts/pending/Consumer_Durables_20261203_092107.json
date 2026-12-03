@@ -1,0 +1,30 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-03T09:21:07.451547+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 201.58999633789062,
+      "alert_pct_move": -4.820588558429886,
+      "alert_relative_volume": 31.904797050200106
+    },
+    {
+      "ticker": "BLUESTARCO.NS",
+      "alert_price": 1799.199951171875,
+      "alert_pct_move": 2.7527099469945746,
+      "alert_relative_volume": 5.061107975418921
+    },
+    {
+      "ticker": "PGEL.NS",
+      "alert_price": 586.0499877929688,
+      "alert_pct_move": 1.8331864105940485,
+      "alert_relative_volume": 4.803022608315221
+    },
+    {
+      "ticker": "VOLTAS.NS",
+      "alert_price": 1222.4000244140625,
+      "alert_pct_move": 2.9476165807956076,
+      "alert_relative_volume": 4.697708321601016
+    }
+  ]
+}

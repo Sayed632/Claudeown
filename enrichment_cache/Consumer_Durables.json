@@ -1,8 +1,14 @@
 {
-  "CAMPUS.NS": {
-    "date": "2026-12-02"
+  "CROMPTON.NS": {
+    "date": "2026-12-03"
   },
-  "TITAN.NS": {
-    "date": "2026-12-02"
+  "BLUESTARCO.NS": {
+    "date": "2026-12-03"
+  },
+  "PGEL.NS": {
+    "date": "2026-12-03"
+  },
+  "VOLTAS.NS": {
+    "date": "2026-12-03"
   }
 }
