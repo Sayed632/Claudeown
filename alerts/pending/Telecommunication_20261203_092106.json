@@ -1,0 +1,18 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-03T09:21:06.941169+05:30",
+  "stocks": [
+    {
+      "ticker": "ITI.NS",
+      "alert_price": 269.70001220703125,
+      "alert_pct_move": 2.8212065415356706,
+      "alert_relative_volume": 5.415756272790893
+    },
+    {
+      "ticker": "IDEA.NS",
+      "alert_price": 11.90999984741211,
+      "alert_pct_move": 2.319583300048954,
+      "alert_relative_volume": 4.905177863437573
+    }
+  ]
+}
