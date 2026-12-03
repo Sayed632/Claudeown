@@ -1,0 +1,30 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-03T09:21:16.044857+05:30",
+  "stocks": [
+    {
+      "ticker": "HAPPSTMNDS.NS",
+      "alert_price": 304.20001220703125,
+      "alert_pct_move": 8.4298789674213,
+      "alert_relative_volume": 87.43093377672737
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1289.0,
+      "alert_pct_move": 5.155812420818116,
+      "alert_relative_volume": 62.73453812719936
+    },
+    {
+      "ticker": "KPITTECH.NS",
+      "alert_price": 521.8499755859375,
+      "alert_pct_move": 1.2318090370392822,
+      "alert_relative_volume": 3.271655038043041
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 417.04998779296875,
+      "alert_pct_move": 1.0540284606910386,
+      "alert_relative_volume": 3.1262514007306024
+    }
+  ]
+}
