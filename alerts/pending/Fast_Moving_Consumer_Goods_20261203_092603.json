@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-03T09:26:03.217936+05:30",
+  "stocks": [
+    {
+      "ticker": "BALRAMCHIN.NS",
+      "alert_price": 665.2000122070312,
+      "alert_pct_move": -3.8241901645906275,
+      "alert_relative_volume": 3.505344901970184
+    }
+  ]
+}
