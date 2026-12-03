@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-03T09:21:15.092456+05:30",
+  "stocks": [
+    {
+      "ticker": "TRITURBINE.NS",
+      "alert_price": 492.25,
+      "alert_pct_move": 6.351948473326609,
+      "alert_relative_volume": 29.645841405604966
+    },
+    {
+      "ticker": "THERMAX.NS",
+      "alert_price": 2822.5,
+      "alert_pct_move": 5.2700302626205415,
+      "alert_relative_volume": 23.938726033986033
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2246.800048828125,
+      "alert_pct_move": 3.1351870015205416,
+      "alert_relative_volume": 8.989775207750927
+    },
+    {
+      "ticker": "ENRIN.NS",
+      "alert_price": 3431.699951171875,
+      "alert_pct_move": 3.3644563605986444,
+      "alert_relative_volume": 6.836932192333822
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1963.800048828125,
+      "alert_pct_move": 1.4726398636354863,
+      "alert_relative_volume": 5.456784376125357
+    },
+    {
+      "ticker": "BEL.NS",
+      "alert_price": 425.04998779296875,
+      "alert_pct_move": 1.808380309693114,
+      "alert_relative_volume": 5.4118343545220835
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3783.0,
+      "alert_pct_move": 2.006145186448359,
+      "alert_relative_volume": 5.196375549979025
+    },
+    {
+      "ticker": "CUMMINSIND.NS",
+      "alert_price": 4399.0,
+      "alert_pct_move": 2.684407096171802,
+      "alert_relative_volume": 4.994222510105181
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7503.5,
+      "alert_pct_move": 2.2275204359673024,
+      "alert_relative_volume": 4.904576577751272
+    },
+    {
+      "ticker": "BDL.NS",
+      "alert_price": 1149.0,
+      "alert_pct_move": 1.9520851818988465,
+      "alert_relative_volume": 4.8065868416916055
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1946.199951171875,
+      "alert_pct_move": 2.0555821275235973,
+      "alert_relative_volume": 4.698773373431909
+    },
+    {
+      "ticker": "FINCABLES.NS",
+      "alert_price": 1251.0999755859375,
+      "alert_pct_move": 2.8526759680549905,
+      "alert_relative_volume": 4.513115544429682
+    }
+  ]
+}

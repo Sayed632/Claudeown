@@ -1,41 +1,38 @@
 {
+  "TRITURBINE.NS": {
+    "date": "2026-12-03"
+  },
+  "THERMAX.NS": {
+    "date": "2026-12-03"
+  },
+  "GRSE.NS": {
+    "date": "2026-12-03"
+  },
+  "ENRIN.NS": {
+    "date": "2026-12-03"
+  },
   "ZENTEC.NS": {
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
-  "WELCORP.NS": {
-    "date": "2026-12-02"
-  },
-  "PTCIL.NS": {
-    "date": "2026-12-02"
-  },
-  "APARINDS.NS": {
-    "date": "2026-12-02"
-  },
-  "TITAGARH.NS": {
-    "date": "2026-12-02"
-  },
-  "ABB.NS": {
-    "date": "2026-12-02"
-  },
-  "TARIL.NS": {
-    "date": "2026-12-02"
-  },
-  "RRKABEL.NS": {
-    "date": "2026-12-02"
-  },
-  "SHYAMMETL.NS": {
-    "date": "2026-12-02"
-  },
-  "APLAPOLLO.NS": {
-    "date": "2026-12-02"
+  "BEL.NS": {
+    "date": "2026-12-03"
   },
   "SIEMENS.NS": {
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   },
-  "ELECON.NS": {
-    "date": "2026-12-02"
+  "CUMMINSIND.NS": {
+    "date": "2026-12-03"
   },
-  "DATAPATTNS.NS": {
-    "date": "2026-12-02"
+  "ABB.NS": {
+    "date": "2026-12-03"
+  },
+  "BDL.NS": {
+    "date": "2026-12-03"
+  },
+  "MAZDOCK.NS": {
+    "date": "2026-12-03"
+  },
+  "FINCABLES.NS": {
+    "date": "2026-12-03"
   }
 }
