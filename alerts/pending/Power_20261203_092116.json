@@ -1,0 +1,24 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-03T09:21:16.297470+05:30",
+  "stocks": [
+    {
+      "ticker": "NHPC.NS",
+      "alert_price": 79.62000274658203,
+      "alert_pct_move": 1.8809996058878422,
+      "alert_relative_volume": 6.343489155417546
+    },
+    {
+      "ticker": "JSWENERGY.NS",
+      "alert_price": 503.45001220703125,
+      "alert_pct_move": 1.1959823531721105,
+      "alert_relative_volume": 3.269556161813297
+    },
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 59.279998779296875,
+      "alert_pct_move": 10.22685036228985,
+      "alert_relative_volume": 3.169223129398905
+    }
+  ]
+}

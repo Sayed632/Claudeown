@@ -1,26 +1,11 @@
 {
-  "RPOWER.NS": {
-    "date": "2026-12-01"
-  },
-  "ADANIENSOL.NS": {
-    "date": "2026-12-01"
+  "NHPC.NS": {
+    "date": "2026-12-03"
   },
   "JSWENERGY.NS": {
-    "date": "2026-12-01"
+    "date": "2026-12-03"
   },
-  "ADANIGREEN.NS": {
-    "date": "2026-12-01"
-  },
-  "POWERGRID.NS": {
-    "date": "2026-12-01"
-  },
-  "NHPC.NS": {
-    "date": "2026-12-01"
-  },
-  "JPPOWER.NS": {
-    "date": "2026-12-01"
-  },
-  "NTPC.NS": {
-    "date": "2026-12-01"
+  "RELINFRA.NS": {
+    "date": "2026-12-03"
   }
 }
