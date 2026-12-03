@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-03T09:25:55.797676+05:30",
+  "stocks": [
+    {
+      "ticker": "AARTIIND.NS",
+      "alert_price": 455.0,
+      "alert_pct_move": 2.0637084923617746,
+      "alert_relative_volume": 7.897370923045309
+    },
+    {
+      "ticker": "BASF.NS",
+      "alert_price": 3087.699951171875,
+      "alert_pct_move": 1.7196491903104925,
+      "alert_relative_volume": 7.8000185285824495
+    }
+  ]
+}
