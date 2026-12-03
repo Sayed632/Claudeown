@@ -1,0 +1,30 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-03T09:21:31.535456+05:30",
+  "stocks": [
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2555.5,
+      "alert_pct_move": 2.7915168182156536,
+      "alert_relative_volume": 5.164751279345207
+    },
+    {
+      "ticker": "BSE.NS",
+      "alert_price": 4029.0,
+      "alert_pct_move": 1.486146095717884,
+      "alert_relative_volume": 4.598016960787604
+    },
+    {
+      "ticker": "CENTRALBK.NS",
+      "alert_price": 32.9900016784668,
+      "alert_pct_move": -1.6398307157049739,
+      "alert_relative_volume": 4.268246108877629
+    },
+    {
+      "ticker": "MANAPPURAM.NS",
+      "alert_price": 266.0,
+      "alert_pct_move": 2.2094140249759846,
+      "alert_relative_volume": 3.2937704723848498
+    }
+  ]
+}

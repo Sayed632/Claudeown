@@ -1,26 +1,14 @@
 {
-  "MCX.NS": {
-    "date": "2026-12-02"
+  "MUTHOOTFIN.NS": {
+    "date": "2026-12-03"
   },
-  "PAYTM.NS": {
-    "date": "2026-12-02"
+  "BSE.NS": {
+    "date": "2026-12-03"
   },
-  "IFCI.NS": {
-    "date": "2026-12-02"
+  "CENTRALBK.NS": {
+    "date": "2026-12-03"
   },
-  "J&KBANK.NS": {
-    "date": "2026-12-02"
-  },
-  "CHOICEIN.NS": {
-    "date": "2026-12-02"
-  },
-  "ABCAPITAL.NS": {
-    "date": "2026-12-02"
-  },
-  "NIACL.NS": {
-    "date": "2026-12-02"
-  },
-  "POONAWALLA.NS": {
-    "date": "2026-12-02"
+  "MANAPPURAM.NS": {
+    "date": "2026-12-03"
   }
 }
