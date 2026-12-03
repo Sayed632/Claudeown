@@ -1,0 +1,24 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-03T09:25:57.208681+05:30",
+  "stocks": [
+    {
+      "ticker": "FSL.NS",
+      "alert_price": 284.0,
+      "alert_pct_move": 4.258445801553059,
+      "alert_relative_volume": 8.00825334688374
+    },
+    {
+      "ticker": "REDINGTON.NS",
+      "alert_price": 323.3500061035156,
+      "alert_pct_move": 2.8466960498663445,
+      "alert_relative_volume": 3.342502090392085
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1633.4000244140625,
+      "alert_pct_move": -1.7326391290956384,
+      "alert_relative_volume": 3.0078598449839355
+    }
+  ]
+}
