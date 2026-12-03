@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-03T09:21:08.765977+05:30",
+  "stocks": [
+    {
+      "ticker": "JSL.NS",
+      "alert_price": 706.0,
+      "alert_pct_move": -3.840916880709524,
+      "alert_relative_volume": 5.185940684811827
+    }
+  ]
+}
