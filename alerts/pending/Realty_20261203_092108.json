@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-03T09:21:08.455634+05:30",
+  "stocks": [
+    {
+      "ticker": "BRIGADE.NS",
+      "alert_price": 621.4500122070312,
+      "alert_pct_move": 1.2298399564611264,
+      "alert_relative_volume": 7.339869895379268
+    }
+  ]
+}
