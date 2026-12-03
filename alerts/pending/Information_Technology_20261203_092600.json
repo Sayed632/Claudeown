@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-03T09:26:00.453033+05:30",
+  "stocks": [
+    {
+      "ticker": "HAPPSTMNDS.NS",
+      "alert_price": 309.75,
+      "alert_pct_move": 10.408131697578021,
+      "alert_relative_volume": 88.79972432587749
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1271.300048828125,
+      "alert_pct_move": 3.7118614935199563,
+      "alert_relative_volume": 59.49758564831305
+    },
+    {
+      "ticker": "ZENSARTECH.NS",
+      "alert_price": 548.25,
+      "alert_pct_move": 2.996432946234596,
+      "alert_relative_volume": 6.400723829353732
+    }
+  ]
+}
