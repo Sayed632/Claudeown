@@ -1,0 +1,12 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-03T09:21:12.082273+05:30",
+  "stocks": [
+    {
+      "ticker": "RAMCOCEM.NS",
+      "alert_price": 813.0,
+      "alert_pct_move": -1.2750455373406193,
+      "alert_relative_volume": 5.476101640130342
+    }
+  ]
+}
