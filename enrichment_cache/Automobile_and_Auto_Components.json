@@ -1,14 +1,8 @@
 {
-  "RKFORGE.NS": {
-    "date": "2026-12-02"
+  "FORCEMOT.NS": {
+    "date": "2026-12-03"
   },
-  "SCHAEFFLER.NS": {
-    "date": "2026-12-02"
-  },
-  "JBMA.NS": {
-    "date": "2026-12-02"
-  },
-  "OLECTRA.NS": {
-    "date": "2026-12-02"
+  "UNOMINDA.NS": {
+    "date": "2026-12-03"
   }
 }

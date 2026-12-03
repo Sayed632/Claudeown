@@ -1,0 +1,18 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-03T09:21:15.925047+05:30",
+  "stocks": [
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 23260.0,
+      "alert_pct_move": 2.354235423542354,
+      "alert_relative_volume": 12.317329451232577
+    },
+    {
+      "ticker": "UNOMINDA.NS",
+      "alert_price": 1400.0,
+      "alert_pct_move": 1.4492753623188406,
+      "alert_relative_volume": 4.243756868644937
+    }
+  ]
+}
