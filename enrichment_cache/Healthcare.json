@@ -1,8 +1,20 @@
 {
-  "EMCURE.NS": {
-    "date": "2026-12-02"
+  "LALPATHLAB.NS": {
+    "date": "2026-12-03"
   },
-  "WOCKPHARMA.NS": {
-    "date": "2026-12-02"
+  "PPLPHARMA.NS": {
+    "date": "2026-12-03"
+  },
+  "FORTIS.NS": {
+    "date": "2026-12-03"
+  },
+  "RAINBOW.NS": {
+    "date": "2026-12-03"
+  },
+  "LUPIN.NS": {
+    "date": "2026-12-03"
+  },
+  "MEDANTA.NS": {
+    "date": "2026-12-03"
   }
 }

@@ -1,0 +1,42 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-03T09:21:25.897181+05:30",
+  "stocks": [
+    {
+      "ticker": "LALPATHLAB.NS",
+      "alert_price": 2017.4000244140625,
+      "alert_pct_move": 1.336145013739348,
+      "alert_relative_volume": 5.4929894875113545
+    },
+    {
+      "ticker": "PPLPHARMA.NS",
+      "alert_price": 254.4600067138672,
+      "alert_pct_move": 2.8328995158934056,
+      "alert_relative_volume": 4.944658343034503
+    },
+    {
+      "ticker": "FORTIS.NS",
+      "alert_price": 820.9000244140625,
+      "alert_pct_move": 1.8486382647720223,
+      "alert_relative_volume": 4.525357865339296
+    },
+    {
+      "ticker": "RAINBOW.NS",
+      "alert_price": 1288.5,
+      "alert_pct_move": 1.2812489745114646,
+      "alert_relative_volume": 4.325951334752404
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "alert_price": 2109.800048828125,
+      "alert_pct_move": -1.974631744451254,
+      "alert_relative_volume": 4.262054635608762
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1473.9000244140625,
+      "alert_pct_move": 2.247660382522546,
+      "alert_relative_volume": 3.5287398411099637
+    }
+  ]
+}
