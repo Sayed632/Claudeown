@@ -1,0 +1,24 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-03T09:25:59.849340+05:30",
+  "stocks": [
+    {
+      "ticker": "NHPC.NS",
+      "alert_price": 79.86000061035156,
+      "alert_pct_move": 2.1880985938386712,
+      "alert_relative_volume": 7.726428676641519
+    },
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 59.279998779296875,
+      "alert_pct_move": 10.22685036228985,
+      "alert_relative_volume": 3.3657370942956817
+    },
+    {
+      "ticker": "ADANIPOWER.NS",
+      "alert_price": 195.8000030517578,
+      "alert_pct_move": -1.3452905489612077,
+      "alert_relative_volume": 3.1440911111039016
+    }
+  ]
+}
