@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-03T09:26:06.831669+05:30",
+  "stocks": [
+    {
+      "ticker": "TRITURBINE.NS",
+      "alert_price": 492.75,
+      "alert_pct_move": 6.459974830333542,
+      "alert_relative_volume": 80.19348227704725
+    },
+    {
+      "ticker": "THERMAX.NS",
+      "alert_price": 2843.5,
+      "alert_pct_move": 6.05326166581453,
+      "alert_relative_volume": 27.34526445005498
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2236.199951171875,
+      "alert_pct_move": 2.648609188518476,
+      "alert_relative_volume": 9.650936880968379
+    },
+    {
+      "ticker": "ENRIN.NS",
+      "alert_price": 3424.39990234375,
+      "alert_pct_move": 3.1445753717996987,
+      "alert_relative_volume": 6.136602705957005
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1940.0999755859375,
+      "alert_pct_move": 1.7357092598813584,
+      "alert_relative_volume": 5.6261051473761885
+    },
+    {
+      "ticker": "BEL.NS",
+      "alert_price": 423.8999938964844,
+      "alert_pct_move": 1.5329326698166168,
+      "alert_relative_volume": 5.228064243156314
+    },
+    {
+      "ticker": "CUMMINSIND.NS",
+      "alert_price": 4392.5,
+      "alert_pct_move": 2.5326797385620914,
+      "alert_relative_volume": 5.1322876626440355
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 829.3499755859375,
+      "alert_pct_move": 1.1402409251143293,
+      "alert_relative_volume": 4.958796078166782
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3773.10009765625,
+      "alert_pct_move": 1.7392007307760822,
+      "alert_relative_volume": 4.527402146374403
+    },
+    {
+      "ticker": "APARINDS.NS",
+      "alert_price": 15306.0,
+      "alert_pct_move": 1.972018654230513,
+      "alert_relative_volume": 4.377908970869541
+    },
+    {
+      "ticker": "BDL.NS",
+      "alert_price": 1145.199951171875,
+      "alert_pct_move": 1.6149024997227153,
+      "alert_relative_volume": 4.2486894126669466
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7495.0,
+      "alert_pct_move": 2.111716621253406,
+      "alert_relative_volume": 4.137117110837685
+    }
+  ]
+}
