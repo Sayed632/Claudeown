@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-03T09:25:53.124162+05:30",
+  "stocks": [
+    {
+      "ticker": "JSL.NS",
+      "alert_price": 707.9000244140625,
+      "alert_pct_move": -3.5821284875643156,
+      "alert_relative_volume": 4.176877626085469
+    },
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 414.75,
+      "alert_pct_move": 2.3063656251319715,
+      "alert_relative_volume": 3.6241648398496706
+    }
+  ]
+}
