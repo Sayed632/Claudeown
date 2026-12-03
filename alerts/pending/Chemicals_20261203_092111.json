@@ -1,0 +1,12 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-03T09:21:11.280833+05:30",
+  "stocks": [
+    {
+      "ticker": "AARTIIND.NS",
+      "alert_price": 454.45001220703125,
+      "alert_pct_move": 1.9403375170300823,
+      "alert_relative_volume": 8.265172202327111
+    }
+  ]
+}
