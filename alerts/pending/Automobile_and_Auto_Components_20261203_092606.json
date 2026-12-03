@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-03T09:26:06.639879+05:30",
+  "stocks": [
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 23075.0,
+      "alert_pct_move": 1.54015401540154,
+      "alert_relative_volume": 9.632257659762436
+    },
+    {
+      "ticker": "SKFINDIA.NS",
+      "alert_price": 1439.199951171875,
+      "alert_pct_move": 1.017758159398626,
+      "alert_relative_volume": 7.120413304269585
+    },
+    {
+      "ticker": "UNOMINDA.NS",
+      "alert_price": 1417.5,
+      "alert_pct_move": 2.717391304347826,
+      "alert_relative_volume": 5.947947817181482
+    },
+    {
+      "ticker": "BHARATFORG.NS",
+      "alert_price": 1843.300048828125,
+      "alert_pct_move": 2.8340334074267783,
+      "alert_relative_volume": 3.2611825813256505
+    }
+  ]
+}
