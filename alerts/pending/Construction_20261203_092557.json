@@ -1,0 +1,30 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-03T09:25:57.416774+05:30",
+  "stocks": [
+    {
+      "ticker": "IRCON.NS",
+      "alert_price": 109.93000030517578,
+      "alert_pct_move": 2.298530841007634,
+      "alert_relative_volume": 6.348256591320695
+    },
+    {
+      "ticker": "TECHNOE.NS",
+      "alert_price": 992.0,
+      "alert_pct_move": 1.358944275782364,
+      "alert_relative_volume": 5.662848542738249
+    },
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 310.75,
+      "alert_pct_move": 1.4693877551020407,
+      "alert_relative_volume": 4.698165145870525
+    },
+    {
+      "ticker": "IRB.NS",
+      "alert_price": 16.989999771118164,
+      "alert_pct_move": -1.3356536086384068,
+      "alert_relative_volume": 3.013453906137642
+    }
+  ]
+}
