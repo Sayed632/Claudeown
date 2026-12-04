@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-04T09:20:58.451057+05:30",
+  "stocks": [
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 296.8500061035156,
+      "alert_pct_move": -4.380739432680752,
+      "alert_relative_volume": 7.323733663146223
+    }
+  ]
+}
