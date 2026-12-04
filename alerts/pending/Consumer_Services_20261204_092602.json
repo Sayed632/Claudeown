@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-04T09:26:02.173707+05:30",
+  "stocks": [
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 233.75,
+      "alert_pct_move": 2.0564123523978264,
+      "alert_relative_volume": 8.90958872170953
+    }
+  ]
+}
