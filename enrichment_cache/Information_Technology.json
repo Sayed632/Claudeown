@@ -1,17 +1,38 @@
 {
-  "HAPPSTMNDS.NS": {
-    "date": "2026-12-03"
+  "NEWGEN.NS": {
+    "date": "2026-12-04"
   },
   "CYIENT.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
-  "KPITTECH.NS": {
-    "date": "2026-12-03"
+  "BSOFT.NS": {
+    "date": "2026-12-04"
   },
-  "NEWGEN.NS": {
-    "date": "2026-12-03"
+  "SONATSOFTW.NS": {
+    "date": "2026-12-04"
+  },
+  "HCLTECH.NS": {
+    "date": "2026-12-04"
+  },
+  "WIPRO.NS": {
+    "date": "2026-12-04"
+  },
+  "HAPPSTMNDS.NS": {
+    "date": "2026-12-04"
+  },
+  "TECHM.NS": {
+    "date": "2026-12-04"
+  },
+  "IKS.NS": {
+    "date": "2026-12-04"
+  },
+  "TCS.NS": {
+    "date": "2026-12-04"
   },
   "ZENSARTECH.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-04"
+  },
+  "INFY.NS": {
+    "date": "2026-12-04"
   }
 }
