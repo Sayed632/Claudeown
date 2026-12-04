@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-04T09:26:01.257249+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENT.NS",
+      "alert_price": 2629.10009765625,
+      "alert_pct_move": 1.0803574646770473,
+      "alert_relative_volume": 3.0269271216815983
+    }
+  ]
+}
