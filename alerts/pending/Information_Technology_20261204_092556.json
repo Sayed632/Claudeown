@@ -1,0 +1,78 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-04T09:25:56.275965+05:30",
+  "stocks": [
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 418.6499938964844,
+      "alert_pct_move": 1.4417207447205773,
+      "alert_relative_volume": 20.924551061606874
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1320.9000244140625,
+      "alert_pct_move": 7.7581964266402075,
+      "alert_relative_volume": 9.800413706762338
+    },
+    {
+      "ticker": "HCLTECH.NS",
+      "alert_price": 1416.0,
+      "alert_pct_move": 2.720348204570185,
+      "alert_relative_volume": 4.626744961521809
+    },
+    {
+      "ticker": "TECHM.NS",
+      "alert_price": 914.4500122070312,
+      "alert_pct_move": 2.0591531481061662,
+      "alert_relative_volume": 4.468694653704988
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "alert_price": 192.57000732421875,
+      "alert_pct_move": 1.060091440624253,
+      "alert_relative_volume": 4.351412640322064
+    },
+    {
+      "ticker": "KPITTECH.NS",
+      "alert_price": 517.5999755859375,
+      "alert_pct_move": 1.4901912913602942,
+      "alert_relative_volume": 4.150426819072963
+    },
+    {
+      "ticker": "TCS.NS",
+      "alert_price": 2543.89990234375,
+      "alert_pct_move": 1.75599609375,
+      "alert_relative_volume": 3.6478437906972467
+    },
+    {
+      "ticker": "HAPPSTMNDS.NS",
+      "alert_price": 301.29998779296875,
+      "alert_pct_move": -2.3655275975912278,
+      "alert_relative_volume": 3.3612897796999093
+    },
+    {
+      "ticker": "INFY.NS",
+      "alert_price": 1172.5,
+      "alert_pct_move": 1.7971826961576998,
+      "alert_relative_volume": 3.237215174331993
+    },
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4384.7998046875,
+      "alert_pct_move": -2.090034380522044,
+      "alert_relative_volume": 3.2186559503059744
+    },
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4315.0,
+      "alert_pct_move": -1.0184865655449324,
+      "alert_relative_volume": 3.032708816928449
+    },
+    {
+      "ticker": "IKS.NS",
+      "alert_price": 1609.800048828125,
+      "alert_pct_move": -1.172568929932211,
+      "alert_relative_volume": 3.0246704375839717
+    }
+  ]
+}
