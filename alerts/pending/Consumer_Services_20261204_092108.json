@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-04T09:21:08.864643+05:30",
+  "stocks": [
+    {
+      "ticker": "DBREALTY.NS",
+      "alert_price": 79.08999633789062,
+      "alert_pct_move": -1.0756730996604131,
+      "alert_relative_volume": 9.042143823890749
+    }
+  ]
+}
