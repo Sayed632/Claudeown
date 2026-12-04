@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-04T09:21:19.040602+05:30",
+  "stocks": [
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1427.4000244140625,
+      "alert_pct_move": -2.858309466596607,
+      "alert_relative_volume": 23.114293426831335
+    },
+    {
+      "ticker": "GLAXO.NS",
+      "alert_price": 2969.0,
+      "alert_pct_move": 2.936585990985512,
+      "alert_relative_volume": 3.0520465232755503
+    }
+  ]
+}
