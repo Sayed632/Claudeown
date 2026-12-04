@@ -1,0 +1,18 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-04T09:26:00.247675+05:30",
+  "stocks": [
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 297.8999938964844,
+      "alert_pct_move": -4.042524663254832,
+      "alert_relative_volume": 6.713190611809919
+    },
+    {
+      "ticker": "KEC.NS",
+      "alert_price": 285.54998779296875,
+      "alert_pct_move": -1.6362384428991172,
+      "alert_relative_volume": 3.469173317467389
+    }
+  ]
+}
