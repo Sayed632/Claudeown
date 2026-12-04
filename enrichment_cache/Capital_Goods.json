@@ -1,44 +1,26 @@
 {
-  "TRITURBINE.NS": {
-    "date": "2026-12-03"
+  "USHAMART.NS": {
+    "date": "2026-12-04"
+  },
+  "SUZLON.NS": {
+    "date": "2026-12-04"
+  },
+  "PTCIL.NS": {
+    "date": "2026-12-04"
+  },
+  "ASTRAL.NS": {
+    "date": "2026-12-04"
+  },
+  "KAYNES.NS": {
+    "date": "2026-12-04"
   },
   "THERMAX.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-04"
   },
-  "GRSE.NS": {
-    "date": "2026-12-03"
+  "TRITURBINE.NS": {
+    "date": "2026-12-04"
   },
-  "ENRIN.NS": {
-    "date": "2026-12-03"
-  },
-  "ZENTEC.NS": {
-    "date": "2026-12-03"
-  },
-  "BEL.NS": {
-    "date": "2026-12-03"
-  },
-  "SIEMENS.NS": {
-    "date": "2026-12-03"
-  },
-  "CUMMINSIND.NS": {
-    "date": "2026-12-03"
-  },
-  "ABB.NS": {
-    "date": "2026-12-03"
-  },
-  "BDL.NS": {
-    "date": "2026-12-03"
-  },
-  "MAZDOCK.NS": {
-    "date": "2026-12-03"
-  },
-  "FINCABLES.NS": {
-    "date": "2026-12-03"
-  },
-  "GRAPHITE.NS": {
-    "date": "2026-12-03"
-  },
-  "APARINDS.NS": {
-    "date": "2026-12-03"
+  "WELCORP.NS": {
+    "date": "2026-12-04"
   }
 }

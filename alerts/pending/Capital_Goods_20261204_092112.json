@@ -1,0 +1,54 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-04T09:21:12.665063+05:30",
+  "stocks": [
+    {
+      "ticker": "USHAMART.NS",
+      "alert_price": 443.0,
+      "alert_pct_move": -1.6757269997836575,
+      "alert_relative_volume": 6.508695261782656
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 35.02000045776367,
+      "alert_pct_move": -1.7947262826331252,
+      "alert_relative_volume": 5.278783854887641
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 27695.0,
+      "alert_pct_move": 4.64764783676554,
+      "alert_relative_volume": 4.872699393129948
+    },
+    {
+      "ticker": "ASTRAL.NS",
+      "alert_price": 1240.699951171875,
+      "alert_pct_move": -1.6878010164916797,
+      "alert_relative_volume": 3.6889263594638213
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2835.0,
+      "alert_pct_move": -3.571428571428571,
+      "alert_relative_volume": 3.6010440836659674
+    },
+    {
+      "ticker": "THERMAX.NS",
+      "alert_price": 2784.0,
+      "alert_pct_move": -1.1328493004030025,
+      "alert_relative_volume": 3.379619217928688
+    },
+    {
+      "ticker": "TRITURBINE.NS",
+      "alert_price": 476.8500061035156,
+      "alert_pct_move": 3.945505417660082,
+      "alert_relative_volume": 3.120332620920029
+    },
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2290.60009765625,
+      "alert_pct_move": -3.9942918222966433,
+      "alert_relative_volume": 3.0082100753721392
+    }
+  ]
+}
