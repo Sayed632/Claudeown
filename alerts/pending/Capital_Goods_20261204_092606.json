@@ -1,0 +1,48 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-04T09:26:06.316723+05:30",
+  "stocks": [
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1955.9000244140625,
+      "alert_pct_move": -1.3566685369995306,
+      "alert_relative_volume": 6.362869544443413
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 35.06999969482422,
+      "alert_pct_move": -1.6545152975672481,
+      "alert_relative_volume": 4.938531454198341
+    },
+    {
+      "ticker": "USHAMART.NS",
+      "alert_price": 444.20001220703125,
+      "alert_pct_move": -1.4093831445969018,
+      "alert_relative_volume": 4.598250238608582
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 27660.0,
+      "alert_pct_move": 4.515397695068959,
+      "alert_relative_volume": 4.272920352468289
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2822.800048828125,
+      "alert_pct_move": -3.9863928970025513,
+      "alert_relative_volume": 3.807796611554934
+    },
+    {
+      "ticker": "TRITURBINE.NS",
+      "alert_price": 480.8999938964844,
+      "alert_pct_move": 4.82833654419278,
+      "alert_relative_volume": 3.7716591017238104
+    },
+    {
+      "ticker": "ASTRAL.NS",
+      "alert_price": 1244.0,
+      "alert_pct_move": -1.4263074484944533,
+      "alert_relative_volume": 3.0156217356022625
+    }
+  ]
+}
