@@ -1,0 +1,12 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-04T09:26:09.857068+05:30",
+  "stocks": [
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1431.699951171875,
+      "alert_pct_move": -2.565678005703094,
+      "alert_relative_volume": 19.47404476301608
+    }
+  ]
+}
