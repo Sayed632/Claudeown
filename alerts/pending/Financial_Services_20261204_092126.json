@@ -1,0 +1,42 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-04T09:21:26.190064+05:30",
+  "stocks": [
+    {
+      "ticker": "IEX.NS",
+      "alert_price": 113.76000213623047,
+      "alert_pct_move": 4.635762379450375,
+      "alert_relative_volume": 30.342782676519583
+    },
+    {
+      "ticker": "MANAPPURAM.NS",
+      "alert_price": 268.79998779296875,
+      "alert_pct_move": 1.4339576577240565,
+      "alert_relative_volume": 6.866873760189199
+    },
+    {
+      "ticker": "SAMMAANCAP.NS",
+      "alert_price": 122.30000305175781,
+      "alert_pct_move": 2.583460660558885,
+      "alert_relative_volume": 5.831527806594293
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 218.33999633789062,
+      "alert_pct_move": -3.132208407173283,
+      "alert_relative_volume": 4.6526174662627975
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1832.0999755859375,
+      "alert_pct_move": -1.1545737477239006,
+      "alert_relative_volume": 4.298604090753838
+    },
+    {
+      "ticker": "IFCI.NS",
+      "alert_price": 55.099998474121094,
+      "alert_pct_move": -1.2898624590459922,
+      "alert_relative_volume": 3.3718967521658874
+    }
+  ]
+}

@@ -1,14 +1,20 @@
 {
-  "MUTHOOTFIN.NS": {
-    "date": "2026-12-03"
-  },
-  "BSE.NS": {
-    "date": "2026-12-03"
-  },
-  "CENTRALBK.NS": {
-    "date": "2026-12-03"
+  "IEX.NS": {
+    "date": "2026-12-04"
   },
   "MANAPPURAM.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-04"
+  },
+  "SAMMAANCAP.NS": {
+    "date": "2026-12-04"
+  },
+  "CUB.NS": {
+    "date": "2026-12-04"
+  },
+  "NUVAMA.NS": {
+    "date": "2026-12-04"
+  },
+  "IFCI.NS": {
+    "date": "2026-12-04"
   }
 }
