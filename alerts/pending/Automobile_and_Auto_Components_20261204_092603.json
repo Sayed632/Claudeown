@@ -1,0 +1,12 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-04T09:26:03.439259+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 29.780000686645508,
+      "alert_pct_move": 3.259363831776084,
+      "alert_relative_volume": 11.369781204370575
+    }
+  ]
+}
