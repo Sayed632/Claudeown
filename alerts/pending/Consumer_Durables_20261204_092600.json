@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-04T09:26:00.164045+05:30",
+  "stocks": [
+    {
+      "ticker": "DIXON.NS",
+      "alert_price": 12800.0,
+      "alert_pct_move": -3.0303030303030303,
+      "alert_relative_volume": 6.870401040178436
+    },
+    {
+      "ticker": "CENTURYPLY.NS",
+      "alert_price": 618.0999755859375,
+      "alert_pct_move": -1.7797572579511798,
+      "alert_relative_volume": 3.229764302992976
+    }
+  ]
+}
