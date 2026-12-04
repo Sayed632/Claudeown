@@ -1,0 +1,18 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-04T09:21:08.993613+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 29.59000015258789,
+      "alert_pct_move": 2.600554771261679,
+      "alert_relative_volume": 7.792253294263377
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 804.4000244140625,
+      "alert_pct_move": -1.632525293297157,
+      "alert_relative_volume": 3.107876716904316
+    }
+  ]
+}

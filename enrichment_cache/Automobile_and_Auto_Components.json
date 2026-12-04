@@ -1,14 +1,8 @@
 {
-  "FORCEMOT.NS": {
-    "date": "2026-12-03"
+  "OLAELEC.NS": {
+    "date": "2026-12-04"
   },
-  "UNOMINDA.NS": {
-    "date": "2026-12-03"
-  },
-  "SKFINDIA.NS": {
-    "date": "2026-12-03"
-  },
-  "BHARATFORG.NS": {
-    "date": "2026-12-03"
+  "RKFORGE.NS": {
+    "date": "2026-12-04"
   }
 }
