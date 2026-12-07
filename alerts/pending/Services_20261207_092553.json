@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-07T09:25:53.493704+05:30",
+  "stocks": [
+    {
+      "ticker": "REDINGTON.NS",
+      "alert_price": 327.1499938964844,
+      "alert_pct_move": 5.464210516581315,
+      "alert_relative_volume": 23.012805033549036
+    },
+    {
+      "ticker": "FSL.NS",
+      "alert_price": 299.6000061035156,
+      "alert_pct_move": 2.514972148337254,
+      "alert_relative_volume": 4.1794415800972065
+    }
+  ]
+}
