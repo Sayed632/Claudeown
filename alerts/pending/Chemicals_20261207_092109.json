@@ -1,0 +1,30 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-07T09:21:09.489655+05:30",
+  "stocks": [
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "alert_price": 5299.60009765625,
+      "alert_pct_move": 2.302961169560084,
+      "alert_relative_volume": 14.569073948879659
+    },
+    {
+      "ticker": "HSCL.NS",
+      "alert_price": 546.5,
+      "alert_pct_move": 1.2881127540119686,
+      "alert_relative_volume": 6.188225254685261
+    },
+    {
+      "ticker": "SUMICHEM.NS",
+      "alert_price": 362.45001220703125,
+      "alert_pct_move": 1.2430201695618017,
+      "alert_relative_volume": 6.007235308658335
+    },
+    {
+      "ticker": "PCBL.NS",
+      "alert_price": 263.79998779296875,
+      "alert_pct_move": 1.5591868307868142,
+      "alert_relative_volume": 3.2496725050704036
+    }
+  ]
+}
