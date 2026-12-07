@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-07T09:21:16.199585+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIVENI.NS",
+      "alert_price": 284.2699890136719,
+      "alert_pct_move": 6.932738839025627,
+      "alert_relative_volume": 32.190035419658216
+    }
+  ]
+}
