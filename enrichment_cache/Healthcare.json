@@ -1,8 +1,26 @@
 {
-  "MEDANTA.NS": {
-    "date": "2026-12-04"
+  "AKUMS.NS": {
+    "date": "2026-12-07"
   },
-  "GLAXO.NS": {
-    "date": "2026-12-04"
+  "WOCKPHARMA.NS": {
+    "date": "2026-12-07"
+  },
+  "INDGN.NS": {
+    "date": "2026-12-07"
+  },
+  "APLLTD.NS": {
+    "date": "2026-12-07"
+  },
+  "GRANULES.NS": {
+    "date": "2026-12-07"
+  },
+  "ASTRAZEN.NS": {
+    "date": "2026-12-07"
+  },
+  "DRREDDY.NS": {
+    "date": "2026-12-07"
+  },
+  "METROPOLIS.NS": {
+    "date": "2026-12-07"
   }
 }

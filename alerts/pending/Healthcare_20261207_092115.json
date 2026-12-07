@@ -1,0 +1,54 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-07T09:21:15.207440+05:30",
+  "stocks": [
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 864.2000122070312,
+      "alert_pct_move": 1.5630494078463852,
+      "alert_relative_volume": 11.84313145959095
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2454.39990234375,
+      "alert_pct_move": 2.12623694409451,
+      "alert_relative_volume": 9.579207306013053
+    },
+    {
+      "ticker": "INDGN.NS",
+      "alert_price": 693.5999755859375,
+      "alert_pct_move": 1.7232529765661155,
+      "alert_relative_volume": 4.485936620230367
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1046.800048828125,
+      "alert_pct_move": 1.316308391306495,
+      "alert_relative_volume": 3.768562742288483
+    },
+    {
+      "ticker": "GRANULES.NS",
+      "alert_price": 836.7000122070312,
+      "alert_pct_move": 1.5967487837991772,
+      "alert_relative_volume": 3.6343607471075865
+    },
+    {
+      "ticker": "ASTRAZEN.NS",
+      "alert_price": 6289.0,
+      "alert_pct_move": 2.761437908496732,
+      "alert_relative_volume": 3.5150570353604245
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1411.0999755859375,
+      "alert_pct_move": 1.987568696534133,
+      "alert_relative_volume": 3.366674335577579
+    },
+    {
+      "ticker": "METROPOLIS.NS",
+      "alert_price": 629.8499755859375,
+      "alert_pct_move": 1.5395756861043421,
+      "alert_relative_volume": 3.1016285156278793
+    }
+  ]
+}
