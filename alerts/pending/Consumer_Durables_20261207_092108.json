@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-07T09:21:08.471109+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 195.1699981689453,
+      "alert_pct_move": 1.6510407129923503,
+      "alert_relative_volume": 3.3509176255886692
+    },
+    {
+      "ticker": "KALYANKJIL.NS",
+      "alert_price": 691.2999877929688,
+      "alert_pct_move": 2.0368985672278597,
+      "alert_relative_volume": 3.250189280152937
+    }
+  ]
+}
