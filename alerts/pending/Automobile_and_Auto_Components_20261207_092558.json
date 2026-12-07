@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-07T09:25:58.961649+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 32.150001525878906,
+      "alert_pct_move": -5.746112721785892,
+      "alert_relative_volume": 11.731093864156144
+    },
+    {
+      "ticker": "EXIDEIND.NS",
+      "alert_price": 371.5,
+      "alert_pct_move": -1.0915884017279969,
+      "alert_relative_volume": 4.158075556329813
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 790.2999877929688,
+      "alert_pct_move": -1.5141160482564497,
+      "alert_relative_volume": 3.59215825870071
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 54680.0,
+      "alert_pct_move": 1.2686359848134088,
+      "alert_relative_volume": 3.521030350725183
+    }
+  ]
+}
