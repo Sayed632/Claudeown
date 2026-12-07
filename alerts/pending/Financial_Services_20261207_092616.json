@@ -1,0 +1,48 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-07T09:26:16.571049+05:30",
+  "stocks": [
+    {
+      "ticker": "MANAPPURAM.NS",
+      "alert_price": 274.1499938964844,
+      "alert_pct_move": 2.7356146246955535,
+      "alert_relative_volume": 12.395416685737755
+    },
+    {
+      "ticker": "RBLBANK.NS",
+      "alert_price": 419.29998779296875,
+      "alert_pct_move": 2.543407691788129,
+      "alert_relative_volume": 7.869888520366692
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2546.39990234375,
+      "alert_pct_move": 2.46257654813717,
+      "alert_relative_volume": 6.053979051293512
+    },
+    {
+      "ticker": "STARHEALTH.NS",
+      "alert_price": 602.0,
+      "alert_pct_move": 2.2071307300509337,
+      "alert_relative_volume": 5.4723185356629385
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 220.52999877929688,
+      "alert_pct_move": 3.7788229549632355,
+      "alert_relative_volume": 4.820395702741212
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 335.5,
+      "alert_pct_move": 2.4427480916030535,
+      "alert_relative_volume": 3.535010881808982
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1785.199951171875,
+      "alert_pct_move": -2.0520149739406737,
+      "alert_relative_volume": 3.168853877197922
+    }
+  ]
+}
