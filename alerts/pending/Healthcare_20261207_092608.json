@@ -1,0 +1,42 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-07T09:26:08.104605+05:30",
+  "stocks": [
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 862.7999877929688,
+      "alert_pct_move": 1.3985148710156252,
+      "alert_relative_volume": 9.316392064226036
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2430.699951171875,
+      "alert_pct_move": 1.1400949439130785,
+      "alert_relative_volume": 9.285768070047935
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1052.9000244140625,
+      "alert_pct_move": 1.9067048173824732,
+      "alert_relative_volume": 6.547359980525326
+    },
+    {
+      "ticker": "INDGN.NS",
+      "alert_price": 695.0,
+      "alert_pct_move": 1.9285803160383228,
+      "alert_relative_volume": 4.379036135194989
+    },
+    {
+      "ticker": "SAILIFE.NS",
+      "alert_price": 1907.0,
+      "alert_pct_move": 2.26297458531247,
+      "alert_relative_volume": 4.012914751641358
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1413.300048828125,
+      "alert_pct_move": 2.146579485852469,
+      "alert_relative_volume": 3.0051382019840567
+    }
+  ]
+}
