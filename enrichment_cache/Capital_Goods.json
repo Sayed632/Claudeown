@@ -1,29 +1,8 @@
 {
-  "USHAMART.NS": {
-    "date": "2026-12-04"
+  "ACE.NS": {
+    "date": "2026-12-07"
   },
-  "SUZLON.NS": {
-    "date": "2026-12-04"
-  },
-  "PTCIL.NS": {
-    "date": "2026-12-04"
-  },
-  "ASTRAL.NS": {
-    "date": "2026-12-04"
-  },
-  "KAYNES.NS": {
-    "date": "2026-12-04"
-  },
-  "THERMAX.NS": {
-    "date": "2026-12-04"
-  },
-  "TRITURBINE.NS": {
-    "date": "2026-12-04"
-  },
-  "WELCORP.NS": {
-    "date": "2026-12-04"
-  },
-  "ZENTEC.NS": {
-    "date": "2026-12-04"
+  "DATAPATTNS.NS": {
+    "date": "2026-12-07"
   }
 }
