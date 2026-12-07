@@ -1,0 +1,24 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-07T09:21:03.929649+05:30",
+  "stocks": [
+    {
+      "ticker": "AEGISLOG.NS",
+      "alert_price": 1415.9000244140625,
+      "alert_pct_move": 1.1718488327304395,
+      "alert_relative_volume": 5.154814608281957
+    },
+    {
+      "ticker": "CHENNPETRO.NS",
+      "alert_price": 1248.800048828125,
+      "alert_pct_move": -2.620085382584858,
+      "alert_relative_volume": 4.336509123683111
+    },
+    {
+      "ticker": "AEGISVOPAK.NS",
+      "alert_price": 308.0,
+      "alert_pct_move": 2.2237014531958783,
+      "alert_relative_volume": 3.2329816485499383
+    }
+  ]
+}
