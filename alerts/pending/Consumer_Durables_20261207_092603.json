@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-07T09:26:03.936929+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 196.42999267578125,
+      "alert_pct_move": 2.3072878519694013,
+      "alert_relative_volume": 3.917024107683355
+    },
+    {
+      "ticker": "BATAINDIA.NS",
+      "alert_price": 604.25,
+      "alert_pct_move": 1.0620463834502145,
+      "alert_relative_volume": 3.4516438454301603
+    }
+  ]
+}
