@@ -1,0 +1,18 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-07T09:26:09.716380+05:30",
+  "stocks": [
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4310.10009765625,
+      "alert_pct_move": -2.263085487143573,
+      "alert_relative_volume": 3.1265858815787304
+    },
+    {
+      "ticker": "ACE.NS",
+      "alert_price": 1356.5999755859375,
+      "alert_pct_move": 2.7182574196514446,
+      "alert_relative_volume": 3.0008052080915135
+    }
+  ]
+}
