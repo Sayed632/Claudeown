@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-07T09:26:02.089731+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIVENI.NS",
+      "alert_price": 283.69000244140625,
+      "alert_pct_move": 6.714567540404165,
+      "alert_relative_volume": 30.036170393127716
+    },
+    {
+      "ticker": "EIDPARRY.NS",
+      "alert_price": 667.0,
+      "alert_pct_move": 1.0452999044482156,
+      "alert_relative_volume": 3.8276192474229083
+    }
+  ]
+}
