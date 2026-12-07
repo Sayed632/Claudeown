@@ -1,0 +1,78 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-07T09:21:10.825981+05:30",
+  "stocks": [
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 428.79998779296875,
+      "alert_pct_move": 4.394397515025867,
+      "alert_relative_volume": 21.994181369003595
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3938.800048828125,
+      "alert_pct_move": 3.3805787093996065,
+      "alert_relative_volume": 18.26495536622756
+    },
+    {
+      "ticker": "KPITTECH.NS",
+      "alert_price": 530.7000122070312,
+      "alert_pct_move": 3.77395747768693,
+      "alert_relative_volume": 16.8559384641776
+    },
+    {
+      "ticker": "BSOFT.NS",
+      "alert_price": 296.3500061035156,
+      "alert_pct_move": 3.185930887039275,
+      "alert_relative_volume": 15.392242464035446
+    },
+    {
+      "ticker": "HEXT.NS",
+      "alert_price": 498.79998779296875,
+      "alert_pct_move": 4.362375782701313,
+      "alert_relative_volume": 15.114102019155208
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 229.55999755859375,
+      "alert_pct_move": 3.414722937628341,
+      "alert_relative_volume": 9.188669001757026
+    },
+    {
+      "ticker": "TCS.NS",
+      "alert_price": 2620.699951171875,
+      "alert_pct_move": 2.9340122219903773,
+      "alert_relative_volume": 7.681306195854252
+    },
+    {
+      "ticker": "ZENSARTECH.NS",
+      "alert_price": 569.6500244140625,
+      "alert_pct_move": 2.005553220917314,
+      "alert_relative_volume": 6.360468120320588
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "alert_price": 199.8000030517578,
+      "alert_pct_move": 2.2047150429613462,
+      "alert_relative_volume": 5.095785645645313
+    },
+    {
+      "ticker": "HCLTECH.NS",
+      "alert_price": 1478.0,
+      "alert_pct_move": 2.7244891466192684,
+      "alert_relative_volume": 4.812191055097247
+    },
+    {
+      "ticker": "INTELLECT.NS",
+      "alert_price": 551.0499877929688,
+      "alert_pct_move": 3.8834904537427857,
+      "alert_relative_volume": 4.506495758335056
+    },
+    {
+      "ticker": "INFY.NS",
+      "alert_price": 1203.5999755859375,
+      "alert_pct_move": 2.7576133707266792,
+      "alert_relative_volume": 4.349435098979267
+    }
+  ]
+}
