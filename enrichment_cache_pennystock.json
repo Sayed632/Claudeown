@@ -1,14 +1,17 @@
 {
-  "ARSHIYA.NS": {
-    "date": "2026-12-03"
-  },
-  "IL&FSTRANS.NS": {
-    "date": "2026-12-03"
-  },
   "TRU.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-07"
   },
   "NEUEON.NS": {
-    "date": "2026-12-03"
+    "date": "2026-12-07"
+  },
+  "VIVIMEDLAB.NS": {
+    "date": "2026-12-07"
+  },
+  "HYBRIDFIN.NS": {
+    "date": "2026-12-07"
+  },
+  "IL&FSTRANS.NS": {
+    "date": "2026-12-07"
   }
 }
