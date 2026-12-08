@@ -1,0 +1,72 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-08T09:26:08.009347+05:30",
+  "stocks": [
+    {
+      "ticker": "IFCI.NS",
+      "alert_price": 58.279998779296875,
+      "alert_pct_move": 7.468189694352215,
+      "alert_relative_volume": 33.82429209889244
+    },
+    {
+      "ticker": "NIACL.NS",
+      "alert_price": 152.5,
+      "alert_pct_move": 4.695864455528582,
+      "alert_relative_volume": 15.687083321518985
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 180.75999450683594,
+      "alert_pct_move": 3.120543915917793,
+      "alert_relative_volume": 7.192821671295825
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1758.0,
+      "alert_pct_move": -3.5443858472109118,
+      "alert_relative_volume": 6.3469318826804715
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 100.37999725341797,
+      "alert_pct_move": 1.4964567287208745,
+      "alert_relative_volume": 5.093251763680792
+    },
+    {
+      "ticker": "CHOLAFIN.NS",
+      "alert_price": 1764.5,
+      "alert_pct_move": 1.8352888396296028,
+      "alert_relative_volume": 4.742923990173341
+    },
+    {
+      "ticker": "CENTRALBK.NS",
+      "alert_price": 33.779998779296875,
+      "alert_pct_move": 1.5024039012616928,
+      "alert_relative_volume": 4.597606850036926
+    },
+    {
+      "ticker": "RECLTD.NS",
+      "alert_price": 303.6000061035156,
+      "alert_pct_move": 2.5675696295660897,
+      "alert_relative_volume": 4.510433158403002
+    },
+    {
+      "ticker": "SHRIRAMFIN.NS",
+      "alert_price": 922.9000244140625,
+      "alert_pct_move": 2.5501429963591864,
+      "alert_relative_volume": 3.5698299825707416
+    },
+    {
+      "ticker": "UCOBANK.NS",
+      "alert_price": 24.420000076293945,
+      "alert_pct_move": 1.5384650768023096,
+      "alert_relative_volume": 3.520470151239867
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 30.510000228881836,
+      "alert_pct_move": 1.9038065619799422,
+      "alert_relative_volume": 3.3464339487083294
+    }
+  ]
+}
