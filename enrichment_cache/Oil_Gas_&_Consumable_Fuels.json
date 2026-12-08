@@ -1,11 +1,17 @@
 {
-  "AEGISLOG.NS": {
-    "date": "2026-12-07"
+  "HINDPETRO.NS": {
+    "date": "2026-12-08"
   },
-  "CHENNPETRO.NS": {
-    "date": "2026-12-07"
+  "BPCL.NS": {
+    "date": "2026-12-08"
   },
   "AEGISVOPAK.NS": {
-    "date": "2026-12-07"
+    "date": "2026-12-08"
+  },
+  "IOC.NS": {
+    "date": "2026-12-08"
+  },
+  "ATGL.NS": {
+    "date": "2026-12-08"
   }
 }
