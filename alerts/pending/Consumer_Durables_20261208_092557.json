@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-08T09:25:57.505903+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 201.4499969482422,
+      "alert_pct_move": 2.88034291403366,
+      "alert_relative_volume": 6.529212572497618
+    }
+  ]
+}
