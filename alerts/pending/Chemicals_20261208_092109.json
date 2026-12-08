@@ -1,0 +1,54 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-08T09:21:09.015363+05:30",
+  "stocks": [
+    {
+      "ticker": "SWANCORP.NS",
+      "alert_price": 269.2699890136719,
+      "alert_pct_move": 5.138418810201649,
+      "alert_relative_volume": 20.57205629734514
+    },
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "alert_price": 5566.7001953125,
+      "alert_pct_move": 3.136700930669109,
+      "alert_relative_volume": 9.820096041752564
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 347.75,
+      "alert_pct_move": -1.5290935834101205,
+      "alert_relative_volume": 9.14201177438241
+    },
+    {
+      "ticker": "HSCL.NS",
+      "alert_price": 575.8499755859375,
+      "alert_pct_move": 2.101059501052748,
+      "alert_relative_volume": 7.916879366604608
+    },
+    {
+      "ticker": "SRF.NS",
+      "alert_price": 2677.89990234375,
+      "alert_pct_move": 2.881401621801405,
+      "alert_relative_volume": 6.749573942222831
+    },
+    {
+      "ticker": "COROMANDEL.NS",
+      "alert_price": 2009.0999755859375,
+      "alert_pct_move": 2.925203667312372,
+      "alert_relative_volume": 4.775773156082573
+    },
+    {
+      "ticker": "NAVINFLUOR.NS",
+      "alert_price": 11200.0,
+      "alert_pct_move": 4.682680624357417,
+      "alert_relative_volume": 3.9974144125899187
+    },
+    {
+      "ticker": "UPL.NS",
+      "alert_price": 567.4500122070312,
+      "alert_pct_move": 2.0593547134948293,
+      "alert_relative_volume": 3.4676858110117976
+    }
+  ]
+}
