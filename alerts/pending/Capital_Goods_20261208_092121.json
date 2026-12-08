@@ -1,0 +1,72 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-08T09:21:21.727228+05:30",
+  "stocks": [
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4829.0,
+      "alert_pct_move": 10.0,
+      "alert_relative_volume": 48.677623983924526
+    },
+    {
+      "ticker": "BEML.NS",
+      "alert_price": 2513.5,
+      "alert_pct_move": 3.2068695404433987,
+      "alert_relative_volume": 18.172557601720417
+    },
+    {
+      "ticker": "JYOTICNC.NS",
+      "alert_price": 1211.0,
+      "alert_pct_move": 8.192615667968765,
+      "alert_relative_volume": 10.47481709220388
+    },
+    {
+      "ticker": "BEL.NS",
+      "alert_price": 407.3999938964844,
+      "alert_pct_move": -3.2074127336101066,
+      "alert_relative_volume": 7.014113774769178
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2252.10009765625,
+      "alert_pct_move": 2.117538649696601,
+      "alert_relative_volume": 6.34023711560566
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1982.4000244140625,
+      "alert_pct_move": 2.185568268766108,
+      "alert_relative_volume": 5.567301400065667
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1369.0,
+      "alert_pct_move": 1.829810706575898,
+      "alert_relative_volume": 3.8113242716432247
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1700.0,
+      "alert_pct_move": 2.4404941247363663,
+      "alert_relative_volume": 3.792452852702534
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 26910.0,
+      "alert_pct_move": 1.1273957158962795,
+      "alert_relative_volume": 3.319055172541492
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 35.2400016784668,
+      "alert_pct_move": 1.1190910227307804,
+      "alert_relative_volume": 3.301958861704318
+    },
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 52.16999816894531,
+      "alert_pct_move": 1.8746321062984295,
+      "alert_relative_volume": 3.134195560771199
+    }
+  ]
+}
