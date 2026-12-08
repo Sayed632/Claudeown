@@ -1,0 +1,30 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-08T09:25:56.818406+05:30",
+  "stocks": [
+    {
+      "ticker": "HINDPETRO.NS",
+      "alert_price": 389.3500061035156,
+      "alert_pct_move": 2.0576687034116974,
+      "alert_relative_volume": 8.658746122521446
+    },
+    {
+      "ticker": "BPCL.NS",
+      "alert_price": 297.20001220703125,
+      "alert_pct_move": 1.2261600915111552,
+      "alert_relative_volume": 4.199845616132952
+    },
+    {
+      "ticker": "IOC.NS",
+      "alert_price": 147.1699981689453,
+      "alert_pct_move": 1.4965504613415948,
+      "alert_relative_volume": 3.529728522342729
+    },
+    {
+      "ticker": "AEGISVOPAK.NS",
+      "alert_price": 311.95001220703125,
+      "alert_pct_move": 1.5958393124465409,
+      "alert_relative_volume": 3.2536992831026716
+    }
+  ]
+}
