@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-08T09:21:05.159367+05:30",
+  "stocks": [
+    {
+      "ticker": "RAILTEL.NS",
+      "alert_price": 245.63999938964844,
+      "alert_pct_move": 1.7437794978194148,
+      "alert_relative_volume": 4.371258123717154
+    }
+  ]
+}
