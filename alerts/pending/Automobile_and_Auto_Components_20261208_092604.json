@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-08T09:26:04.913537+05:30",
+  "stocks": [
+    {
+      "ticker": "BHARATFORG.NS",
+      "alert_price": 1946.4000244140625,
+      "alert_pct_move": 5.667753768407302,
+      "alert_relative_volume": 37.98483560692154
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 23675.0,
+      "alert_pct_move": 3.1815210285465243,
+      "alert_relative_volume": 8.17355663524942
+    },
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 32.900001525878906,
+      "alert_pct_move": 1.9522809395054277,
+      "alert_relative_volume": 7.2376878088613745
+    },
+    {
+      "ticker": "JBMA.NS",
+      "alert_price": 475.95001220703125,
+      "alert_pct_move": 2.255881345928426,
+      "alert_relative_volume": 5.265715526547989
+    }
+  ]
+}
