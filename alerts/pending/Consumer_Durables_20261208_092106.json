@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-08T09:21:06.322305+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 200.72000122070312,
+      "alert_pct_move": 2.507534713920885,
+      "alert_relative_volume": 3.8087641352777384
+    },
+    {
+      "ticker": "DIXON.NS",
+      "alert_price": 13599.0,
+      "alert_pct_move": 6.366836136096989,
+      "alert_relative_volume": 3.5597153503843457
+    }
+  ]
+}
