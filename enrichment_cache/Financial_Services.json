@@ -1,29 +1,29 @@
 {
-  "MANAPPURAM.NS": {
-    "date": "2026-12-07"
+  "IFCI.NS": {
+    "date": "2026-12-08"
   },
-  "RBLBANK.NS": {
-    "date": "2026-12-07"
-  },
-  "MUTHOOTFIN.NS": {
-    "date": "2026-12-07"
-  },
-  "STARHEALTH.NS": {
-    "date": "2026-12-07"
-  },
-  "CREDITACC.NS": {
-    "date": "2026-12-07"
+  "BANKINDIA.NS": {
+    "date": "2026-12-08"
   },
   "NUVAMA.NS": {
-    "date": "2026-12-07"
-  },
-  "CUB.NS": {
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
   "MAHABANK.NS": {
-    "date": "2026-12-07"
+    "date": "2026-12-08"
   },
-  "KARURVYSYA.NS": {
-    "date": "2026-12-07"
+  "UCOBANK.NS": {
+    "date": "2026-12-08"
+  },
+  "IOB.NS": {
+    "date": "2026-12-08"
+  },
+  "SHRIRAMFIN.NS": {
+    "date": "2026-12-08"
+  },
+  "CHOLAFIN.NS": {
+    "date": "2026-12-08"
+  },
+  "NIACL.NS": {
+    "date": "2026-12-08"
   }
 }

@@ -1,0 +1,60 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-08T09:21:26.650656+05:30",
+  "stocks": [
+    {
+      "ticker": "IFCI.NS",
+      "alert_price": 57.25,
+      "alert_pct_move": 5.568874208474931,
+      "alert_relative_volume": 22.980073664500413
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 179.58999633789062,
+      "alert_pct_move": 2.4530795917932102,
+      "alert_relative_volume": 7.2643911899611915
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1752.9000244140625,
+      "alert_pct_move": -3.8242045487500653,
+      "alert_relative_volume": 7.037535473150528
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 100.1500015258789,
+      "alert_pct_move": 1.2639029127546735,
+      "alert_relative_volume": 5.31055426549869
+    },
+    {
+      "ticker": "UCOBANK.NS",
+      "alert_price": 24.389999389648438,
+      "alert_pct_move": 1.4137220930300798,
+      "alert_relative_volume": 4.154660002302389
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 30.440000534057617,
+      "alert_pct_move": 1.6700066502378166,
+      "alert_relative_volume": 3.9241708819965173
+    },
+    {
+      "ticker": "SHRIRAMFIN.NS",
+      "alert_price": 924.5,
+      "alert_pct_move": 2.727927935993081,
+      "alert_relative_volume": 3.838657549908646
+    },
+    {
+      "ticker": "CHOLAFIN.NS",
+      "alert_price": 1755.4000244140625,
+      "alert_pct_move": 1.3100983368086774,
+      "alert_relative_volume": 3.6839321448563176
+    },
+    {
+      "ticker": "NIACL.NS",
+      "alert_price": 149.27999877929688,
+      "alert_pct_move": 2.485236184385166,
+      "alert_relative_volume": 3.5461603563692603
+    }
+  ]
+}
