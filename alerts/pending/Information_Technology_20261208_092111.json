@@ -1,0 +1,60 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-08T09:21:11.367007+05:30",
+  "stocks": [
+    {
+      "ticker": "TECHM.NS",
+      "alert_price": 929.3499755859375,
+      "alert_pct_move": -3.499300413705617,
+      "alert_relative_volume": 10.063999743340693
+    },
+    {
+      "ticker": "INTELLECT.NS",
+      "alert_price": 597.0,
+      "alert_pct_move": 1.2379154895465525,
+      "alert_relative_volume": 9.763543594670278
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3911.89990234375,
+      "alert_pct_move": -3.90813307924957,
+      "alert_relative_volume": 9.20366427518102
+    },
+    {
+      "ticker": "HEXT.NS",
+      "alert_price": 491.45001220703125,
+      "alert_pct_move": 2.8245631666920583,
+      "alert_relative_volume": 5.845501136821724
+    },
+    {
+      "ticker": "KPITTECH.NS",
+      "alert_price": 539.5499877929688,
+      "alert_pct_move": -1.5240073460524992,
+      "alert_relative_volume": 4.9962357454527275
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1415.0,
+      "alert_pct_move": 6.223258459080603,
+      "alert_relative_volume": 4.54200202537564
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 231.38999938964844,
+      "alert_pct_move": -1.1871712008517867,
+      "alert_relative_volume": 3.657387362634213
+    },
+    {
+      "ticker": "MAPMYINDIA.NS",
+      "alert_price": 801.0,
+      "alert_pct_move": 1.289834643965828,
+      "alert_relative_volume": 3.1298214518669245
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "alert_price": 197.32000732421875,
+      "alert_pct_move": -1.7819744554647656,
+      "alert_relative_volume": 3.064059234099497
+    }
+  ]
+}
