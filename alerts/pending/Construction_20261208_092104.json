@@ -1,0 +1,36 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-08T09:21:04.414447+05:30",
+  "stocks": [
+    {
+      "ticker": "AFCONS.NS",
+      "alert_price": 233.4499969482422,
+      "alert_pct_move": 7.180570022017044,
+      "alert_relative_volume": 5.5741893528341535
+    },
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 308.3999938964844,
+      "alert_pct_move": 2.0853981018491066,
+      "alert_relative_volume": 4.380282489478023
+    },
+    {
+      "ticker": "IRCON.NS",
+      "alert_price": 108.8499984741211,
+      "alert_pct_move": 1.7955654759802504,
+      "alert_relative_volume": 4.181849927141587
+    },
+    {
+      "ticker": "RVNL.NS",
+      "alert_price": 189.0,
+      "alert_pct_move": 1.5582986573741928,
+      "alert_relative_volume": 3.0801341229737957
+    },
+    {
+      "ticker": "NBCC.NS",
+      "alert_price": 74.80999755859375,
+      "alert_pct_move": 1.3685561857329502,
+      "alert_relative_volume": 3.005420535578104
+    }
+  ]
+}
