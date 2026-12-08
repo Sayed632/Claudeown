@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-08T09:21:18.743923+05:30",
+  "stocks": [
+    {
+      "ticker": "FORTIS.NS",
+      "alert_price": 911.75,
+      "alert_pct_move": 5.955839628123185,
+      "alert_relative_volume": 35.97565926621923
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2395.39990234375,
+      "alert_pct_move": -4.264425528476957,
+      "alert_relative_volume": 9.867811049187885
+    }
+  ]
+}
