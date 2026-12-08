@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-08T09:21:07.317122+05:30",
+  "stocks": [
+    {
+      "ticker": "DELHIVERY.NS",
+      "alert_price": 472.8999938964844,
+      "alert_pct_move": 1.9400733171831597,
+      "alert_relative_volume": 3.655180372412311
+    },
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5662.5,
+      "alert_pct_move": 1.478494623655914,
+      "alert_relative_volume": 3.3899467261351126
+    }
+  ]
+}
