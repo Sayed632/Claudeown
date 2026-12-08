@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-08T09:26:13.134439+05:30",
+  "stocks": [
+    {
+      "ticker": "FORTIS.NS",
+      "alert_price": 903.8499755859375,
+      "alert_pct_move": 5.037765901910227,
+      "alert_relative_volume": 34.215537310891385
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2422.699951171875,
+      "alert_pct_move": -3.173340129707447,
+      "alert_relative_volume": 10.685257874945757
+    },
+    {
+      "ticker": "BLUEJET.NS",
+      "alert_price": 501.8999938964844,
+      "alert_pct_move": 1.5477984616053364,
+      "alert_relative_volume": 6.40637989829684
+    }
+  ]
+}
