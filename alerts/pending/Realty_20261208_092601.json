@@ -1,0 +1,24 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-08T09:26:01.833120+05:30",
+  "stocks": [
+    {
+      "ticker": "ANANTRAJ.NS",
+      "alert_price": 459.45001220703125,
+      "alert_pct_move": 2.601613383573528,
+      "alert_relative_volume": 9.89815630369522
+    },
+    {
+      "ticker": "GODREJPROP.NS",
+      "alert_price": 1868.5999755859375,
+      "alert_pct_move": 2.355390040263278,
+      "alert_relative_volume": 8.828027844429258
+    },
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1228.5,
+      "alert_pct_move": 2.357944507537501,
+      "alert_relative_volume": 4.55063264746792
+    }
+  ]
+}
