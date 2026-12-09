@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-09T09:21:06.411773+05:30",
+  "stocks": [
+    {
+      "ticker": "TITAN.NS",
+      "alert_price": 4900.5,
+      "alert_pct_move": 1.4869385504032793,
+      "alert_relative_volume": 6.284356070852222
+    },
+    {
+      "ticker": "KALYANKJIL.NS",
+      "alert_price": 716.8499755859375,
+      "alert_pct_move": 1.5512042489252054,
+      "alert_relative_volume": 3.6764496535677513
+    }
+  ]
+}
