@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-09T09:25:53.204697+05:30",
+  "stocks": [
+    {
+      "ticker": "INDUSTOWER.NS",
+      "alert_price": 377.75,
+      "alert_pct_move": -1.3321159781140703,
+      "alert_relative_volume": 9.212013014182714
+    }
+  ]
+}
