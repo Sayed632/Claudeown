@@ -1,26 +1,11 @@
 {
-  "SWANCORP.NS": {
-    "date": "2026-12-08"
+  "NAVINFLUOR.NS": {
+    "date": "2026-12-09"
   },
   "FLUOROCHEM.NS": {
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   "CHAMBLFERT.NS": {
-    "date": "2026-12-08"
-  },
-  "HSCL.NS": {
-    "date": "2026-12-08"
-  },
-  "SRF.NS": {
-    "date": "2026-12-08"
-  },
-  "COROMANDEL.NS": {
-    "date": "2026-12-08"
-  },
-  "NAVINFLUOR.NS": {
-    "date": "2026-12-08"
-  },
-  "UPL.NS": {
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   }
 }

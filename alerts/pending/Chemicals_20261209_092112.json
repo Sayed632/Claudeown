@@ -1,0 +1,24 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-09T09:21:12.214038+05:30",
+  "stocks": [
+    {
+      "ticker": "NAVINFLUOR.NS",
+      "alert_price": 11820.0,
+      "alert_pct_move": 3.5933391761612623,
+      "alert_relative_volume": 12.437273627874415
+    },
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "alert_price": 5531.89990234375,
+      "alert_pct_move": 2.491940609062433,
+      "alert_relative_volume": 4.217061700822573
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 352.8500061035156,
+      "alert_pct_move": 1.0018605807503314,
+      "alert_relative_volume": 3.200798205194461
+    }
+  ]
+}
