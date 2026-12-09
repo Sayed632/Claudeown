@@ -1,35 +1,23 @@
 {
-  "DATAPATTNS.NS": {
-    "date": "2026-12-08"
+  "FINCABLES.NS": {
+    "date": "2026-12-09"
   },
-  "BEML.NS": {
-    "date": "2026-12-08"
-  },
-  "JYOTICNC.NS": {
-    "date": "2026-12-08"
-  },
-  "BEL.NS": {
-    "date": "2026-12-08"
-  },
-  "GRSE.NS": {
-    "date": "2026-12-08"
-  },
-  "MAZDOCK.NS": {
-    "date": "2026-12-08"
-  },
-  "SHYAMMETL.NS": {
-    "date": "2026-12-08"
-  },
-  "RRKABEL.NS": {
-    "date": "2026-12-08"
+  "HBLENGINE.NS": {
+    "date": "2026-12-09"
   },
   "PTCIL.NS": {
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
-  "SUZLON.NS": {
-    "date": "2026-12-08"
+  "APARINDS.NS": {
+    "date": "2026-12-09"
   },
-  "INOXWIND.NS": {
-    "date": "2026-12-08"
+  "ZENTEC.NS": {
+    "date": "2026-12-09"
+  },
+  "BEML.NS": {
+    "date": "2026-12-09"
+  },
+  "SYRMA.NS": {
+    "date": "2026-12-09"
   }
 }

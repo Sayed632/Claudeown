@@ -1,0 +1,48 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-09T09:21:22.482732+05:30",
+  "stocks": [
+    {
+      "ticker": "FINCABLES.NS",
+      "alert_price": 1249.0999755859375,
+      "alert_pct_move": 5.90978037383903,
+      "alert_relative_volume": 26.527753960714772
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 747.9000244140625,
+      "alert_pct_move": 1.6790207091363376,
+      "alert_relative_volume": 5.950391616736784
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 24645.0,
+      "alert_pct_move": -7.384441939120631,
+      "alert_relative_volume": 5.926756308140576
+    },
+    {
+      "ticker": "APARINDS.NS",
+      "alert_price": 16083.0,
+      "alert_pct_move": 4.2725622406639,
+      "alert_relative_volume": 5.645680009102363
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1935.0,
+      "alert_pct_move": 2.0462002862169726,
+      "alert_relative_volume": 4.810118524369298
+    },
+    {
+      "ticker": "BEML.NS",
+      "alert_price": 2510.0,
+      "alert_pct_move": 1.7223910840932117,
+      "alert_relative_volume": 3.8878079564726997
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1688.800048828125,
+      "alert_pct_move": 1.7349427004894578,
+      "alert_relative_volume": 3.4702887264094677
+    }
+  ]
+}
