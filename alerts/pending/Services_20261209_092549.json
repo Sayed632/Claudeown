@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-09T09:25:49.513968+05:30",
+  "stocks": [
+    {
+      "ticker": "REDINGTON.NS",
+      "alert_price": 324.6499938964844,
+      "alert_pct_move": 3.12897283528282,
+      "alert_relative_volume": 7.396451072396358
+    }
+  ]
+}
