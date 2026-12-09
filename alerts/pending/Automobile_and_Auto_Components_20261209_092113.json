@@ -1,0 +1,24 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-09T09:21:13.268054+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 32.310001373291016,
+      "alert_pct_move": 2.898094795592664,
+      "alert_relative_volume": 5.143746233431065
+    },
+    {
+      "ticker": "APOLLOTYRE.NS",
+      "alert_price": 426.75,
+      "alert_pct_move": 2.6705175668257146,
+      "alert_relative_volume": 3.8537838237636284
+    },
+    {
+      "ticker": "HYUNDAI.NS",
+      "alert_price": 1979.5,
+      "alert_pct_move": 2.036082474226804,
+      "alert_relative_volume": 3.1003673611454814
+    }
+  ]
+}
