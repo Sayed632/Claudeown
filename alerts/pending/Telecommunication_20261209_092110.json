@@ -1,0 +1,18 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-09T09:21:10.381484+05:30",
+  "stocks": [
+    {
+      "ticker": "INDUSTOWER.NS",
+      "alert_price": 377.1499938964844,
+      "alert_pct_move": -1.4888369116259257,
+      "alert_relative_volume": 11.622634363793694
+    },
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 175.3000030517578,
+      "alert_pct_move": 1.499621467898808,
+      "alert_relative_volume": 3.4658923946098477
+    }
+  ]
+}
