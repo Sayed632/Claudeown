@@ -1,35 +1,38 @@
 {
-  "IFCI.NS": {
-    "date": "2026-12-08"
+  "HUDCO.NS": {
+    "date": "2026-12-09"
   },
-  "BANKINDIA.NS": {
-    "date": "2026-12-08"
+  "SAMMAANCAP.NS": {
+    "date": "2026-12-09"
   },
-  "NUVAMA.NS": {
-    "date": "2026-12-08"
+  "PAYTM.NS": {
+    "date": "2026-12-09"
   },
   "MAHABANK.NS": {
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
-  "UCOBANK.NS": {
-    "date": "2026-12-08"
+  "NAM-INDIA.NS": {
+    "date": "2026-12-09"
   },
-  "IOB.NS": {
-    "date": "2026-12-08"
+  "MOTILALOFS.NS": {
+    "date": "2026-12-09"
   },
-  "SHRIRAMFIN.NS": {
-    "date": "2026-12-08"
+  "KARURVYSYA.NS": {
+    "date": "2026-12-09"
   },
-  "CHOLAFIN.NS": {
-    "date": "2026-12-08"
+  "INDUSINDBK.NS": {
+    "date": "2026-12-09"
   },
-  "NIACL.NS": {
-    "date": "2026-12-08"
+  "CREDITACC.NS": {
+    "date": "2026-12-09"
   },
-  "CENTRALBK.NS": {
-    "date": "2026-12-08"
+  "HOMEFIRST.NS": {
+    "date": "2026-12-09"
   },
-  "RECLTD.NS": {
-    "date": "2026-12-08"
+  "HDFCAMC.NS": {
+    "date": "2026-12-09"
+  },
+  "BANKINDIA.NS": {
+    "date": "2026-12-09"
   }
 }

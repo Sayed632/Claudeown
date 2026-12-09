@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-09T09:21:25.232618+05:30",
+  "stocks": [
+    {
+      "ticker": "HUDCO.NS",
+      "alert_price": 154.47999572753906,
+      "alert_pct_move": 3.2620250166612506,
+      "alert_relative_volume": 26.129444719755412
+    },
+    {
+      "ticker": "SAMMAANCAP.NS",
+      "alert_price": 120.98999786376953,
+      "alert_pct_move": 1.5783706185747284,
+      "alert_relative_volume": 8.81167916179712
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1708.800048828125,
+      "alert_pct_move": -1.5100836410302594,
+      "alert_relative_volume": 6.252058909265118
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 102.80999755859375,
+      "alert_pct_move": 2.6867706134811824,
+      "alert_relative_volume": 5.986956048007044
+    },
+    {
+      "ticker": "NAM-INDIA.NS",
+      "alert_price": 1012.0,
+      "alert_pct_move": 3.5241177062269347,
+      "alert_relative_volume": 5.504080240355563
+    },
+    {
+      "ticker": "MOTILALOFS.NS",
+      "alert_price": 1244.0,
+      "alert_pct_move": 1.5593089399336144,
+      "alert_relative_volume": 5.177731429814415
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 348.70001220703125,
+      "alert_pct_move": 3.1656840849204877,
+      "alert_relative_volume": 4.3702662581859455
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "alert_price": 966.0,
+      "alert_pct_move": 3.04,
+      "alert_relative_volume": 4.003796446781308
+    },
+    {
+      "ticker": "CREDITACC.NS",
+      "alert_price": 961.0,
+      "alert_pct_move": 3.288905286219057,
+      "alert_relative_volume": 3.8358378878365555
+    },
+    {
+      "ticker": "HOMEFIRST.NS",
+      "alert_price": 939.0,
+      "alert_pct_move": -1.095431235161495,
+      "alert_relative_volume": 3.7945079146586096
+    },
+    {
+      "ticker": "HDFCAMC.NS",
+      "alert_price": 2671.60009765625,
+      "alert_pct_move": 1.5817527625950571,
+      "alert_relative_volume": 3.68599504013686
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 178.88999938964844,
+      "alert_pct_move": 1.601631139957244,
+      "alert_relative_volume": 3.2841984488065044
+    }
+  ]
+}
