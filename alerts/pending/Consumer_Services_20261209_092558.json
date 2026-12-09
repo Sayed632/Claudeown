@@ -1,0 +1,30 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-09T09:25:58.441383+05:30",
+  "stocks": [
+    {
+      "ticker": "SWIGGY.NS",
+      "alert_price": 178.82000732421875,
+      "alert_pct_move": 2.358334543759142,
+      "alert_relative_volume": 11.580149163920364
+    },
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 393.95001220703125,
+      "alert_pct_move": 3.8350075236207584,
+      "alert_relative_volume": 10.81498300045472
+    },
+    {
+      "ticker": "INDHOTEL.NS",
+      "alert_price": 933.4000244140625,
+      "alert_pct_move": 3.1951381331191264,
+      "alert_relative_volume": 4.75064386030612
+    },
+    {
+      "ticker": "THELEELA.NS",
+      "alert_price": 714.5999755859375,
+      "alert_pct_move": 1.5273141113702382,
+      "alert_relative_volume": 3.717474027201199
+    }
+  ]
+}
