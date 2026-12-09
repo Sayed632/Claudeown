@@ -1,0 +1,18 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-09T09:26:00.663116+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 32.970001220703125,
+      "alert_pct_move": 5.0000051632049605,
+      "alert_relative_volume": 7.3516204486665595
+    },
+    {
+      "ticker": "APOLLOTYRE.NS",
+      "alert_price": 426.20001220703125,
+      "alert_pct_move": 2.53819763393869,
+      "alert_relative_volume": 4.822254879284444
+    }
+  ]
+}
