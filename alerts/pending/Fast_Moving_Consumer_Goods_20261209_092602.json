@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-09T09:26:02.757307+05:30",
+  "stocks": [
+    {
+      "ticker": "DABUR.NS",
+      "alert_price": 400.29998779296875,
+      "alert_pct_move": -1.863203289344577,
+      "alert_relative_volume": 3.5971240420637525
+    },
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 552.0999755859375,
+      "alert_pct_move": 2.2502015194413274,
+      "alert_relative_volume": 3.1249086452870043
+    }
+  ]
+}
