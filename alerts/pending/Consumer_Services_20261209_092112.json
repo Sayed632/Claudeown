@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-09T09:21:12.151698+05:30",
+  "stocks": [
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 390.45001220703125,
+      "alert_pct_move": 2.9124982836878393,
+      "alert_relative_volume": 9.93465703032244
+    },
+    {
+      "ticker": "INDHOTEL.NS",
+      "alert_price": 927.5,
+      "alert_pct_move": 2.542841348811498,
+      "alert_relative_volume": 4.88873739128119
+    }
+  ]
+}
