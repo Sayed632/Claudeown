@@ -1,0 +1,30 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-09T09:21:18.989426+05:30",
+  "stocks": [
+    {
+      "ticker": "COHANCE.NS",
+      "alert_price": 563.5499877929688,
+      "alert_pct_move": 1.039890236300986,
+      "alert_relative_volume": 12.074044378372482
+    },
+    {
+      "ticker": "BIOCON.NS",
+      "alert_price": 393.70001220703125,
+      "alert_pct_move": 1.000519378192974,
+      "alert_relative_volume": 5.1190871445613
+    },
+    {
+      "ticker": "SAILIFE.NS",
+      "alert_price": 2014.300048828125,
+      "alert_pct_move": 1.614286395186108,
+      "alert_relative_volume": 4.127901859823009
+    },
+    {
+      "ticker": "BLUEJET.NS",
+      "alert_price": 500.75,
+      "alert_pct_move": -1.076651931174242,
+      "alert_relative_volume": 3.529095803365938
+    }
+  ]
+}
