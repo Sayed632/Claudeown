@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-09T09:26:18.922633+05:30",
+  "stocks": [
+    {
+      "ticker": "HUDCO.NS",
+      "alert_price": 153.6199951171875,
+      "alert_pct_move": 2.68715832196574,
+      "alert_relative_volume": 24.740390411455067
+    },
+    {
+      "ticker": "SAMMAANCAP.NS",
+      "alert_price": 128.5,
+      "alert_pct_move": 7.883468509387595,
+      "alert_relative_volume": 20.867405997797935
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 103.58999633789062,
+      "alert_pct_move": 3.4658344947229387,
+      "alert_relative_volume": 7.905785170769152
+    },
+    {
+      "ticker": "STARHEALTH.NS",
+      "alert_price": 640.0,
+      "alert_pct_move": 5.837603287641921,
+      "alert_relative_volume": 6.7880243393668405
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1703.800048828125,
+      "alert_pct_move": -1.7982680790706054,
+      "alert_relative_volume": 5.964784833827365
+    },
+    {
+      "ticker": "MOTILALOFS.NS",
+      "alert_price": 1258.300048828125,
+      "alert_pct_move": 2.7267551431423622,
+      "alert_relative_volume": 5.435028064394885
+    },
+    {
+      "ticker": "NAM-INDIA.NS",
+      "alert_price": 1015.4500122070312,
+      "alert_pct_move": 3.8770420835081825,
+      "alert_relative_volume": 5.288734513018327
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "alert_price": 967.0999755859375,
+      "alert_pct_move": 3.1573307291666666,
+      "alert_relative_volume": 3.8817493936195633
+    },
+    {
+      "ticker": "CREDITACC.NS",
+      "alert_price": 970.2999877929688,
+      "alert_pct_move": 4.288474025356354,
+      "alert_relative_volume": 3.8583019833965158
+    },
+    {
+      "ticker": "HDFCAMC.NS",
+      "alert_price": 2686.199951171875,
+      "alert_pct_move": 2.1368802726948672,
+      "alert_relative_volume": 3.793662994158648
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 348.0,
+      "alert_pct_move": 2.9585798816568047,
+      "alert_relative_volume": 3.365578642467761
+    },
+    {
+      "ticker": "CENTRALBK.NS",
+      "alert_price": 34.2599983215332,
+      "alert_pct_move": 2.0250043281702768,
+      "alert_relative_volume": 3.1443844950195046
+    }
+  ]
+}
