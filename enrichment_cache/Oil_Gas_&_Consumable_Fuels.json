@@ -1,17 +1,5 @@
 {
-  "HINDPETRO.NS": {
-    "date": "2026-12-08"
-  },
-  "BPCL.NS": {
-    "date": "2026-12-08"
-  },
-  "AEGISVOPAK.NS": {
-    "date": "2026-12-08"
-  },
-  "IOC.NS": {
-    "date": "2026-12-08"
-  },
-  "ATGL.NS": {
-    "date": "2026-12-08"
+  "PETRONET.NS": {
+    "date": "2026-12-09"
   }
 }
