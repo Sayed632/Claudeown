@@ -1,0 +1,18 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-10T09:21:01.059664+05:30",
+  "stocks": [
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 184.8300018310547,
+      "alert_pct_move": 1.9245646650731913,
+      "alert_relative_volume": 9.318816516535904
+    },
+    {
+      "ticker": "RAILTEL.NS",
+      "alert_price": 246.86000061035156,
+      "alert_pct_move": 2.8669076611801025,
+      "alert_relative_volume": 7.582211349849041
+    }
+  ]
+}
