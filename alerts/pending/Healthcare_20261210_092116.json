@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-10T09:21:16.441797+05:30",
+  "stocks": [
+    {
+      "ticker": "JUBLPHARMA.NS",
+      "alert_price": 1015.2999877929688,
+      "alert_pct_move": 2.431393794303521,
+      "alert_relative_volume": 8.967168099986646
+    },
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 911.0,
+      "alert_pct_move": 1.5947348721198802,
+      "alert_relative_volume": 3.512030782296143
+    },
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2447.60009765625,
+      "alert_pct_move": 1.115425882455462,
+      "alert_relative_volume": 3.1348314302731
+    }
+  ]
+}
