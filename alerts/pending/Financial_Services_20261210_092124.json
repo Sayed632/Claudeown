@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-10T09:21:24.990076+05:30",
+  "stocks": [
+    {
+      "ticker": "MFSL.NS",
+      "alert_price": 1436.300048828125,
+      "alert_pct_move": 2.082448388637171,
+      "alert_relative_volume": 4.382695459709589
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2584.0,
+      "alert_pct_move": -1.3589897819938748,
+      "alert_relative_volume": 3.91838331126594
+    },
+    {
+      "ticker": "POLICYBZR.NS",
+      "alert_price": 1239.4000244140625,
+      "alert_pct_move": 3.403975442947914,
+      "alert_relative_volume": 3.569773385732738
+    },
+    {
+      "ticker": "CANBK.NS",
+      "alert_price": 137.60000610351562,
+      "alert_pct_move": 1.17647507611443,
+      "alert_relative_volume": 3.444370448607992
+    },
+    {
+      "ticker": "IEX.NS",
+      "alert_price": 112.0,
+      "alert_pct_move": 1.1834831779746298,
+      "alert_relative_volume": 3.112406608963868
+    }
+  ]
+}

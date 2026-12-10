@@ -1,44 +1,17 @@
 {
-  "HUDCO.NS": {
-    "date": "2026-12-09"
+  "MFSL.NS": {
+    "date": "2026-12-10"
   },
-  "SAMMAANCAP.NS": {
-    "date": "2026-12-09"
+  "MUTHOOTFIN.NS": {
+    "date": "2026-12-10"
   },
-  "PAYTM.NS": {
-    "date": "2026-12-09"
+  "POLICYBZR.NS": {
+    "date": "2026-12-10"
   },
-  "MAHABANK.NS": {
-    "date": "2026-12-09"
+  "CANBK.NS": {
+    "date": "2026-12-10"
   },
-  "NAM-INDIA.NS": {
-    "date": "2026-12-09"
-  },
-  "MOTILALOFS.NS": {
-    "date": "2026-12-09"
-  },
-  "KARURVYSYA.NS": {
-    "date": "2026-12-09"
-  },
-  "INDUSINDBK.NS": {
-    "date": "2026-12-09"
-  },
-  "CREDITACC.NS": {
-    "date": "2026-12-09"
-  },
-  "HOMEFIRST.NS": {
-    "date": "2026-12-09"
-  },
-  "HDFCAMC.NS": {
-    "date": "2026-12-09"
-  },
-  "BANKINDIA.NS": {
-    "date": "2026-12-09"
-  },
-  "STARHEALTH.NS": {
-    "date": "2026-12-09"
-  },
-  "CENTRALBK.NS": {
-    "date": "2026-12-09"
+  "IEX.NS": {
+    "date": "2026-12-10"
   }
 }
