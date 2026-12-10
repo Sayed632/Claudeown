@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-10T09:21:05.041435+05:30",
+  "stocks": [
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 729.6500244140625,
+      "alert_pct_move": 3.8869580376008206,
+      "alert_relative_volume": 12.362787849718186
+    },
+    {
+      "ticker": "MOTHERSON.NS",
+      "alert_price": 172.0800018310547,
+      "alert_pct_move": 1.342755440706261,
+      "alert_relative_volume": 9.68633263059075
+    },
+    {
+      "ticker": "APOLLOTYRE.NS",
+      "alert_price": 433.8500061035156,
+      "alert_pct_move": 4.1406624453370195,
+      "alert_relative_volume": 4.681797652678928
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 24410.0,
+      "alert_pct_move": 1.4125467386788533,
+      "alert_relative_volume": 4.342589865658648
+    }
+  ]
+}

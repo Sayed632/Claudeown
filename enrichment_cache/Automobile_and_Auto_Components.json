@@ -1,11 +1,14 @@
 {
-  "OLAELEC.NS": {
-    "date": "2026-12-09"
+  "MINDACORP.NS": {
+    "date": "2026-12-10"
+  },
+  "MOTHERSON.NS": {
+    "date": "2026-12-10"
   },
   "APOLLOTYRE.NS": {
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
-  "HYUNDAI.NS": {
-    "date": "2026-12-09"
+  "FORCEMOT.NS": {
+    "date": "2026-12-10"
   }
 }
