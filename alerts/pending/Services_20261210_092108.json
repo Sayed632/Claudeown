@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-10T09:21:08.237918+05:30",
+  "stocks": [
+    {
+      "ticker": "MMTC.NS",
+      "alert_price": 53.45000076293945,
+      "alert_pct_move": 4.150430788739953,
+      "alert_relative_volume": 9.755080646457554
+    },
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 352.8500061035156,
+      "alert_pct_move": 2.4089445957357407,
+      "alert_relative_volume": 3.2984964444609624
+    }
+  ]
+}
