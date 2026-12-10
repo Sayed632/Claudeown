@@ -1,0 +1,18 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-10T09:20:59.864450+05:30",
+  "stocks": [
+    {
+      "ticker": "IRB.NS",
+      "alert_price": 16.719999313354492,
+      "alert_pct_move": 1.4563093312173492,
+      "alert_relative_volume": 31.62497662033569
+    },
+    {
+      "ticker": "IRCON.NS",
+      "alert_price": 109.47000122070312,
+      "alert_pct_move": 1.5491633781712413,
+      "alert_relative_volume": 3.5660335322040213
+    }
+  ]
+}
