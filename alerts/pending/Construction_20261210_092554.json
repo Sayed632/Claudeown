@@ -1,0 +1,24 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-10T09:25:54.986940+05:30",
+  "stocks": [
+    {
+      "ticker": "NCC.NS",
+      "alert_price": 126.6500015258789,
+      "alert_pct_move": 2.219531853214392,
+      "alert_relative_volume": 8.624031101825567
+    },
+    {
+      "ticker": "IRCON.NS",
+      "alert_price": 110.44000244140625,
+      "alert_pct_move": 2.4489789563186743,
+      "alert_relative_volume": 6.2340157431696595
+    },
+    {
+      "ticker": "RVNL.NS",
+      "alert_price": 190.9199981689453,
+      "alert_pct_move": 1.3698640125414707,
+      "alert_relative_volume": 3.2729626326496573
+    }
+  ]
+}
