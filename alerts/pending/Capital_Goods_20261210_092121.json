@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-10T09:21:21.930137+05:30",
+  "stocks": [
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 467.3999938964844,
+      "alert_pct_move": 6.84649236568743,
+      "alert_relative_volume": 134.8287906568012
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 22890.0,
+      "alert_pct_move": -3.5194942044257114,
+      "alert_relative_volume": 12.96981019177231
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 2047.300048828125,
+      "alert_pct_move": 1.5223680260765338,
+      "alert_relative_volume": 10.258244627485812
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1729.0999755859375,
+      "alert_pct_move": 4.1250151154452475,
+      "alert_relative_volume": 9.382932500650188
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 32290.0,
+      "alert_pct_move": 3.8263665594855305,
+      "alert_relative_volume": 9.035461902164549
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 742.5499877929688,
+      "alert_pct_move": 2.654318497968926,
+      "alert_relative_volume": 8.189606010567616
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7494.0,
+      "alert_pct_move": 2.784254560416952,
+      "alert_relative_volume": 6.505229663971561
+    },
+    {
+      "ticker": "GVT&D.NS",
+      "alert_price": 4448.0,
+      "alert_pct_move": 4.046783625730995,
+      "alert_relative_volume": 5.925808960473105
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 753.0999755859375,
+      "alert_pct_move": 2.5113932564815737,
+      "alert_relative_volume": 5.527861413283299
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4721.60009765625,
+      "alert_pct_move": 2.423050341195256,
+      "alert_relative_volume": 4.720471718134336
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3743.300048828125,
+      "alert_pct_move": 1.2770203707904222,
+      "alert_relative_volume": 4.643632345498743
+    },
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 52.15999984741211,
+      "alert_pct_move": 1.6565941363695873,
+      "alert_relative_volume": 4.610808633807001
+    }
+  ]
+}
