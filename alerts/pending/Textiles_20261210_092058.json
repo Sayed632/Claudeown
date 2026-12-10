@@ -1,0 +1,24 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-10T09:20:58.127041+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIDENT.NS",
+      "alert_price": 26.15999984741211,
+      "alert_pct_move": 3.562943825713944,
+      "alert_relative_volume": 11.56173761029856
+    },
+    {
+      "ticker": "KPRMILL.NS",
+      "alert_price": 1259.699951171875,
+      "alert_pct_move": 2.1157568176458894,
+      "alert_relative_volume": 7.499730609285879
+    },
+    {
+      "ticker": "VTL.NS",
+      "alert_price": 534.9000244140625,
+      "alert_pct_move": 1.2972326066560629,
+      "alert_relative_volume": 4.447755764019462
+    }
+  ]
+}
