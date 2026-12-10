@@ -1,0 +1,54 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-10T09:25:56.100423+05:30",
+  "stocks": [
+    {
+      "ticker": "MPHASIS.NS",
+      "alert_price": 2435.10009765625,
+      "alert_pct_move": -3.5183568336065356,
+      "alert_relative_volume": 16.768973652194553
+    },
+    {
+      "ticker": "BSOFT.NS",
+      "alert_price": 299.0,
+      "alert_pct_move": -3.781174577634755,
+      "alert_relative_volume": 6.638473298293112
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 4070.0,
+      "alert_pct_move": -2.631578947368421,
+      "alert_relative_volume": 5.342831325890752
+    },
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4511.2998046875,
+      "alert_pct_move": 1.309225346676398,
+      "alert_relative_volume": 5.091451792554406
+    },
+    {
+      "ticker": "KPITTECH.NS",
+      "alert_price": 574.9000244140625,
+      "alert_pct_move": -2.2278870044111394,
+      "alert_relative_volume": 4.709799348830566
+    },
+    {
+      "ticker": "ZENSARTECH.NS",
+      "alert_price": 600.3499755859375,
+      "alert_pct_move": -1.4931555400482053,
+      "alert_relative_volume": 3.861578697331498
+    },
+    {
+      "ticker": "WIPRO.NS",
+      "alert_price": 200.11000061035156,
+      "alert_pct_move": -2.046107402787304,
+      "alert_relative_volume": 3.529396440851412
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 430.8500061035156,
+      "alert_pct_move": -1.7781803035450274,
+      "alert_relative_volume": 3.355087939767253
+    }
+  ]
+}
