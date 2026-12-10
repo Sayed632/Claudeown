@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-10T09:26:07.183364+05:30",
+  "stocks": [
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 460.70001220703125,
+      "alert_pct_move": 5.314892982331547,
+      "alert_relative_volume": 126.41057344267638
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1732.300048828125,
+      "alert_pct_move": 4.317720962081091,
+      "alert_relative_volume": 12.95587318880866
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 774.0,
+      "alert_pct_move": 5.356288610664922,
+      "alert_relative_volume": 12.107750219023005
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 22555.0,
+      "alert_pct_move": -4.931506849315069,
+      "alert_relative_volume": 11.19979827646381
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 2056.39990234375,
+      "alert_pct_move": 1.973615354539928,
+      "alert_relative_volume": 9.608172055062411
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 32215.0,
+      "alert_pct_move": 3.585209003215434,
+      "alert_relative_volume": 8.949688251673887
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 742.4500122070312,
+      "alert_pct_move": 2.640497306386454,
+      "alert_relative_volume": 8.798566068484872
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 843.9000244140625,
+      "alert_pct_move": 2.1794405458178985,
+      "alert_relative_volume": 7.072711883093313
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 4760.0,
+      "alert_pct_move": 3.2560381100669153,
+      "alert_relative_volume": 6.938475544634571
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7453.5,
+      "alert_pct_move": 2.228775202304211,
+      "alert_relative_volume": 6.205511980515243
+    },
+    {
+      "ticker": "GVT&D.NS",
+      "alert_price": 4440.0,
+      "alert_pct_move": 3.8596491228070176,
+      "alert_relative_volume": 5.982491862064029
+    },
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3733.800048828125,
+      "alert_pct_move": 1.0199926997588913,
+      "alert_relative_volume": 5.788278028631163
+    }
+  ]
+}
