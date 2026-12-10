@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-10T09:25:55.045172+05:30",
+  "stocks": [
+    {
+      "ticker": "SWIGGY.NS",
+      "alert_price": 184.2899932861328,
+      "alert_pct_move": 1.0860598727739543,
+      "alert_relative_volume": 4.089964621330762
+    }
+  ]
+}
