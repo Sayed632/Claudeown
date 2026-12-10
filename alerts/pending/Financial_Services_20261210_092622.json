@@ -1,0 +1,24 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-10T09:26:22.928206+05:30",
+  "stocks": [
+    {
+      "ticker": "IEX.NS",
+      "alert_price": 112.70999908447266,
+      "alert_pct_move": 1.8249133602970975,
+      "alert_relative_volume": 3.57929262420207
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2588.5,
+      "alert_pct_move": -1.1872078369547774,
+      "alert_relative_volume": 3.1728296985091884
+    },
+    {
+      "ticker": "POLICYBZR.NS",
+      "alert_price": 1231.199951171875,
+      "alert_pct_move": 2.719837831633607,
+      "alert_relative_volume": 3.061140220885765
+    }
+  ]
+}
