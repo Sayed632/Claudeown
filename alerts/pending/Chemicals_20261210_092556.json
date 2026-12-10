@@ -1,0 +1,24 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-10T09:25:56.140432+05:30",
+  "stocks": [
+    {
+      "ticker": "LINDEINDIA.NS",
+      "alert_price": 6540.0,
+      "alert_pct_move": 2.878716375648891,
+      "alert_relative_volume": 10.332182456078925
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 359.3999938964844,
+      "alert_pct_move": 2.8767676019421184,
+      "alert_relative_volume": 4.683989707417422
+    },
+    {
+      "ticker": "SOLARINDS.NS",
+      "alert_price": 20545.0,
+      "alert_pct_move": 1.707920792079208,
+      "alert_relative_volume": 3.0442708183730365
+    }
+  ]
+}
