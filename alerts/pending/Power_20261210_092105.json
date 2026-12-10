@@ -1,0 +1,12 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-10T09:21:05.725342+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIPOWER.NS",
+      "alert_price": 188.1699981689453,
+      "alert_pct_move": 1.3301029947736387,
+      "alert_relative_volume": 6.986499349213371
+    }
+  ]
+}
