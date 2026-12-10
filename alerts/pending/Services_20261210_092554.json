@@ -1,0 +1,24 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-10T09:25:54.457671+05:30",
+  "stocks": [
+    {
+      "ticker": "MMTC.NS",
+      "alert_price": 54.27000045776367,
+      "alert_pct_move": 5.748247818553611,
+      "alert_relative_volume": 49.41747813796494
+    },
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 348.8500061035156,
+      "alert_pct_move": 1.2480100022904792,
+      "alert_relative_volume": 3.535009542509656
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1687.9000244140625,
+      "alert_pct_move": 1.9140245246208059,
+      "alert_relative_volume": 3.315896617269547
+    }
+  ]
+}
