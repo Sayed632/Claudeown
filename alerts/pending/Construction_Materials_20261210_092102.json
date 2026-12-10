@@ -1,0 +1,12 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-10T09:21:02.902069+05:30",
+  "stocks": [
+    {
+      "ticker": "GRASIM.NS",
+      "alert_price": 3202.89990234375,
+      "alert_pct_move": 2.029177884896933,
+      "alert_relative_volume": 4.472886211451184
+    }
+  ]
+}
