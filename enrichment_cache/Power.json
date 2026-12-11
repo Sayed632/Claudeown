@@ -1,8 +1,14 @@
 {
-  "ADANIPOWER.NS": {
-    "date": "2026-12-10"
+  "JSWENERGY.NS": {
+    "date": "2026-12-11"
   },
-  "POWERGRID.NS": {
-    "date": "2026-12-10"
+  "ACMESOLAR.NS": {
+    "date": "2026-12-11"
+  },
+  "SJVN.NS": {
+    "date": "2026-12-11"
+  },
+  "NTPCGREEN.NS": {
+    "date": "2026-12-11"
   }
 }

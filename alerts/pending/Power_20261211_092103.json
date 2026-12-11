@@ -1,0 +1,30 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-11T09:21:03.421651+05:30",
+  "stocks": [
+    {
+      "ticker": "JSWENERGY.NS",
+      "alert_price": 472.3999938964844,
+      "alert_pct_move": -1.2335341934062887,
+      "alert_relative_volume": 16.006570879297126
+    },
+    {
+      "ticker": "ACMESOLAR.NS",
+      "alert_price": 396.79998779296875,
+      "alert_pct_move": -2.5061455054130835,
+      "alert_relative_volume": 3.558376630430365
+    },
+    {
+      "ticker": "SJVN.NS",
+      "alert_price": 53.150001525878906,
+      "alert_pct_move": -1.3365461672205543,
+      "alert_relative_volume": 3.263483443796717
+    },
+    {
+      "ticker": "NTPCGREEN.NS",
+      "alert_price": 80.1500015258789,
+      "alert_pct_move": -1.4387582062666677,
+      "alert_relative_volume": 3.060434797572885
+    }
+  ]
+}
