@@ -1,0 +1,48 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-11T09:26:02.175942+05:30",
+  "stocks": [
+    {
+      "ticker": "CARBORUNIV.NS",
+      "alert_price": 1181.300048828125,
+      "alert_pct_move": 13.194717943997142,
+      "alert_relative_volume": 91.83918663466767
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 25025.0,
+      "alert_pct_move": 5.47945205479452,
+      "alert_relative_volume": 9.361122009172497
+    },
+    {
+      "ticker": "GVT&D.NS",
+      "alert_price": 4165.10009765625,
+      "alert_pct_move": -4.007833656228393,
+      "alert_relative_volume": 6.136398885511598
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 30545.0,
+      "alert_pct_move": -3.185419968304279,
+      "alert_relative_volume": 4.888731013727407
+    },
+    {
+      "ticker": "USHAMART.NS",
+      "alert_price": 441.25,
+      "alert_pct_move": -1.2753131337629213,
+      "alert_relative_volume": 4.109830217631272
+    },
+    {
+      "ticker": "ASTRAL.NS",
+      "alert_price": 1227.0,
+      "alert_pct_move": -1.7535450385099622,
+      "alert_relative_volume": 3.3169089900438555
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2206.89990234375,
+      "alert_pct_move": -1.7146166239614453,
+      "alert_relative_volume": 3.193598446765841
+    }
+  ]
+}
