@@ -1,0 +1,30 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-11T09:25:52.228889+05:30",
+  "stocks": [
+    {
+      "ticker": "CHENNPETRO.NS",
+      "alert_price": 1219.9000244140625,
+      "alert_pct_move": 2.152074551415605,
+      "alert_relative_volume": 18.149407382515523
+    },
+    {
+      "ticker": "HINDPETRO.NS",
+      "alert_price": 394.8500061035156,
+      "alert_pct_move": 2.611751203057214,
+      "alert_relative_volume": 9.451857947911359
+    },
+    {
+      "ticker": "BPCL.NS",
+      "alert_price": 300.6499938964844,
+      "alert_pct_move": 1.1778563257245986,
+      "alert_relative_volume": 6.630401557570481
+    },
+    {
+      "ticker": "IOC.NS",
+      "alert_price": 148.0,
+      "alert_pct_move": 1.4602076877436783,
+      "alert_relative_volume": 5.603828542852423
+    }
+  ]
+}
