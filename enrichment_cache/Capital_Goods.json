@@ -1,41 +1,23 @@
 {
-  "ELECON.NS": {
-    "date": "2026-12-10"
+  "CARBORUNIV.NS": {
+    "date": "2026-12-11"
   },
   "PTCIL.NS": {
-    "date": "2026-12-10"
-  },
-  "ZENTEC.NS": {
-    "date": "2026-12-10"
-  },
-  "SYRMA.NS": {
-    "date": "2026-12-10"
-  },
-  "POWERINDIA.NS": {
-    "date": "2026-12-10"
-  },
-  "TITAGARH.NS": {
-    "date": "2026-12-10"
-  },
-  "ABB.NS": {
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   "GVT&D.NS": {
-    "date": "2026-12-10"
+    "date": "2026-12-11"
+  },
+  "POWERINDIA.NS": {
+    "date": "2026-12-11"
+  },
+  "GRSE.NS": {
+    "date": "2026-12-11"
+  },
+  "JYOTICNC.NS": {
+    "date": "2026-12-11"
   },
   "HBLENGINE.NS": {
-    "date": "2026-12-10"
-  },
-  "DATAPATTNS.NS": {
-    "date": "2026-12-10"
-  },
-  "SIEMENS.NS": {
-    "date": "2026-12-10"
-  },
-  "INOXWIND.NS": {
-    "date": "2026-12-10"
-  },
-  "GRAPHITE.NS": {
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   }
 }

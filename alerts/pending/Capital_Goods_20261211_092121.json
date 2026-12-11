@@ -1,0 +1,48 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-11T09:21:21.464191+05:30",
+  "stocks": [
+    {
+      "ticker": "CARBORUNIV.NS",
+      "alert_price": 1167.5,
+      "alert_pct_move": 11.872367507913925,
+      "alert_relative_volume": 84.16839226035115
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 24900.0,
+      "alert_pct_move": 4.952581664910432,
+      "alert_relative_volume": 11.241038862721235
+    },
+    {
+      "ticker": "GVT&D.NS",
+      "alert_price": 4173.60009765625,
+      "alert_pct_move": -3.811935983953676,
+      "alert_relative_volume": 6.212292242506113
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 30535.0,
+      "alert_pct_move": -3.217115689381934,
+      "alert_relative_volume": 5.113041352977219
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2204.800048828125,
+      "alert_pct_move": -1.8081346433322119,
+      "alert_relative_volume": 3.246180171430108
+    },
+    {
+      "ticker": "JYOTICNC.NS",
+      "alert_price": 1148.199951171875,
+      "alert_pct_move": -4.004684005665793,
+      "alert_relative_volume": 3.119258964490737
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 740.6500244140625,
+      "alert_pct_move": -1.0090868310330399,
+      "alert_relative_volume": 3.0728454284512967
+    }
+  ]
+}
