@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-11T09:21:04.290517+05:30",
+  "stocks": [
+    {
+      "ticker": "MMTC.NS",
+      "alert_price": 52.09000015258789,
+      "alert_pct_move": -2.3068258613582184,
+      "alert_relative_volume": 4.019984579263632
+    }
+  ]
+}
