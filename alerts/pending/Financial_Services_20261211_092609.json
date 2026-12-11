@@ -1,0 +1,42 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-11T09:26:09.577342+05:30",
+  "stocks": [
+    {
+      "ticker": "CDSL.NS",
+      "alert_price": 1387.0,
+      "alert_pct_move": -3.270801563255943,
+      "alert_relative_volume": 7.246520760235696
+    },
+    {
+      "ticker": "JMFINANCIL.NS",
+      "alert_price": 106.8499984741211,
+      "alert_pct_move": -1.6385886258879274,
+      "alert_relative_volume": 4.719448468513715
+    },
+    {
+      "ticker": "RBLBANK.NS",
+      "alert_price": 411.25,
+      "alert_pct_move": -1.141826923076923,
+      "alert_relative_volume": 4.062388506459039
+    },
+    {
+      "ticker": "FIVESTAR.NS",
+      "alert_price": 360.6000061035156,
+      "alert_pct_move": -2.2499289591470633,
+      "alert_relative_volume": 4.018012401542667
+    },
+    {
+      "ticker": "CANFINHOME.NS",
+      "alert_price": 758.0999755859375,
+      "alert_pct_move": -2.111180368439706,
+      "alert_relative_volume": 3.528632059297736
+    },
+    {
+      "ticker": "UCOBANK.NS",
+      "alert_price": 24.270000457763672,
+      "alert_pct_move": -1.1405245946981144,
+      "alert_relative_volume": 3.3930822938420198
+    }
+  ]
+}
