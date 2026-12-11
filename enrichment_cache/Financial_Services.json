@@ -1,17 +1,17 @@
 {
-  "MFSL.NS": {
-    "date": "2026-12-10"
+  "JMFINANCIL.NS": {
+    "date": "2026-12-11"
+  },
+  "CDSL.NS": {
+    "date": "2026-12-11"
+  },
+  "AUBANK.NS": {
+    "date": "2026-12-11"
+  },
+  "FIVESTAR.NS": {
+    "date": "2026-12-11"
   },
   "MUTHOOTFIN.NS": {
-    "date": "2026-12-10"
-  },
-  "POLICYBZR.NS": {
-    "date": "2026-12-10"
-  },
-  "CANBK.NS": {
-    "date": "2026-12-10"
-  },
-  "IEX.NS": {
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   }
 }

@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-11T09:21:36.856116+05:30",
+  "stocks": [
+    {
+      "ticker": "JMFINANCIL.NS",
+      "alert_price": 106.9000015258789,
+      "alert_pct_move": -1.5925580146184064,
+      "alert_relative_volume": 6.702727485709272
+    },
+    {
+      "ticker": "CDSL.NS",
+      "alert_price": 1403.5,
+      "alert_pct_move": -2.1200937231648993,
+      "alert_relative_volume": 5.718023776767395
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 973.0,
+      "alert_pct_move": 2.3133543638275498,
+      "alert_relative_volume": 5.133550841692497
+    },
+    {
+      "ticker": "FIVESTAR.NS",
+      "alert_price": 359.8500061035156,
+      "alert_pct_move": -2.4532360918141496,
+      "alert_relative_volume": 3.9649852738530633
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2502.199951171875,
+      "alert_pct_move": -2.5357416904177494,
+      "alert_relative_volume": 3.218860101360322
+    }
+  ]
+}
