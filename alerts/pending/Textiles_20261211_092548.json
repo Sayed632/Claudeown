@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-11T09:25:48.696726+05:30",
+  "stocks": [
+    {
+      "ticker": "TRIDENT.NS",
+      "alert_price": 27.510000228881836,
+      "alert_pct_move": -1.397847293837999,
+      "alert_relative_volume": 5.720470362209232
+    }
+  ]
+}
