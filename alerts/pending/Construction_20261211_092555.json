@@ -1,0 +1,18 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-11T09:25:55.203081+05:30",
+  "stocks": [
+    {
+      "ticker": "IRB.NS",
+      "alert_price": 16.270000457763672,
+      "alert_pct_move": -1.2742663246710229,
+      "alert_relative_volume": 4.279842179746922
+    },
+    {
+      "ticker": "AFCONS.NS",
+      "alert_price": 214.36000061035156,
+      "alert_pct_move": -1.5477863332182367,
+      "alert_relative_volume": 3.055771453051806
+    }
+  ]
+}
