@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-11T09:26:01.382856+05:30",
+  "stocks": [
+    {
+      "ticker": "GLAND.NS",
+      "alert_price": 3359.89990234375,
+      "alert_pct_move": -3.72503520552823,
+      "alert_relative_volume": 5.874805454423561
+    },
+    {
+      "ticker": "NH.NS",
+      "alert_price": 2125.199951171875,
+      "alert_pct_move": 2.980084385090824,
+      "alert_relative_volume": 5.493930238788554
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1034.699951171875,
+      "alert_pct_move": 2.283508910976156,
+      "alert_relative_volume": 4.89833132416745
+    }
+  ]
+}
