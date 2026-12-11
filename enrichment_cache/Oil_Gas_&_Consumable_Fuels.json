@@ -1,5 +1,11 @@
 {
-  "PETRONET.NS": {
-    "date": "2026-12-09"
+  "CHENNPETRO.NS": {
+    "date": "2026-12-11"
+  },
+  "HINDPETRO.NS": {
+    "date": "2026-12-11"
+  },
+  "IOC.NS": {
+    "date": "2026-12-11"
   }
 }
