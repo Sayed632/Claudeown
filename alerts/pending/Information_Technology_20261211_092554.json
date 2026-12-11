@@ -1,0 +1,36 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-11T09:25:54.674472+05:30",
+  "stocks": [
+    {
+      "ticker": "BSOFT.NS",
+      "alert_price": 291.1499938964844,
+      "alert_pct_move": -1.3050868147510593,
+      "alert_relative_volume": 6.303286750401269
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 226.63999938964844,
+      "alert_pct_move": -1.7598602567405388,
+      "alert_relative_volume": 4.007431829994847
+    },
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4262.2998046875,
+      "alert_pct_move": -4.2825105616999775,
+      "alert_relative_volume": 3.7995530212318576
+    },
+    {
+      "ticker": "MPHASIS.NS",
+      "alert_price": 2426.89990234375,
+      "alert_pct_move": -3.843258597931068,
+      "alert_relative_volume": 3.29387484632658
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3955.10009765625,
+      "alert_pct_move": -1.9607321023502484,
+      "alert_relative_volume": 3.1438197718185514
+    }
+  ]
+}
