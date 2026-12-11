@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-11T09:25:52.627360+05:30",
+  "stocks": [
+    {
+      "ticker": "VEDL.NS",
+      "alert_price": 232.2899932861328,
+      "alert_pct_move": -2.0988792922216577,
+      "alert_relative_volume": 3.686206390766842
+    },
+    {
+      "ticker": "GMDCLTD.NS",
+      "alert_price": 436.6000061035156,
+      "alert_pct_move": -1.0426124152864011,
+      "alert_relative_volume": 3.095439484447443
+    }
+  ]
+}
