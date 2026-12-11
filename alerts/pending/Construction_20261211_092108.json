@@ -1,0 +1,18 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-11T09:21:08.956639+05:30",
+  "stocks": [
+    {
+      "ticker": "KEC.NS",
+      "alert_price": 324.1000061035156,
+      "alert_pct_move": 1.8381794512225058,
+      "alert_relative_volume": 15.47690868749646
+    },
+    {
+      "ticker": "IRB.NS",
+      "alert_price": 16.219999313354492,
+      "alert_pct_move": -1.5776713355815666,
+      "alert_relative_volume": 4.118106233372969
+    }
+  ]
+}
