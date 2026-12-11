@@ -1,0 +1,12 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-11T09:26:00.463764+05:30",
+  "stocks": [
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 836.4500122070312,
+      "alert_pct_move": 2.2805117012038734,
+      "alert_relative_volume": 4.020488529930249
+    }
+  ]
+}
