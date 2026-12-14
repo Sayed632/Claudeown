@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-14T09:26:22.920572+05:30",
+  "stocks": [
+    {
+      "ticker": "AFFLE.NS",
+      "alert_price": 1502.5,
+      "alert_pct_move": -3.5622593068035946,
+      "alert_relative_volume": 9.454152901157167
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 222.8800048828125,
+      "alert_pct_move": -1.2012906153068403,
+      "alert_relative_volume": 3.116962486093073
+    }
+  ]
+}
