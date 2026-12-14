@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-14T09:25:54.520384+05:30",
+  "stocks": [
+    {
+      "ticker": "TATACOMM.NS",
+      "alert_price": 1781.9000244140625,
+      "alert_pct_move": 2.738699223441666,
+      "alert_relative_volume": 8.182008343152466
+    }
+  ]
+}
