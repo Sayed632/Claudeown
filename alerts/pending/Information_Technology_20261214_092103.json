@@ -1,0 +1,42 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-14T09:21:03.516472+05:30",
+  "stocks": [
+    {
+      "ticker": "MPHASIS.NS",
+      "alert_price": 2425.199951171875,
+      "alert_pct_move": 1.0079113357715535,
+      "alert_relative_volume": 5.942233193981657
+    },
+    {
+      "ticker": "AFFLE.NS",
+      "alert_price": 1507.4000244140625,
+      "alert_pct_move": -3.247751963153883,
+      "alert_relative_volume": 4.434854069719318
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 222.38999938964844,
+      "alert_pct_move": -1.4185012634377654,
+      "alert_relative_volume": 3.343054284091567
+    },
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4457.89990234375,
+      "alert_pct_move": 1.9624391658712177,
+      "alert_relative_volume": 3.3280978660529907
+    },
+    {
+      "ticker": "ZENSARTECH.NS",
+      "alert_price": 581.5499877929688,
+      "alert_pct_move": -1.0548723448798383,
+      "alert_relative_volume": 3.2186280417944335
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 410.6499938964844,
+      "alert_pct_move": -1.0958617959476598,
+      "alert_relative_volume": 3.0180371674966597
+    }
+  ]
+}
