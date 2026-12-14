@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-14T09:21:17.982455+05:30",
+  "stocks": [
+    {
+      "ticker": "POONAWALLA.NS",
+      "alert_price": 513.5,
+      "alert_pct_move": 1.0627817027390922,
+      "alert_relative_volume": 6.99123180310561
+    },
+    {
+      "ticker": "ABSLAMC.NS",
+      "alert_price": 876.4500122070312,
+      "alert_pct_move": -2.1163738765175797,
+      "alert_relative_volume": 6.664520847066578
+    },
+    {
+      "ticker": "CANBK.NS",
+      "alert_price": 131.91000366210938,
+      "alert_pct_move": -3.007350248448989,
+      "alert_relative_volume": 5.574774743305167
+    },
+    {
+      "ticker": "UNIONBANK.NS",
+      "alert_price": 204.66000366210938,
+      "alert_pct_move": -4.06861949225581,
+      "alert_relative_volume": 5.184543482033897
+    },
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 159.41000366210938,
+      "alert_pct_move": 1.2062784721835396,
+      "alert_relative_volume": 5.01255879968605
+    },
+    {
+      "ticker": "PNB.NS",
+      "alert_price": 145.25,
+      "alert_pct_move": -3.7760828509301696,
+      "alert_relative_volume": 4.6963227950869415
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 173.83999633789062,
+      "alert_pct_move": -2.936912108526025,
+      "alert_relative_volume": 4.593149202985299
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 103.9800033569336,
+      "alert_pct_move": -2.9675253793409446,
+      "alert_relative_volume": 4.592846941349732
+    },
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4010.300048828125,
+      "alert_pct_move": -2.3426263526573723,
+      "alert_relative_volume": 4.399111778938848
+    },
+    {
+      "ticker": "BANKBARODA.NS",
+      "alert_price": 296.6000061035156,
+      "alert_pct_move": -1.3798815948410224,
+      "alert_relative_volume": 3.706947670189572
+    },
+    {
+      "ticker": "INDIANB.NS",
+      "alert_price": 910.25,
+      "alert_pct_move": -1.9496931181059725,
+      "alert_relative_volume": 3.17450788509373
+    },
+    {
+      "ticker": "SBIN.NS",
+      "alert_price": 1124.300048828125,
+      "alert_pct_move": -1.4636241167287467,
+      "alert_relative_volume": 3.074938711407616
+    }
+  ]
+}

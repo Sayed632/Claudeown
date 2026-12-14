@@ -1,26 +1,38 @@
 {
-  "JMFINANCIL.NS": {
-    "date": "2026-12-11"
+  "POONAWALLA.NS": {
+    "date": "2026-12-14"
   },
-  "CDSL.NS": {
-    "date": "2026-12-11"
+  "ABSLAMC.NS": {
+    "date": "2026-12-14"
   },
-  "AUBANK.NS": {
-    "date": "2026-12-11"
+  "CANBK.NS": {
+    "date": "2026-12-14"
   },
-  "FIVESTAR.NS": {
-    "date": "2026-12-11"
+  "UNIONBANK.NS": {
+    "date": "2026-12-14"
   },
-  "MUTHOOTFIN.NS": {
-    "date": "2026-12-11"
+  "BANDHANBNK.NS": {
+    "date": "2026-12-14"
   },
-  "RBLBANK.NS": {
-    "date": "2026-12-11"
+  "PNB.NS": {
+    "date": "2026-12-14"
   },
-  "CANFINHOME.NS": {
-    "date": "2026-12-11"
+  "BANKINDIA.NS": {
+    "date": "2026-12-14"
   },
-  "UCOBANK.NS": {
-    "date": "2026-12-11"
+  "MAHABANK.NS": {
+    "date": "2026-12-14"
+  },
+  "MCX.NS": {
+    "date": "2026-12-14"
+  },
+  "BANKBARODA.NS": {
+    "date": "2026-12-14"
+  },
+  "INDIANB.NS": {
+    "date": "2026-12-14"
+  },
+  "SBIN.NS": {
+    "date": "2026-12-14"
   }
 }
