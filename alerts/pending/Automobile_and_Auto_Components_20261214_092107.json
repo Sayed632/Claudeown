@@ -1,0 +1,78 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-14T09:21:07.882845+05:30",
+  "stocks": [
+    {
+      "ticker": "ENDURANCE.NS",
+      "alert_price": 3022.60009765625,
+      "alert_pct_move": 9.601858152865244,
+      "alert_relative_volume": 78.65911935018397
+    },
+    {
+      "ticker": "HEROMOTOCO.NS",
+      "alert_price": 5228.0,
+      "alert_pct_move": -4.988641526578828,
+      "alert_relative_volume": 13.21242399868022
+    },
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 741.0499877929688,
+      "alert_pct_move": 2.383255083023583,
+      "alert_relative_volume": 9.60495444978454
+    },
+    {
+      "ticker": "TVSMOTOR.NS",
+      "alert_price": 4292.39990234375,
+      "alert_pct_move": -4.187502179827009,
+      "alert_relative_volume": 8.239430442306855
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 858.9000244140625,
+      "alert_pct_move": 2.329189181720939,
+      "alert_relative_volume": 7.654878173499241
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 58250.0,
+      "alert_pct_move": 2.3725834797891037,
+      "alert_relative_volume": 7.566833432653795
+    },
+    {
+      "ticker": "ZFCVINDIA.NS",
+      "alert_price": 2094.699951171875,
+      "alert_pct_move": 1.3106912476133235,
+      "alert_relative_volume": 7.3461769504654
+    },
+    {
+      "ticker": "EXIDEIND.NS",
+      "alert_price": 400.0,
+      "alert_pct_move": 2.9998696313600783,
+      "alert_relative_volume": 7.337080422475686
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "alert_price": 1003.25,
+      "alert_pct_move": 2.101569807362209,
+      "alert_relative_volume": 5.886400249176009
+    },
+    {
+      "ticker": "ARE&M.NS",
+      "alert_price": 729.5,
+      "alert_pct_move": 1.8570214418153534,
+      "alert_relative_volume": 5.303339061802202
+    },
+    {
+      "ticker": "BALKRISIND.NS",
+      "alert_price": 2410.199951171875,
+      "alert_pct_move": 2.257104419680738,
+      "alert_relative_volume": 4.60016614595561
+    },
+    {
+      "ticker": "ATHERENERG.NS",
+      "alert_price": 1980.0,
+      "alert_pct_move": -2.0771513353115725,
+      "alert_relative_volume": 3.375806762252021
+    }
+  ]
+}
