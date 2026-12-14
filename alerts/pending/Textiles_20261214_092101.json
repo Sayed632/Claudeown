@@ -1,0 +1,24 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-14T09:21:01.902601+05:30",
+  "stocks": [
+    {
+      "ticker": "ALOKINDS.NS",
+      "alert_price": 8.0,
+      "alert_pct_move": 1.265821562346669,
+      "alert_relative_volume": 6.856849756940971
+    },
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 289.20001220703125,
+      "alert_pct_move": 2.0105863164131392,
+      "alert_relative_volume": 3.7334734217359746
+    },
+    {
+      "ticker": "VTL.NS",
+      "alert_price": 533.5499877929688,
+      "alert_pct_move": 1.3968026255091919,
+      "alert_relative_volume": 3.2097996054272313
+    }
+  ]
+}
