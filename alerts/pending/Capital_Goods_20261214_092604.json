@@ -1,0 +1,24 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-14T09:26:04.633624+05:30",
+  "stocks": [
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1336.699951171875,
+      "alert_pct_move": -1.0071907846002832,
+      "alert_relative_volume": 8.222366638978567
+    },
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2163.800048828125,
+      "alert_pct_move": -1.7615566652072467,
+      "alert_relative_volume": 3.772692657834599
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 754.5499877929688,
+      "alert_pct_move": 1.2411109823564745,
+      "alert_relative_volume": 3.1892785542132347
+    }
+  ]
+}
