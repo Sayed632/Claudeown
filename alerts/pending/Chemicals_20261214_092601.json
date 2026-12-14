@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-14T09:26:01.770953+05:30",
+  "stocks": [
+    {
+      "ticker": "PIIND.NS",
+      "alert_price": 1365.0,
+      "alert_pct_move": 1.253618034279474,
+      "alert_relative_volume": 11.142140726066962
+    },
+    {
+      "ticker": "SOLARINDS.NS",
+      "alert_price": 19705.0,
+      "alert_pct_move": -1.5980024968789013,
+      "alert_relative_volume": 3.0599328105170804
+    }
+  ]
+}
