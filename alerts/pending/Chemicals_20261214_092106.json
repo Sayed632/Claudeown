@@ -1,0 +1,12 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-14T09:21:06.753498+05:30",
+  "stocks": [
+    {
+      "ticker": "SOLARINDS.NS",
+      "alert_price": 19695.0,
+      "alert_pct_move": -1.647940074906367,
+      "alert_relative_volume": 3.522458596607008
+    }
+  ]
+}
