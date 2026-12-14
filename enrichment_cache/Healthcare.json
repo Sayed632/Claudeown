@@ -1,11 +1,32 @@
 {
-  "GLAND.NS": {
-    "date": "2026-12-11"
-  },
-  "NH.NS": {
-    "date": "2026-12-11"
+  "NATCOPHARM.NS": {
+    "date": "2026-12-14"
   },
   "APLLTD.NS": {
-    "date": "2026-12-11"
+    "date": "2026-12-14"
+  },
+  "SUNPHARMA.NS": {
+    "date": "2026-12-14"
+  },
+  "AJANTPHARM.NS": {
+    "date": "2026-12-14"
+  },
+  "GLENMARK.NS": {
+    "date": "2026-12-14"
+  },
+  "NEULANDLAB.NS": {
+    "date": "2026-12-14"
+  },
+  "POLYMED.NS": {
+    "date": "2026-12-14"
+  },
+  "ONESOURCE.NS": {
+    "date": "2026-12-14"
+  },
+  "IPCALAB.NS": {
+    "date": "2026-12-14"
+  },
+  "SYNGENE.NS": {
+    "date": "2026-12-14"
   }
 }

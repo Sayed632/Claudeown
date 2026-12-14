@@ -1,0 +1,66 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-14T09:21:09.826817+05:30",
+  "stocks": [
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 853.8499755859375,
+      "alert_pct_move": 5.556922958981871,
+      "alert_relative_volume": 52.71815537360965
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1091.0,
+      "alert_pct_move": 6.3145636241871,
+      "alert_relative_volume": 28.284555946425467
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "alert_price": 1982.4000244140625,
+      "alert_pct_move": 2.8749363992767254,
+      "alert_relative_volume": 11.581134926464635
+    },
+    {
+      "ticker": "AJANTPHARM.NS",
+      "alert_price": 3382.0,
+      "alert_pct_move": 2.2957533075770065,
+      "alert_relative_volume": 6.688085182158915
+    },
+    {
+      "ticker": "GLENMARK.NS",
+      "alert_price": 3060.10009765625,
+      "alert_pct_move": 1.3412372065902118,
+      "alert_relative_volume": 6.492729231080373
+    },
+    {
+      "ticker": "NEULANDLAB.NS",
+      "alert_price": 22425.0,
+      "alert_pct_move": 2.001364566750057,
+      "alert_relative_volume": 5.1635395816378145
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1569.699951171875,
+      "alert_pct_move": 1.3428837516921701,
+      "alert_relative_volume": 3.5536124840522003
+    },
+    {
+      "ticker": "ONESOURCE.NS",
+      "alert_price": 1383.699951171875,
+      "alert_pct_move": -1.9834243088807042,
+      "alert_relative_volume": 3.316279038224387
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "alert_price": 1770.9000244140625,
+      "alert_pct_move": -2.3652014146641855,
+      "alert_relative_volume": 3.3095921114292097
+    },
+    {
+      "ticker": "SYNGENE.NS",
+      "alert_price": 454.70001220703125,
+      "alert_pct_move": 2.5716275046203187,
+      "alert_relative_volume": 3.0116782405050784
+    }
+  ]
+}
