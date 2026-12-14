@@ -1,0 +1,30 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-14T09:25:51.872777+05:30",
+  "stocks": [
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 239.61000061035156,
+      "alert_pct_move": 1.1140648082242535,
+      "alert_relative_volume": 4.974652607884558
+    },
+    {
+      "ticker": "EIHOTEL.NS",
+      "alert_price": 369.8500061035156,
+      "alert_pct_move": 1.844971036662356,
+      "alert_relative_volume": 4.314760707152896
+    },
+    {
+      "ticker": "SWIGGY.NS",
+      "alert_price": 214.49000549316406,
+      "alert_pct_move": -1.2613314405307245,
+      "alert_relative_volume": 3.737669470859575
+    },
+    {
+      "ticker": "DMART.NS",
+      "alert_price": 3583.699951171875,
+      "alert_pct_move": 1.3776506696428572,
+      "alert_relative_volume": 3.702201249339422
+    }
+  ]
+}
