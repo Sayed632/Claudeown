@@ -1,0 +1,30 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-14T09:25:50.476947+05:30",
+  "stocks": [
+    {
+      "ticker": "GMRAIRPORT.NS",
+      "alert_price": 94.88999938964844,
+      "alert_pct_move": -1.4846348730341854,
+      "alert_relative_volume": 4.885411867239544
+    },
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 324.45001220703125,
+      "alert_pct_move": -2.2299212778004467,
+      "alert_relative_volume": 4.746213255824215
+    },
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 241.8000030517578,
+      "alert_pct_move": -1.2577596249757608,
+      "alert_relative_volume": 3.569439425875775
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1617.0,
+      "alert_pct_move": 2.154272225661263,
+      "alert_relative_volume": 3.249529933437389
+    }
+  ]
+}
