@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-14T09:26:12.156501+05:30",
+  "stocks": [
+    {
+      "ticker": "UNIONBANK.NS",
+      "alert_price": 204.38999938964844,
+      "alert_pct_move": -4.195180042127247,
+      "alert_relative_volume": 7.148787063277311
+    },
+    {
+      "ticker": "POONAWALLA.NS",
+      "alert_price": 514.25,
+      "alert_pct_move": 1.2103904394032683,
+      "alert_relative_volume": 7.058837460853402
+    },
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 160.14999389648438,
+      "alert_pct_move": 1.6760837291082895,
+      "alert_relative_volume": 6.7878990200514115
+    },
+    {
+      "ticker": "ABSLAMC.NS",
+      "alert_price": 877.3499755859375,
+      "alert_pct_move": -2.0158642322951357,
+      "alert_relative_volume": 6.615001573080842
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 966.2999877929688,
+      "alert_pct_move": 1.1726533863808586,
+      "alert_relative_volume": 5.4084577288766384
+    },
+    {
+      "ticker": "CANBK.NS",
+      "alert_price": 132.0800018310547,
+      "alert_pct_move": -2.8823515948127296,
+      "alert_relative_volume": 4.4597324546880275
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 104.4800033569336,
+      "alert_pct_move": -2.5009333833416063,
+      "alert_relative_volume": 4.3927181447513215
+    },
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4010.0,
+      "alert_pct_move": -2.349933032996469,
+      "alert_relative_volume": 4.357859801486406
+    },
+    {
+      "ticker": "PNB.NS",
+      "alert_price": 145.74000549316406,
+      "alert_pct_move": -3.451468407027878,
+      "alert_relative_volume": 3.8794553075769294
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 174.55999755859375,
+      "alert_pct_move": -2.534901390398533,
+      "alert_relative_volume": 3.6748831610294888
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "alert_price": 991.7000122070312,
+      "alert_pct_move": 1.7389086644812775,
+      "alert_relative_volume": 3.1967410258737057
+    },
+    {
+      "ticker": "BANKBARODA.NS",
+      "alert_price": 297.1000061035156,
+      "alert_pct_move": -1.2136305557720284,
+      "alert_relative_volume": 3.1301747878905966
+    }
+  ]
+}
