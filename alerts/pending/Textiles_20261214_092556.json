@@ -1,0 +1,24 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-14T09:25:56.114548+05:30",
+  "stocks": [
+    {
+      "ticker": "KPRMILL.NS",
+      "alert_price": 1258.5999755859375,
+      "alert_pct_move": 1.4018711809998319,
+      "alert_relative_volume": 5.305988648444212
+    },
+    {
+      "ticker": "ALOKINDS.NS",
+      "alert_price": 8.050000190734863,
+      "alert_pct_move": 1.8987353614766647,
+      "alert_relative_volume": 4.428591736120322
+    },
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 289.29998779296875,
+      "alert_pct_move": 2.045851073357584,
+      "alert_relative_volume": 3.363915264037935
+    }
+  ]
+}
