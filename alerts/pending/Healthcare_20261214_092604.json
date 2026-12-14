@@ -1,0 +1,66 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-14T09:26:04.769475+05:30",
+  "stocks": [
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 848.0,
+      "alert_pct_move": 4.83372164740137,
+      "alert_relative_volume": 59.42352684689034
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1075.0,
+      "alert_pct_move": 4.755413286893797,
+      "alert_relative_volume": 25.097991806488743
+    },
+    {
+      "ticker": "SUNPHARMA.NS",
+      "alert_price": 1989.4000244140625,
+      "alert_pct_move": 3.238195351015179,
+      "alert_relative_volume": 11.587808902584134
+    },
+    {
+      "ticker": "AJANTPHARM.NS",
+      "alert_price": 3360.89990234375,
+      "alert_pct_move": 1.6575361625120941,
+      "alert_relative_volume": 4.849287043944329
+    },
+    {
+      "ticker": "SYNGENE.NS",
+      "alert_price": 457.70001220703125,
+      "alert_pct_move": 3.2483701354820793,
+      "alert_relative_volume": 4.719206066180731
+    },
+    {
+      "ticker": "APOLLOHOSP.NS",
+      "alert_price": 9475.5,
+      "alert_pct_move": 1.233974358974359,
+      "alert_relative_volume": 4.497197364155701
+    },
+    {
+      "ticker": "NEULANDLAB.NS",
+      "alert_price": 22385.0,
+      "alert_pct_move": 1.8194223334091426,
+      "alert_relative_volume": 4.368062540367491
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "alert_price": 1777.4000244140625,
+      "alert_pct_move": -2.006837767899506,
+      "alert_relative_volume": 4.176728572933891
+    },
+    {
+      "ticker": "ONESOURCE.NS",
+      "alert_price": 1384.9000244140625,
+      "alert_pct_move": -1.8984152217024195,
+      "alert_relative_volume": 3.4443170141528108
+    },
+    {
+      "ticker": "ASTERDM.NS",
+      "alert_price": 806.5499877929688,
+      "alert_pct_move": 1.638208077622906,
+      "alert_relative_volume": 3.4091584428479065
+    }
+  ]
+}
