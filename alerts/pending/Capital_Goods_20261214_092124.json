@@ -1,0 +1,18 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-14T09:21:24.451779+05:30",
+  "stocks": [
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2154.0,
+      "alert_pct_move": -2.2064875829236796,
+      "alert_relative_volume": 3.92265271264415
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 755.0,
+      "alert_pct_move": 1.3014909923392812,
+      "alert_relative_volume": 3.294621177154321
+    }
+  ]
+}
