@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-14T09:20:56.427046+05:30",
+  "stocks": [
+    {
+      "ticker": "PRESTIGE.NS",
+      "alert_price": 1785.699951171875,
+      "alert_pct_move": 1.5179051263146675,
+      "alert_relative_volume": 4.081699886436214
+    }
+  ]
+}
