@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-14T09:20:56.328497+05:30",
+  "stocks": [
+    {
+      "ticker": "NBCC.NS",
+      "alert_price": 75.88999938964844,
+      "alert_pct_move": 2.6233975949506303,
+      "alert_relative_volume": 6.071292693968246
+    }
+  ]
+}
