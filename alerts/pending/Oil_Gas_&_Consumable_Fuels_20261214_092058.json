@@ -1,0 +1,30 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-14T09:20:58.565014+05:30",
+  "stocks": [
+    {
+      "ticker": "MGL.NS",
+      "alert_price": 1116.5,
+      "alert_pct_move": 3.4658535131329944,
+      "alert_relative_volume": 12.511899747869585
+    },
+    {
+      "ticker": "IGL.NS",
+      "alert_price": 153.97999572753906,
+      "alert_pct_move": 1.8723135595975111,
+      "alert_relative_volume": 7.172828434018674
+    },
+    {
+      "ticker": "MRPL.NS",
+      "alert_price": 154.42999267578125,
+      "alert_pct_move": -1.0634913838526443,
+      "alert_relative_volume": 4.917099240932903
+    },
+    {
+      "ticker": "CHENNPETRO.NS",
+      "alert_price": 1145.0,
+      "alert_pct_move": -2.5366060256680147,
+      "alert_relative_volume": 4.578922641777469
+    }
+  ]
+}
