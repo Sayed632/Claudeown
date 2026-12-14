@@ -1,0 +1,78 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-14T09:25:52.017327+05:30",
+  "stocks": [
+    {
+      "ticker": "ENDURANCE.NS",
+      "alert_price": 2985.89990234375,
+      "alert_pct_move": 8.271080189898166,
+      "alert_relative_volume": 114.85336794597008
+    },
+    {
+      "ticker": "HEROMOTOCO.NS",
+      "alert_price": 5231.0,
+      "alert_pct_move": -4.934120854157201,
+      "alert_relative_volume": 12.319073258901586
+    },
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 743.0,
+      "alert_pct_move": 2.6526682137114244,
+      "alert_relative_volume": 9.494929966851894
+    },
+    {
+      "ticker": "ARE&M.NS",
+      "alert_price": 732.3499755859375,
+      "alert_pct_move": 2.2549515643177336,
+      "alert_relative_volume": 8.892099947802802
+    },
+    {
+      "ticker": "TVSMOTOR.NS",
+      "alert_price": 4266.10009765625,
+      "alert_pct_move": -4.7745513916015625,
+      "alert_relative_volume": 7.369582928372157
+    },
+    {
+      "ticker": "EXIDEIND.NS",
+      "alert_price": 400.04998779296875,
+      "alert_pct_move": 3.0127414717574297,
+      "alert_relative_volume": 7.260349428365288
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 57965.0,
+      "alert_pct_move": 1.8717047451669595,
+      "alert_relative_volume": 7.124272291010981
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 854.4500122070312,
+      "alert_pct_move": 1.7990155549301878,
+      "alert_relative_volume": 6.718211224421586
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "alert_price": 1001.0499877929688,
+      "alert_pct_move": 1.8776727727913143,
+      "alert_relative_volume": 6.218765673591034
+    },
+    {
+      "ticker": "ZFCVINDIA.NS",
+      "alert_price": 2100.5,
+      "alert_pct_move": 1.591212071475719,
+      "alert_relative_volume": 5.027036160865157
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 25340.0,
+      "alert_pct_move": 2.924451665312754,
+      "alert_relative_volume": 4.559585016635995
+    },
+    {
+      "ticker": "SUNDRMFAST.NS",
+      "alert_price": 1093.300048828125,
+      "alert_pct_move": 1.7780765708854451,
+      "alert_relative_volume": 4.257933124680458
+    }
+  ]
+}
