@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-14T09:21:00.104402+05:30",
+  "stocks": [
+    {
+      "ticker": "GMRAIRPORT.NS",
+      "alert_price": 95.0,
+      "alert_pct_move": -1.370431581194398,
+      "alert_relative_volume": 4.781090074962655
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1616.699951171875,
+      "alert_pct_move": 2.1353165857915837,
+      "alert_relative_volume": 3.0439212861076297
+    }
+  ]
+}
