@@ -1,0 +1,42 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-14T09:21:07.955948+05:30",
+  "stocks": [
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 240.8800048828125,
+      "alert_pct_move": 1.6499994269180827,
+      "alert_relative_volume": 7.07136859192346
+    },
+    {
+      "ticker": "EIHOTEL.NS",
+      "alert_price": 368.6000061035156,
+      "alert_pct_move": 1.5007606494920585,
+      "alert_relative_volume": 5.611282533577082
+    },
+    {
+      "ticker": "LEMONTREE.NS",
+      "alert_price": 125.55000305175781,
+      "alert_pct_move": 1.152111080834761,
+      "alert_relative_volume": 5.5707631316110175
+    },
+    {
+      "ticker": "DBREALTY.NS",
+      "alert_price": 83.76000213623047,
+      "alert_pct_move": -1.3311311833461523,
+      "alert_relative_volume": 3.6485886549043256
+    },
+    {
+      "ticker": "DMART.NS",
+      "alert_price": 3584.39990234375,
+      "alert_pct_move": 1.3974512685643563,
+      "alert_relative_volume": 3.635079253320363
+    },
+    {
+      "ticker": "SAPPHIRE.NS",
+      "alert_price": 209.02000427246094,
+      "alert_pct_move": -1.3218784604572478,
+      "alert_relative_volume": 3.103303789144111
+    }
+  ]
+}
