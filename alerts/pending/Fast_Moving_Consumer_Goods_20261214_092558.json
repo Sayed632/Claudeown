@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-14T09:25:58.969053+05:30",
+  "stocks": [
+    {
+      "ticker": "PATANJALI.NS",
+      "alert_price": 342.5,
+      "alert_pct_move": 2.6986506746626686,
+      "alert_relative_volume": 24.203705956547974
+    }
+  ]
+}
