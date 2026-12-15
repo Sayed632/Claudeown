@@ -1,0 +1,48 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-15T09:26:14.967922+05:30",
+  "stocks": [
+    {
+      "ticker": "MOTILALOFS.NS",
+      "alert_price": 1308.800048828125,
+      "alert_pct_move": 1.034431385017429,
+      "alert_relative_volume": 7.433999244356286
+    },
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 160.22000122070312,
+      "alert_pct_move": 1.5915252044785042,
+      "alert_relative_volume": 5.489794522489586
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "alert_price": 1000.1500244140625,
+      "alert_pct_move": 2.6057988626891513,
+      "alert_relative_volume": 5.145404276019703
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 977.7000122070312,
+      "alert_pct_move": 2.366248267070577,
+      "alert_relative_volume": 5.139184539640831
+    },
+    {
+      "ticker": "NIACL.NS",
+      "alert_price": 141.5500030517578,
+      "alert_pct_move": -1.29698107722941,
+      "alert_relative_volume": 4.7660118293968905
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 326.75,
+      "alert_pct_move": 3.238546603475513,
+      "alert_relative_volume": 4.258697724405203
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 209.94000244140625,
+      "alert_pct_move": 1.567491795355644,
+      "alert_relative_volume": 3.000809628238843
+    }
+  ]
+}
