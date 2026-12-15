@@ -1,44 +1,29 @@
 {
-  "POONAWALLA.NS": {
-    "date": "2026-12-14"
+  "CHOICEIN.NS": {
+    "date": "2026-12-15"
   },
-  "ABSLAMC.NS": {
-    "date": "2026-12-14"
-  },
-  "CANBK.NS": {
-    "date": "2026-12-14"
-  },
-  "UNIONBANK.NS": {
-    "date": "2026-12-14"
-  },
-  "BANDHANBNK.NS": {
-    "date": "2026-12-14"
-  },
-  "PNB.NS": {
-    "date": "2026-12-14"
-  },
-  "BANKINDIA.NS": {
-    "date": "2026-12-14"
-  },
-  "MAHABANK.NS": {
-    "date": "2026-12-14"
-  },
-  "MCX.NS": {
-    "date": "2026-12-14"
-  },
-  "BANKBARODA.NS": {
-    "date": "2026-12-14"
-  },
-  "INDIANB.NS": {
-    "date": "2026-12-14"
-  },
-  "SBIN.NS": {
-    "date": "2026-12-14"
+  "MOTILALOFS.NS": {
+    "date": "2026-12-15"
   },
   "AUBANK.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
+  },
+  "BANDHANBNK.NS": {
+    "date": "2026-12-15"
   },
   "INDUSINDBK.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
+  },
+  "KARURVYSYA.NS": {
+    "date": "2026-12-15"
+  },
+  "UNIONBANK.NS": {
+    "date": "2026-12-15"
+  },
+  "CUB.NS": {
+    "date": "2026-12-15"
+  },
+  "NAM-INDIA.NS": {
+    "date": "2026-12-15"
   }
 }

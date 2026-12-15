@@ -1,0 +1,60 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-15T09:21:14.680805+05:30",
+  "stocks": [
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 779.2000122070312,
+      "alert_pct_move": 1.273718154666286,
+      "alert_relative_volume": 20.967466700000458
+    },
+    {
+      "ticker": "MOTILALOFS.NS",
+      "alert_price": 1310.5,
+      "alert_pct_move": 1.1656612089973941,
+      "alert_relative_volume": 8.984779176618224
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 983.9000244140625,
+      "alert_pct_move": 3.0153962479641634,
+      "alert_relative_volume": 7.218320684499128
+    },
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 160.22000122070312,
+      "alert_pct_move": 1.5915252044785042,
+      "alert_relative_volume": 6.075728612464696
+    },
+    {
+      "ticker": "INDUSINDBK.NS",
+      "alert_price": 1000.5999755859375,
+      "alert_pct_move": 2.6519595369004874,
+      "alert_relative_volume": 5.69999348597844
+    },
+    {
+      "ticker": "KARURVYSYA.NS",
+      "alert_price": 327.1000061035156,
+      "alert_pct_move": 3.349133050083926,
+      "alert_relative_volume": 5.6426562699945775
+    },
+    {
+      "ticker": "UNIONBANK.NS",
+      "alert_price": 205.8000030517578,
+      "alert_pct_move": 1.5995287974995351,
+      "alert_relative_volume": 3.520421752421242
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 211.36000061035156,
+      "alert_pct_move": 2.254476889651935,
+      "alert_relative_volume": 3.4120490717433265
+    },
+    {
+      "ticker": "NAM-INDIA.NS",
+      "alert_price": 1048.0,
+      "alert_pct_move": -1.2438703146658077,
+      "alert_relative_volume": 3.1244790163387814
+    }
+  ]
+}
