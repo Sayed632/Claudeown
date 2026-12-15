@@ -1,0 +1,30 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-15T09:25:52.493663+05:30",
+  "stocks": [
+    {
+      "ticker": "IDEA.NS",
+      "alert_price": 11.670000076293945,
+      "alert_pct_move": 2.910052198109942,
+      "alert_relative_volume": 6.396324605309476
+    },
+    {
+      "ticker": "TATACOMM.NS",
+      "alert_price": 1858.800048828125,
+      "alert_pct_move": -1.3532876579745798,
+      "alert_relative_volume": 5.797775536806479
+    },
+    {
+      "ticker": "INDUSTOWER.NS",
+      "alert_price": 385.8999938964844,
+      "alert_pct_move": 2.9066650390625,
+      "alert_relative_volume": 5.453970540384314
+    },
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 175.75,
+      "alert_pct_move": -1.3084017335451126,
+      "alert_relative_volume": 3.352307209434272
+    }
+  ]
+}
