@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-15T09:26:11.031344+05:30",
+  "stocks": [
+    {
+      "ticker": "LTFOODS.NS",
+      "alert_price": 425.0,
+      "alert_pct_move": 2.0898420519190304,
+      "alert_relative_volume": 33.320154670554906
+    },
+    {
+      "ticker": "PATANJALI.NS",
+      "alert_price": 342.95001220703125,
+      "alert_pct_move": -3.1077834780708855,
+      "alert_relative_volume": 5.537769509137076
+    }
+  ]
+}
