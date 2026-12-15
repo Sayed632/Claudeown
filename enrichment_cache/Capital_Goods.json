@@ -1,11 +1,20 @@
 {
-  "WELCORP.NS": {
-    "date": "2026-12-14"
-  },
-  "HBLENGINE.NS": {
-    "date": "2026-12-14"
+  "ELGIEQUIP.NS": {
+    "date": "2026-12-15"
   },
   "SHYAMMETL.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
+  },
+  "ASHOKLEY.NS": {
+    "date": "2026-12-15"
+  },
+  "HONAUT.NS": {
+    "date": "2026-12-15"
+  },
+  "GRAPHITE.NS": {
+    "date": "2026-12-15"
+  },
+  "APARINDS.NS": {
+    "date": "2026-12-15"
   }
 }

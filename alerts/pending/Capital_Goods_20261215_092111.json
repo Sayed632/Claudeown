@@ -1,0 +1,42 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-15T09:21:11.324371+05:30",
+  "stocks": [
+    {
+      "ticker": "ELGIEQUIP.NS",
+      "alert_price": 588.7000122070312,
+      "alert_pct_move": 4.555550123463267,
+      "alert_relative_volume": 29.504475213621355
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1288.199951171875,
+      "alert_pct_move": -4.598985070773296,
+      "alert_relative_volume": 5.408140568361461
+    },
+    {
+      "ticker": "ASHOKLEY.NS",
+      "alert_price": 152.55999755859375,
+      "alert_pct_move": 1.0799741349712901,
+      "alert_relative_volume": 4.407535240827611
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 28470.0,
+      "alert_pct_move": -1.4708427063505798,
+      "alert_relative_volume": 3.8334082228712654
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 786.5999755859375,
+      "alert_pct_move": -3.667872470120579,
+      "alert_relative_volume": 3.424363717668052
+    },
+    {
+      "ticker": "APARINDS.NS",
+      "alert_price": 15097.0,
+      "alert_pct_move": 2.4915139171758316,
+      "alert_relative_volume": 3.0672463832981016
+    }
+  ]
+}
