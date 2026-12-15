@@ -1,23 +1,5 @@
 {
-  "BLS.NS": {
-    "date": "2026-12-14"
-  },
-  "EIHOTEL.NS": {
-    "date": "2026-12-14"
-  },
-  "LEMONTREE.NS": {
-    "date": "2026-12-14"
-  },
-  "DBREALTY.NS": {
-    "date": "2026-12-14"
-  },
-  "DMART.NS": {
-    "date": "2026-12-14"
-  },
-  "SAPPHIRE.NS": {
-    "date": "2026-12-14"
-  },
-  "SWIGGY.NS": {
-    "date": "2026-12-14"
+  "VMM.NS": {
+    "date": "2026-12-15"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-15T09:26:06.391696+05:30",
+  "stocks": [
+    {
+      "ticker": "VMM.NS",
+      "alert_price": 81.86000061035156,
+      "alert_pct_move": -1.5869195599679304,
+      "alert_relative_volume": 3.969518889678525
+    }
+  ]
+}
