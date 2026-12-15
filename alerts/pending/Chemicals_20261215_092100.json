@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-15T09:21:00.486651+05:30",
+  "stocks": [
+    {
+      "ticker": "DEEPAKNTR.NS",
+      "alert_price": 1625.0999755859375,
+      "alert_pct_move": 1.3154598245596945,
+      "alert_relative_volume": 3.6613241914491117
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 344.5,
+      "alert_pct_move": -1.0910100276051349,
+      "alert_relative_volume": 3.6151892678845132
+    }
+  ]
+}
