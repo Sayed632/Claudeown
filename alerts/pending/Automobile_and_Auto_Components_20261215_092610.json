@@ -1,0 +1,48 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-15T09:26:10.424248+05:30",
+  "stocks": [
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 798.9500122070312,
+      "alert_pct_move": 2.3507605937752896,
+      "alert_relative_volume": 26.333113121196252
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "alert_price": 1007.9500122070312,
+      "alert_pct_move": 2.852042061941964,
+      "alert_relative_volume": 9.590569869107455
+    },
+    {
+      "ticker": "MOTHERSON.NS",
+      "alert_price": 173.52999877929688,
+      "alert_pct_move": 3.44560284905924,
+      "alert_relative_volume": 9.137162927359318
+    },
+    {
+      "ticker": "SUNDRMFAST.NS",
+      "alert_price": 1102.4000244140625,
+      "alert_pct_move": 2.396437805423818,
+      "alert_relative_volume": 8.520243099198241
+    },
+    {
+      "ticker": "SKFINDIA.NS",
+      "alert_price": 1437.699951171875,
+      "alert_pct_move": 1.4178876927272492,
+      "alert_relative_volume": 5.137573360730722
+    },
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 29.940000534057617,
+      "alert_pct_move": -3.3881873017602198,
+      "alert_relative_volume": 3.8447736839730267
+    },
+    {
+      "ticker": "FORCEMOT.NS",
+      "alert_price": 25665.0,
+      "alert_pct_move": 4.244516653127539,
+      "alert_relative_volume": 3.4013586828374156
+    }
+  ]
+}
