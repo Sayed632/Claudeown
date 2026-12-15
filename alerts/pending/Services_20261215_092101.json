@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-15T09:21:01.565801+05:30",
+  "stocks": [
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 317.0,
+      "alert_pct_move": -4.474915121406805,
+      "alert_relative_volume": 4.047753164451556
+    },
+    {
+      "ticker": "GESHIP.NS",
+      "alert_price": 1606.699951171875,
+      "alert_pct_move": -2.030490782202744,
+      "alert_relative_volume": 3.0878729912075378
+    }
+  ]
+}
