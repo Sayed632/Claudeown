@@ -1,0 +1,30 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-15T09:26:07.977359+05:30",
+  "stocks": [
+    {
+      "ticker": "MAPMYINDIA.NS",
+      "alert_price": 735.3499755859375,
+      "alert_pct_move": -7.3633173476787235,
+      "alert_relative_volume": 6.72113841891874
+    },
+    {
+      "ticker": "TECHM.NS",
+      "alert_price": 972.0499877929688,
+      "alert_pct_move": 2.428871211060985,
+      "alert_relative_volume": 5.243379501589044
+    },
+    {
+      "ticker": "MPHASIS.NS",
+      "alert_price": 2464.199951171875,
+      "alert_pct_move": 1.82644426330062,
+      "alert_relative_volume": 4.142505360909601
+    },
+    {
+      "ticker": "AFFLE.NS",
+      "alert_price": 1476.9000244140625,
+      "alert_pct_move": -1.448014915614191,
+      "alert_relative_volume": 3.102969754734112
+    }
+  ]
+}
