@@ -1,0 +1,24 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-15T09:26:10.717739+05:30",
+  "stocks": [
+    {
+      "ticker": "ELGIEQUIP.NS",
+      "alert_price": 583.4000244140625,
+      "alert_pct_move": 3.6142504328721126,
+      "alert_relative_volume": 30.62992136301307
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1300.4000244140625,
+      "alert_pct_move": -3.6954767540272897,
+      "alert_relative_volume": 5.79803211357192
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 28440.0,
+      "alert_pct_move": -1.5746668973870912,
+      "alert_relative_volume": 4.318807316027042
+    }
+  ]
+}
