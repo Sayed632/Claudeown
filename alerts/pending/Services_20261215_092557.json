@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-15T09:25:57.281574+05:30",
+  "stocks": [
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 317.75,
+      "alert_pct_move": -4.248909400085212,
+      "alert_relative_volume": 4.322264168484535
+    }
+  ]
+}
