@@ -1,0 +1,42 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-15T09:21:08.972756+05:30",
+  "stocks": [
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 800.5999755859375,
+      "alert_pct_move": 2.5621317737023386,
+      "alert_relative_volume": 28.581363442338258
+    },
+    {
+      "ticker": "SUNDRMFAST.NS",
+      "alert_price": 1105.699951171875,
+      "alert_pct_move": 2.7029515368602803,
+      "alert_relative_volume": 12.82594904571167
+    },
+    {
+      "ticker": "SONACOMS.NS",
+      "alert_price": 1007.5499877929688,
+      "alert_pct_move": 2.8112232441804847,
+      "alert_relative_volume": 9.771903817483631
+    },
+    {
+      "ticker": "MOTHERSON.NS",
+      "alert_price": 173.80999755859375,
+      "alert_pct_move": 3.6125171735283157,
+      "alert_relative_volume": 5.124752539436834
+    },
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 30.049999237060547,
+      "alert_pct_move": -3.0332382736371364,
+      "alert_relative_volume": 4.917202475419818
+    },
+    {
+      "ticker": "RKFORGE.NS",
+      "alert_price": 848.5,
+      "alert_pct_move": 1.0901322070897788,
+      "alert_relative_volume": 3.7131555924817325
+    }
+  ]
+}

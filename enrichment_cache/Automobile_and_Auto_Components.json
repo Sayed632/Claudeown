@@ -1,44 +1,20 @@
 {
-  "ENDURANCE.NS": {
-    "date": "2026-12-14"
-  },
-  "HEROMOTOCO.NS": {
-    "date": "2026-12-14"
-  },
   "MINDACORP.NS": {
-    "date": "2026-12-14"
-  },
-  "TVSMOTOR.NS": {
-    "date": "2026-12-14"
-  },
-  "RKFORGE.NS": {
-    "date": "2026-12-14"
-  },
-  "BOSCHLTD.NS": {
-    "date": "2026-12-14"
-  },
-  "ZFCVINDIA.NS": {
-    "date": "2026-12-14"
-  },
-  "EXIDEIND.NS": {
-    "date": "2026-12-14"
-  },
-  "SONACOMS.NS": {
-    "date": "2026-12-14"
-  },
-  "ARE&M.NS": {
-    "date": "2026-12-14"
-  },
-  "BALKRISIND.NS": {
-    "date": "2026-12-14"
-  },
-  "ATHERENERG.NS": {
-    "date": "2026-12-14"
-  },
-  "FORCEMOT.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
   "SUNDRMFAST.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
+  },
+  "SONACOMS.NS": {
+    "date": "2026-12-15"
+  },
+  "MOTHERSON.NS": {
+    "date": "2026-12-15"
+  },
+  "OLAELEC.NS": {
+    "date": "2026-12-15"
+  },
+  "RKFORGE.NS": {
+    "date": "2026-12-15"
   }
 }
