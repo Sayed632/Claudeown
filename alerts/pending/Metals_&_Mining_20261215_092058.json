@@ -1,0 +1,30 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-15T09:20:58.511700+05:30",
+  "stocks": [
+    {
+      "ticker": "GRAVITA.NS",
+      "alert_price": 1483.0999755859375,
+      "alert_pct_move": -1.1464422237153409,
+      "alert_relative_volume": 4.1908934793292145
+    },
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 388.3999938964844,
+      "alert_pct_move": -1.1704850136172074,
+      "alert_relative_volume": 3.333627699232404
+    },
+    {
+      "ticker": "GMDCLTD.NS",
+      "alert_price": 429.75,
+      "alert_pct_move": -1.6702866941679828,
+      "alert_relative_volume": 3.2219231535249673
+    },
+    {
+      "ticker": "VEDL.NS",
+      "alert_price": 230.82000732421875,
+      "alert_pct_move": -1.4305807195290934,
+      "alert_relative_volume": 3.0576375091265504
+    }
+  ]
+}

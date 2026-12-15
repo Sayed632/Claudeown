@@ -1,8 +1,14 @@
 {
-  "VEDL.NS": {
-    "date": "2026-12-11"
+  "GRAVITA.NS": {
+    "date": "2026-12-15"
+  },
+  "HINDCOPPER.NS": {
+    "date": "2026-12-15"
   },
   "GMDCLTD.NS": {
-    "date": "2026-12-11"
+    "date": "2026-12-15"
+  },
+  "VEDL.NS": {
+    "date": "2026-12-15"
   }
 }
