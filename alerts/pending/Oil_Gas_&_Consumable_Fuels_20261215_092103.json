@@ -1,0 +1,30 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-15T09:21:03.586761+05:30",
+  "stocks": [
+    {
+      "ticker": "GAIL.NS",
+      "alert_price": 189.4600067138672,
+      "alert_pct_move": -5.684985011627914,
+      "alert_relative_volume": 8.931666491886988
+    },
+    {
+      "ticker": "PETRONET.NS",
+      "alert_price": 333.1499938964844,
+      "alert_pct_move": -4.253489809260539,
+      "alert_relative_volume": 7.302785234655244
+    },
+    {
+      "ticker": "BPCL.NS",
+      "alert_price": 296.6000061035156,
+      "alert_pct_move": -1.3306719623360708,
+      "alert_relative_volume": 3.6399241138706238
+    },
+    {
+      "ticker": "CHENNPETRO.NS",
+      "alert_price": 1113.800048828125,
+      "alert_pct_move": -1.0746936072085558,
+      "alert_relative_volume": 3.224073664579831
+    }
+  ]
+}
