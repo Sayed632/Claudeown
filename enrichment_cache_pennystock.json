@@ -1,17 +1,14 @@
 {
-  "TRU.NS": {
-    "date": "2026-12-09"
+  "EUROTEXIND.NS": {
+    "date": "2026-12-15"
   },
-  "NEUEON.NS": {
-    "date": "2026-12-09"
+  "LAXMICOT.NS": {
+    "date": "2026-12-15"
   },
-  "HDIL.NS": {
-    "date": "2026-12-09"
+  "MITTAL.NS": {
+    "date": "2026-12-15"
   },
-  "VIVIMEDLAB.NS": {
-    "date": "2026-12-09"
-  },
-  "VAISHALI.NS": {
-    "date": "2026-12-09"
+  "TECILCHEM.NS": {
+    "date": "2026-12-15"
   }
 }
