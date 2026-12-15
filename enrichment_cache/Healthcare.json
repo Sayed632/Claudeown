@@ -1,38 +1,20 @@
 {
-  "NATCOPHARM.NS": {
-    "date": "2026-12-14"
+  "TORNTPHARM.NS": {
+    "date": "2026-12-15"
   },
   "APLLTD.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
-  "SUNPHARMA.NS": {
-    "date": "2026-12-14"
+  "NATCOPHARM.NS": {
+    "date": "2026-12-15"
   },
-  "AJANTPHARM.NS": {
-    "date": "2026-12-14"
-  },
-  "GLENMARK.NS": {
-    "date": "2026-12-14"
+  "CAPLIPOINT.NS": {
+    "date": "2026-12-15"
   },
   "NEULANDLAB.NS": {
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   },
-  "POLYMED.NS": {
-    "date": "2026-12-14"
-  },
-  "ONESOURCE.NS": {
-    "date": "2026-12-14"
-  },
-  "IPCALAB.NS": {
-    "date": "2026-12-14"
-  },
-  "SYNGENE.NS": {
-    "date": "2026-12-14"
-  },
-  "APOLLOHOSP.NS": {
-    "date": "2026-12-14"
-  },
-  "ASTERDM.NS": {
-    "date": "2026-12-14"
+  "MEDANTA.NS": {
+    "date": "2026-12-15"
   }
 }

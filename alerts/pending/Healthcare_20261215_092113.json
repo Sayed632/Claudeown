@@ -1,0 +1,42 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-15T09:21:13.448737+05:30",
+  "stocks": [
+    {
+      "ticker": "TORNTPHARM.NS",
+      "alert_price": 5081.0,
+      "alert_pct_move": 1.8644747393744987,
+      "alert_relative_volume": 10.299682402992447
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1092.4000244140625,
+      "alert_pct_move": 6.450991657774876,
+      "alert_relative_volume": 7.612891106379865
+    },
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 835.7999877929688,
+      "alert_pct_move": -1.1939988567904152,
+      "alert_relative_volume": 5.166415543174079
+    },
+    {
+      "ticker": "CAPLIPOINT.NS",
+      "alert_price": 2049.0,
+      "alert_pct_move": -1.300578034682081,
+      "alert_relative_volume": 4.160218352210006
+    },
+    {
+      "ticker": "NEULANDLAB.NS",
+      "alert_price": 23155.0,
+      "alert_pct_move": 5.321810325221742,
+      "alert_relative_volume": 4.137516829537956
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1517.0,
+      "alert_pct_move": -1.5190875125416468,
+      "alert_relative_volume": 3.1129274180715014
+    }
+  ]
+}
