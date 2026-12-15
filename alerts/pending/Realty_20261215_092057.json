@@ -1,0 +1,18 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-15T09:20:57.559112+05:30",
+  "stocks": [
+    {
+      "ticker": "ANANTRAJ.NS",
+      "alert_price": 421.6000061035156,
+      "alert_pct_move": -1.9192741381544267,
+      "alert_relative_volume": 5.50446472784895
+    },
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1246.199951171875,
+      "alert_pct_move": 3.3590446744761158,
+      "alert_relative_volume": 3.9864256548635097
+    }
+  ]
+}
