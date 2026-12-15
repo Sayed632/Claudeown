@@ -1,0 +1,12 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-15T09:25:53.940877+05:30",
+  "stocks": [
+    {
+      "ticker": "SHREECEM.NS",
+      "alert_price": 23570.0,
+      "alert_pct_move": -2.3207625362619146,
+      "alert_relative_volume": 4.23268802862511
+    }
+  ]
+}
