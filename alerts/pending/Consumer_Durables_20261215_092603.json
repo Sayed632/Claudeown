@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-15T09:26:03.622981+05:30",
+  "stocks": [
+    {
+      "ticker": "DIXON.NS",
+      "alert_price": 12617.0,
+      "alert_pct_move": 1.5779727880202883,
+      "alert_relative_volume": 3.557034710460917
+    }
+  ]
+}
