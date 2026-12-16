@@ -1,20 +1,38 @@
 {
-  "ELGIEQUIP.NS": {
-    "date": "2026-12-15"
+  "SIEMENS.NS": {
+    "date": "2026-12-16"
   },
-  "SHYAMMETL.NS": {
-    "date": "2026-12-15"
+  "BHEL.NS": {
+    "date": "2026-12-16"
   },
-  "ASHOKLEY.NS": {
-    "date": "2026-12-15"
+  "SUZLON.NS": {
+    "date": "2026-12-16"
   },
-  "HONAUT.NS": {
-    "date": "2026-12-15"
+  "ABB.NS": {
+    "date": "2026-12-16"
+  },
+  "ENRIN.NS": {
+    "date": "2026-12-16"
+  },
+  "POWERINDIA.NS": {
+    "date": "2026-12-16"
+  },
+  "RRKABEL.NS": {
+    "date": "2026-12-16"
+  },
+  "APLAPOLLO.NS": {
+    "date": "2026-12-16"
+  },
+  "CGPOWER.NS": {
+    "date": "2026-12-16"
   },
   "GRAPHITE.NS": {
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
-  "APARINDS.NS": {
-    "date": "2026-12-15"
+  "SHYAMMETL.NS": {
+    "date": "2026-12-16"
+  },
+  "DATAPATTNS.NS": {
+    "date": "2026-12-16"
   }
 }
