@@ -1,0 +1,12 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-16T09:21:00.660786+05:30",
+  "stocks": [
+    {
+      "ticker": "AEGISLOG.NS",
+      "alert_price": 1396.300048828125,
+      "alert_pct_move": 2.3230304711515175,
+      "alert_relative_volume": 3.032163604850854
+    }
+  ]
+}

@@ -1,14 +1,5 @@
 {
-  "GAIL.NS": {
-    "date": "2026-12-15"
-  },
-  "PETRONET.NS": {
-    "date": "2026-12-15"
-  },
-  "BPCL.NS": {
-    "date": "2026-12-15"
-  },
-  "CHENNPETRO.NS": {
-    "date": "2026-12-15"
+  "AEGISLOG.NS": {
+    "date": "2026-12-16"
   }
 }
