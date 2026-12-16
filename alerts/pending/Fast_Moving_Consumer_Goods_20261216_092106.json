@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-16T09:21:06.795499+05:30",
+  "stocks": [
+    {
+      "ticker": "PATANJALI.NS",
+      "alert_price": 335.70001220703125,
+      "alert_pct_move": 1.8816425514510622,
+      "alert_relative_volume": 4.28284852019295
+    },
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 539.0999755859375,
+      "alert_pct_move": 1.7841878101165436,
+      "alert_relative_volume": 3.092087079476958
+    }
+  ]
+}
