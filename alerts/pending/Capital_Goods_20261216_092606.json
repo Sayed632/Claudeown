@@ -1,0 +1,72 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-16T09:26:06.231024+05:30",
+  "stocks": [
+    {
+      "ticker": "SIEMENS.NS",
+      "alert_price": 3779.300048828125,
+      "alert_pct_move": 2.0990909099303416,
+      "alert_relative_volume": 16.811382458477798
+    },
+    {
+      "ticker": "BHEL.NS",
+      "alert_price": 442.5,
+      "alert_pct_move": 2.0055353738698893,
+      "alert_relative_volume": 11.614555545307725
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 34.56999969482422,
+      "alert_pct_move": 1.9763956896398454,
+      "alert_relative_volume": 8.08645534563717
+    },
+    {
+      "ticker": "ABB.NS",
+      "alert_price": 7567.5,
+      "alert_pct_move": 1.9809985850010106,
+      "alert_relative_volume": 7.074434987465894
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 31280.0,
+      "alert_pct_move": 1.7401203447715077,
+      "alert_relative_volume": 5.716157649910311
+    },
+    {
+      "ticker": "ENRIN.NS",
+      "alert_price": 3474.5,
+      "alert_pct_move": 2.4926253687315634,
+      "alert_relative_volume": 5.353304026923541
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1631.5,
+      "alert_pct_move": 1.341696705284479,
+      "alert_relative_volume": 5.051456582197237
+    },
+    {
+      "ticker": "RHIM.NS",
+      "alert_price": 357.8500061035156,
+      "alert_pct_move": 3.1565328335804916,
+      "alert_relative_volume": 4.6254772396603405
+    },
+    {
+      "ticker": "APLAPOLLO.NS",
+      "alert_price": 1586.4000244140625,
+      "alert_pct_move": -1.2142723521730363,
+      "alert_relative_volume": 4.3638612554754355
+    },
+    {
+      "ticker": "KIRLOSENG.NS",
+      "alert_price": 1614.9000244140625,
+      "alert_pct_move": 4.0126271935959235,
+      "alert_relative_volume": 3.55771617698618
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 788.0,
+      "alert_pct_move": 1.5267635396756418,
+      "alert_relative_volume": 3.5119862820356276
+    }
+  ]
+}
