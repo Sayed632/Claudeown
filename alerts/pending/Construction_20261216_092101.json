@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-16T09:21:01.255632+05:30",
+  "stocks": [
+    {
+      "ticker": "LT.NS",
+      "alert_price": 4304.7001953125,
+      "alert_pct_move": 1.0255854332903076,
+      "alert_relative_volume": 5.945312486558932
+    }
+  ]
+}
