@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-16T09:20:55.146752+05:30",
+  "stocks": [
+    {
+      "ticker": "KPRMILL.NS",
+      "alert_price": 1218.699951171875,
+      "alert_pct_move": -2.4259446619795835,
+      "alert_relative_volume": 4.121206184339174
+    }
+  ]
+}
