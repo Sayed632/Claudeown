@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-16T09:21:05.033988+05:30",
+  "stocks": [
+    {
+      "ticker": "ANANTRAJ.NS",
+      "alert_price": 420.8500061035156,
+      "alert_pct_move": -2.0937536052593746,
+      "alert_relative_volume": 3.35904997194694
+    }
+  ]
+}
