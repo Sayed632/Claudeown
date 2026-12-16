@@ -1,32 +1,20 @@
 {
-  "CHOICEIN.NS": {
-    "date": "2026-12-15"
+  "MAHABANK.NS": {
+    "date": "2026-12-16"
   },
-  "MOTILALOFS.NS": {
-    "date": "2026-12-15"
+  "CREDITACC.NS": {
+    "date": "2026-12-16"
   },
-  "AUBANK.NS": {
-    "date": "2026-12-15"
+  "GODIGIT.NS": {
+    "date": "2026-12-16"
   },
-  "BANDHANBNK.NS": {
-    "date": "2026-12-15"
+  "ANANDRATHI.NS": {
+    "date": "2026-12-16"
   },
-  "INDUSINDBK.NS": {
-    "date": "2026-12-15"
+  "LTF.NS": {
+    "date": "2026-12-16"
   },
-  "KARURVYSYA.NS": {
-    "date": "2026-12-15"
-  },
-  "UNIONBANK.NS": {
-    "date": "2026-12-15"
-  },
-  "CUB.NS": {
-    "date": "2026-12-15"
-  },
-  "NAM-INDIA.NS": {
-    "date": "2026-12-15"
-  },
-  "NIACL.NS": {
-    "date": "2026-12-15"
+  "GICRE.NS": {
+    "date": "2026-12-16"
   }
 }

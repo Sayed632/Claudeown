@@ -1,0 +1,42 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-16T09:21:20.574810+05:30",
+  "stocks": [
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 98.37999725341797,
+      "alert_pct_move": -5.639751354627291,
+      "alert_relative_volume": 15.89582776612466
+    },
+    {
+      "ticker": "CREDITACC.NS",
+      "alert_price": 962.3499755859375,
+      "alert_pct_move": -2.4035305005254264,
+      "alert_relative_volume": 11.822454247631121
+    },
+    {
+      "ticker": "GODIGIT.NS",
+      "alert_price": 246.39999389648438,
+      "alert_pct_move": -1.69559150348721,
+      "alert_relative_volume": 9.524698403728436
+    },
+    {
+      "ticker": "ANANDRATHI.NS",
+      "alert_price": 2410.5,
+      "alert_pct_move": -1.209016393442623,
+      "alert_relative_volume": 6.20941033453599
+    },
+    {
+      "ticker": "LTF.NS",
+      "alert_price": 259.6000061035156,
+      "alert_pct_move": -2.8261231388589247,
+      "alert_relative_volume": 5.376782826408425
+    },
+    {
+      "ticker": "GICRE.NS",
+      "alert_price": 330.79998779296875,
+      "alert_pct_move": -1.2537349871735075,
+      "alert_relative_volume": 3.8149531441439555
+    }
+  ]
+}
