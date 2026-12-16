@@ -1,26 +1,11 @@
 {
+  "TVSMOTOR.NS": {
+    "date": "2026-12-16"
+  },
   "MINDACORP.NS": {
-    "date": "2026-12-15"
-  },
-  "SUNDRMFAST.NS": {
-    "date": "2026-12-15"
-  },
-  "SONACOMS.NS": {
-    "date": "2026-12-15"
-  },
-  "MOTHERSON.NS": {
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   "OLAELEC.NS": {
-    "date": "2026-12-15"
-  },
-  "RKFORGE.NS": {
-    "date": "2026-12-15"
-  },
-  "SKFINDIA.NS": {
-    "date": "2026-12-15"
-  },
-  "FORCEMOT.NS": {
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   }
 }
