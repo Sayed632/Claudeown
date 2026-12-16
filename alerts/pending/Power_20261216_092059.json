@@ -1,0 +1,12 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-16T09:20:59.661827+05:30",
+  "stocks": [
+    {
+      "ticker": "SJVN.NS",
+      "alert_price": 54.040000915527344,
+      "alert_pct_move": -2.1014489698900833,
+      "alert_relative_volume": 4.490961121542798
+    }
+  ]
+}
