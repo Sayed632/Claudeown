@@ -1,23 +1,14 @@
 {
+  "SYNGENE.NS": {
+    "date": "2026-12-16"
+  },
+  "POLYMED.NS": {
+    "date": "2026-12-16"
+  },
+  "RAINBOW.NS": {
+    "date": "2026-12-16"
+  },
   "TORNTPHARM.NS": {
-    "date": "2026-12-15"
-  },
-  "APLLTD.NS": {
-    "date": "2026-12-15"
-  },
-  "NATCOPHARM.NS": {
-    "date": "2026-12-15"
-  },
-  "CAPLIPOINT.NS": {
-    "date": "2026-12-15"
-  },
-  "NEULANDLAB.NS": {
-    "date": "2026-12-15"
-  },
-  "MEDANTA.NS": {
-    "date": "2026-12-15"
-  },
-  "APOLLOHOSP.NS": {
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   }
 }

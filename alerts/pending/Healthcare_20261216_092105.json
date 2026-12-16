@@ -1,0 +1,30 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-16T09:21:05.130469+05:30",
+  "stocks": [
+    {
+      "ticker": "SYNGENE.NS",
+      "alert_price": 434.54998779296875,
+      "alert_pct_move": -4.745730783592648,
+      "alert_relative_volume": 16.087870477597463
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1702.300048828125,
+      "alert_pct_move": 5.7394883541102075,
+      "alert_relative_volume": 4.978324217822983
+    },
+    {
+      "ticker": "RAINBOW.NS",
+      "alert_price": 1296.5999755859375,
+      "alert_pct_move": -2.9854114787925554,
+      "alert_relative_volume": 3.681439096568553
+    },
+    {
+      "ticker": "TORNTPHARM.NS",
+      "alert_price": 5154.5,
+      "alert_pct_move": 1.2075397604555271,
+      "alert_relative_volume": 3.463407897950927
+    }
+  ]
+}
