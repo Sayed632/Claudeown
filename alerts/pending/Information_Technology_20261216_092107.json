@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-16T09:21:07.971830+05:30",
+  "stocks": [
+    {
+      "ticker": "MAPMYINDIA.NS",
+      "alert_price": 725.0999755859375,
+      "alert_pct_move": 1.3346360080900266,
+      "alert_relative_volume": 5.057679913512613
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1450.0,
+      "alert_pct_move": 2.807712344048557,
+      "alert_relative_volume": 3.2673171556494056
+    }
+  ]
+}
