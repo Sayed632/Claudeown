@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-16T09:26:04.217122+05:30",
+  "stocks": [
+    {
+      "ticker": "SYNGENE.NS",
+      "alert_price": 436.1000061035156,
+      "alert_pct_move": -4.4059635172464455,
+      "alert_relative_volume": 14.79993115384308
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1707.9000244140625,
+      "alert_pct_move": 6.087334524742801,
+      "alert_relative_volume": 10.225372443145757
+    }
+  ]
+}
