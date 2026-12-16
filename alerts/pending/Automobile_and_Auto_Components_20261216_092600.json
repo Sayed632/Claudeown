@@ -1,0 +1,24 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-16T09:26:00.812413+05:30",
+  "stocks": [
+    {
+      "ticker": "MINDACORP.NS",
+      "alert_price": 807.0499877929688,
+      "alert_pct_move": 1.1911479086457022,
+      "alert_relative_volume": 7.1252728850697356
+    },
+    {
+      "ticker": "TVSMOTOR.NS",
+      "alert_price": 4399.10009765625,
+      "alert_pct_move": -1.700484767943124,
+      "alert_relative_volume": 5.697598958327545
+    },
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 31.219999313354492,
+      "alert_pct_move": 2.2265827683109833,
+      "alert_relative_volume": 3.386817307154908
+    }
+  ]
+}
