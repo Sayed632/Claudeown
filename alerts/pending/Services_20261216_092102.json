@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-16T09:21:02.583552+05:30",
+  "stocks": [
+    {
+      "ticker": "FSL.NS",
+      "alert_price": 293.8999938964844,
+      "alert_pct_move": 1.1181834055559947,
+      "alert_relative_volume": 5.197501027263259
+    },
+    {
+      "ticker": "MMTC.NS",
+      "alert_price": 51.13999938964844,
+      "alert_pct_move": -1.00658238346805,
+      "alert_relative_volume": 3.479278702921205
+    }
+  ]
+}
