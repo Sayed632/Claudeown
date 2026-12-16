@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-16T09:25:59.610987+05:30",
+  "stocks": [
+    {
+      "ticker": "CENTURYPLY.NS",
+      "alert_price": 629.7999877929688,
+      "alert_pct_move": 1.4497422965480824,
+      "alert_relative_volume": 3.0007051827142193
+    }
+  ]
+}
