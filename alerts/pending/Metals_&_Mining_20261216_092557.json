@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-16T09:25:57.083445+05:30",
+  "stocks": [
+    {
+      "ticker": "VEDL.NS",
+      "alert_price": 233.35000610351562,
+      "alert_pct_move": 1.1969338694037153,
+      "alert_relative_volume": 3.4235492075207925
+    }
+  ]
+}
