@@ -1,0 +1,18 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-16T09:26:01.570360+05:30",
+  "stocks": [
+    {
+      "ticker": "RPOWER.NS",
+      "alert_price": 16.3700008392334,
+      "alert_pct_move": 1.4250400141432151,
+      "alert_relative_volume": 4.582898453418582
+    },
+    {
+      "ticker": "SJVN.NS",
+      "alert_price": 54.40999984741211,
+      "alert_pct_move": -1.4311610590732815,
+      "alert_relative_volume": 4.146868771725479
+    }
+  ]
+}
