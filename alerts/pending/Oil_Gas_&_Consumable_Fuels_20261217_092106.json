@@ -1,0 +1,12 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-17T09:21:06.434966+05:30",
+  "stocks": [
+    {
+      "ticker": "BPCL.NS",
+      "alert_price": 290.5,
+      "alert_pct_move": -2.2050119717674637,
+      "alert_relative_volume": 3.0872849604687804
+    }
+  ]
+}
