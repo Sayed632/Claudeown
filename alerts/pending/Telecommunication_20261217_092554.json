@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-17T09:25:54.699599+05:30",
+  "stocks": [
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 180.49000549316406,
+      "alert_pct_move": -1.6939000582593182,
+      "alert_relative_volume": 8.954692902531402
+    }
+  ]
+}
