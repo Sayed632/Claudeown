@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-17T09:25:50.658371+05:30",
+  "stocks": [
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 214.60000610351562,
+      "alert_pct_move": -2.688973250172598,
+      "alert_relative_volume": 13.331157268316685
+    },
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5658.0,
+      "alert_pct_move": -2.4482758620689657,
+      "alert_relative_volume": 3.436791797861728
+    }
+  ]
+}
