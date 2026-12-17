@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-17T09:20:59.134237+05:30",
+  "stocks": [
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3703.699951171875,
+      "alert_pct_move": -2.013336596464773,
+      "alert_relative_volume": 3.794583553157288
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 393.70001220703125,
+      "alert_pct_move": -2.0403040094509577,
+      "alert_relative_volume": 3.3485977313514157
+    },
+    {
+      "ticker": "MAPMYINDIA.NS",
+      "alert_price": 766.5,
+      "alert_pct_move": -1.8440291924523062,
+      "alert_relative_volume": 3.2817968915131006
+    }
+  ]
+}
