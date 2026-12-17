@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-17T09:25:57.096528+05:30",
+  "stocks": [
+    {
+      "ticker": "ALOKINDS.NS",
+      "alert_price": 7.760000228881836,
+      "alert_pct_move": -1.020407170268328,
+      "alert_relative_volume": 3.241267315150294
+    }
+  ]
+}
