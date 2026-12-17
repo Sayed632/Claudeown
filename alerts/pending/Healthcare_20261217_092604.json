@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-17T09:26:04.028862+05:30",
+  "stocks": [
+    {
+      "ticker": "SYNGENE.NS",
+      "alert_price": 425.8999938964844,
+      "alert_pct_move": 2.158791108602099,
+      "alert_relative_volume": 4.811768650358045
+    },
+    {
+      "ticker": "LAURUSLABS.NS",
+      "alert_price": 2717.0,
+      "alert_pct_move": 2.066115702479339,
+      "alert_relative_volume": 3.366843710801513
+    }
+  ]
+}
