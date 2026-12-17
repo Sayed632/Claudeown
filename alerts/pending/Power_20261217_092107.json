@@ -1,0 +1,12 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-17T09:21:07.589268+05:30",
+  "stocks": [
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 11.859999656677246,
+      "alert_pct_move": -1.4950191507149984,
+      "alert_relative_volume": 7.081444148952151
+    }
+  ]
+}
