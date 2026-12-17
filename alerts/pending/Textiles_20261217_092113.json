@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-17T09:21:13.478640+05:30",
+  "stocks": [
+    {
+      "ticker": "VTL.NS",
+      "alert_price": 516.7000122070312,
+      "alert_pct_move": -2.903318894712611,
+      "alert_relative_volume": 4.0625771805280255
+    }
+  ]
+}
