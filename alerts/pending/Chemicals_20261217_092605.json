@@ -1,0 +1,12 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-17T09:26:05.007887+05:30",
+  "stocks": [
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 337.45001220703125,
+      "alert_pct_move": -1.344825537231625,
+      "alert_relative_volume": 3.8004809480129906
+    }
+  ]
+}
