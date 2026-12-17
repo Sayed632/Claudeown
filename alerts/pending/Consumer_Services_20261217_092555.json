@@ -1,0 +1,24 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-17T09:25:55.013268+05:30",
+  "stocks": [
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 261.04998779296875,
+      "alert_pct_move": 10.581598548621415,
+      "alert_relative_volume": 98.97964775144499
+    },
+    {
+      "ticker": "CHALET.NS",
+      "alert_price": 897.1500244140625,
+      "alert_pct_move": 1.960449996746734,
+      "alert_relative_volume": 3.6629927142891985
+    },
+    {
+      "ticker": "VMM.NS",
+      "alert_price": 77.11000061035156,
+      "alert_pct_move": -1.8082238520544476,
+      "alert_relative_volume": 3.1423843926025063
+    }
+  ]
+}
