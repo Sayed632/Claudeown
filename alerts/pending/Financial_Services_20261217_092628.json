@@ -1,0 +1,30 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-17T09:26:28.833457+05:30",
+  "stocks": [
+    {
+      "ticker": "CRISIL.NS",
+      "alert_price": 4010.0,
+      "alert_pct_move": 3.3265505657150287,
+      "alert_relative_volume": 9.293501370121895
+    },
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 793.5,
+      "alert_pct_move": 1.9791832537285101,
+      "alert_relative_volume": 6.710058523015077
+    },
+    {
+      "ticker": "JMFINANCIL.NS",
+      "alert_price": 106.77999877929688,
+      "alert_pct_move": -2.953739921890753,
+      "alert_relative_volume": 3.1977962697569096
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 309.5,
+      "alert_pct_move": -1.181357619036576,
+      "alert_relative_volume": 3.0158967281370885
+    }
+  ]
+}
