@@ -1,11 +1,17 @@
 {
-  "TVSMOTOR.NS": {
-    "date": "2026-12-16"
+  "JBMA.NS": {
+    "date": "2026-12-17"
   },
-  "MINDACORP.NS": {
-    "date": "2026-12-16"
+  "ATHERENERG.NS": {
+    "date": "2026-12-17"
   },
-  "OLAELEC.NS": {
-    "date": "2026-12-16"
+  "JKTYRE.NS": {
+    "date": "2026-12-17"
+  },
+  "OLECTRA.NS": {
+    "date": "2026-12-17"
+  },
+  "CEATLTD.NS": {
+    "date": "2026-12-17"
   }
 }

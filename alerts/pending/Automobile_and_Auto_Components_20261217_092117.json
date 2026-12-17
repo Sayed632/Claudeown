@@ -1,0 +1,36 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-17T09:21:17.026190+05:30",
+  "stocks": [
+    {
+      "ticker": "JBMA.NS",
+      "alert_price": 432.29998779296875,
+      "alert_pct_move": -1.1659822072888733,
+      "alert_relative_volume": 5.8785025915886235
+    },
+    {
+      "ticker": "ATHERENERG.NS",
+      "alert_price": 2083.10009765625,
+      "alert_pct_move": 1.6096775000267947,
+      "alert_relative_volume": 5.782359904101881
+    },
+    {
+      "ticker": "JKTYRE.NS",
+      "alert_price": 363.75,
+      "alert_pct_move": -1.609416286331972,
+      "alert_relative_volume": 4.43513928099009
+    },
+    {
+      "ticker": "OLECTRA.NS",
+      "alert_price": 964.4000244140625,
+      "alert_pct_move": -1.6971574931021656,
+      "alert_relative_volume": 3.186857186581459
+    },
+    {
+      "ticker": "CEATLTD.NS",
+      "alert_price": 3587.0,
+      "alert_pct_move": -1.7125633648444993,
+      "alert_relative_volume": 3.1422172071626258
+    }
+  ]
+}
