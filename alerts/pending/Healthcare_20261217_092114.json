@@ -1,0 +1,12 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-17T09:21:14.817216+05:30",
+  "stocks": [
+    {
+      "ticker": "LAURUSLABS.NS",
+      "alert_price": 2703.0,
+      "alert_pct_move": 1.5401953418482344,
+      "alert_relative_volume": 3.679165918088583
+    }
+  ]
+}
