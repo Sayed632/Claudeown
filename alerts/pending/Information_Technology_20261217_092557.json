@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-17T09:25:57.374595+05:30",
+  "stocks": [
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3712.300048828125,
+      "alert_pct_move": -1.7858087498815562,
+      "alert_relative_volume": 3.640365906383258
+    },
+    {
+      "ticker": "MAPMYINDIA.NS",
+      "alert_price": 769.0999755859375,
+      "alert_pct_move": -1.511083168037932,
+      "alert_relative_volume": 3.165141629148475
+    }
+  ]
+}
