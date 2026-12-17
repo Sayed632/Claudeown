@@ -1,14 +1,11 @@
 {
-  "EUROTEXIND.NS": {
-    "date": "2026-12-15"
+  "TECILCHEM.NS": {
+    "date": "2026-12-17"
   },
-  "LAXMICOT.NS": {
-    "date": "2026-12-15"
+  "EUROTEXIND.NS": {
+    "date": "2026-12-17"
   },
   "MITTAL.NS": {
-    "date": "2026-12-15"
-  },
-  "TECILCHEM.NS": {
-    "date": "2026-12-15"
+    "date": "2026-12-17"
   }
 }
