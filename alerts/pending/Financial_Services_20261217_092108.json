@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-17T09:21:08.338704+05:30",
+  "stocks": [
+    {
+      "ticker": "CRISIL.NS",
+      "alert_price": 3981.5,
+      "alert_pct_move": 2.5921848073302707,
+      "alert_relative_volume": 9.646662099593689
+    },
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 794.25,
+      "alert_pct_move": 2.0755718957452665,
+      "alert_relative_volume": 8.322332221072045
+    },
+    {
+      "ticker": "NAM-INDIA.NS",
+      "alert_price": 1012.0,
+      "alert_pct_move": -1.171875,
+      "alert_relative_volume": 3.331155531430298
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 309.79998779296875,
+      "alert_pct_move": -1.0855760796762097,
+      "alert_relative_volume": 3.2872125086355917
+    },
+    {
+      "ticker": "M&MFIN.NS",
+      "alert_price": 265.25,
+      "alert_pct_move": -1.063038432910447,
+      "alert_relative_volume": 3.0772808291813747
+    }
+  ]
+}

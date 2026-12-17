@@ -1,26 +1,17 @@
 {
-  "MAHABANK.NS": {
-    "date": "2026-12-16"
+  "CRISIL.NS": {
+    "date": "2026-12-17"
   },
-  "CREDITACC.NS": {
-    "date": "2026-12-16"
+  "CHOICEIN.NS": {
+    "date": "2026-12-17"
   },
-  "GODIGIT.NS": {
-    "date": "2026-12-16"
+  "NAM-INDIA.NS": {
+    "date": "2026-12-17"
   },
-  "ANANDRATHI.NS": {
-    "date": "2026-12-16"
+  "PFC.NS": {
+    "date": "2026-12-17"
   },
-  "LTF.NS": {
-    "date": "2026-12-16"
-  },
-  "GICRE.NS": {
-    "date": "2026-12-16"
-  },
-  "BANDHANBNK.NS": {
-    "date": "2026-12-16"
-  },
-  "MUTHOOTFIN.NS": {
-    "date": "2026-12-16"
+  "M&MFIN.NS": {
+    "date": "2026-12-17"
   }
 }
