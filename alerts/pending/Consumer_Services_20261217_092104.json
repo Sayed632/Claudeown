@@ -1,0 +1,24 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-17T09:21:04.249697+05:30",
+  "stocks": [
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 261.239990234375,
+      "alert_pct_move": 10.662084182336546,
+      "alert_relative_volume": 111.89927361865806
+    },
+    {
+      "ticker": "CHALET.NS",
+      "alert_price": 898.3499755859375,
+      "alert_pct_move": 2.096823577674188,
+      "alert_relative_volume": 3.9686584320141405
+    },
+    {
+      "ticker": "SWIGGY.NS",
+      "alert_price": 212.36000061035156,
+      "alert_pct_move": -3.155781743646497,
+      "alert_relative_volume": 3.108850089577646
+    }
+  ]
+}
