@@ -1,0 +1,60 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-18T09:26:29.445334+05:30",
+  "stocks": [
+    {
+      "ticker": "KIRLOSBROS.NS",
+      "alert_price": 1713.0,
+      "alert_pct_move": 7.729075297216764,
+      "alert_relative_volume": 20.00112836305781
+    },
+    {
+      "ticker": "ACE.NS",
+      "alert_price": 1385.0,
+      "alert_pct_move": 3.1580534176278587,
+      "alert_relative_volume": 13.550791471536224
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 2239.699951171875,
+      "alert_pct_move": -3.419579509621604,
+      "alert_relative_volume": 8.339177246426214
+    },
+    {
+      "ticker": "PREMIERENE.NS",
+      "alert_price": 754.5499877929688,
+      "alert_pct_move": -2.651269312379215,
+      "alert_relative_volume": 7.057264803270713
+    },
+    {
+      "ticker": "INOXINDIA.NS",
+      "alert_price": 2622.199951171875,
+      "alert_pct_move": -2.3898136355597592,
+      "alert_relative_volume": 6.922150750941429
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1636.0999755859375,
+      "alert_pct_move": 1.58956694107032,
+      "alert_relative_volume": 6.911035117711012
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 829.9500122070312,
+      "alert_pct_move": 3.472140315270447,
+      "alert_relative_volume": 5.883481119635454
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1708.9000244140625,
+      "alert_pct_move": 1.7202395484561013,
+      "alert_relative_volume": 5.112835430219444
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 26010.0,
+      "alert_pct_move": 2.948743320799525,
+      "alert_relative_volume": 3.8128454722809297
+    }
+  ]
+}
