@@ -1,0 +1,30 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-18T09:21:17.368181+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENT.NS",
+      "alert_price": 2431.5,
+      "alert_pct_move": 1.2407898336169967,
+      "alert_relative_volume": 6.8606758637935465
+    },
+    {
+      "ticker": "NATIONALUM.NS",
+      "alert_price": 302.0,
+      "alert_pct_move": 2.355537195245691,
+      "alert_relative_volume": 4.939680778988832
+    },
+    {
+      "ticker": "LLOYDSME.NS",
+      "alert_price": 1619.9000244140625,
+      "alert_pct_move": 2.525318000890032,
+      "alert_relative_volume": 3.7278085054263204
+    },
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 387.70001220703125,
+      "alert_pct_move": 1.1479323125987362,
+      "alert_relative_volume": 3.286863393559151
+    }
+  ]
+}
