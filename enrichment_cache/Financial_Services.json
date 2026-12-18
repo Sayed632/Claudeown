@@ -1,20 +1,17 @@
 {
-  "CRISIL.NS": {
-    "date": "2026-12-17"
+  "BSE.NS": {
+    "date": "2026-12-18"
   },
-  "CHOICEIN.NS": {
-    "date": "2026-12-17"
+  "ANANDRATHI.NS": {
+    "date": "2026-12-18"
   },
-  "NAM-INDIA.NS": {
-    "date": "2026-12-17"
+  "YESBANK.NS": {
+    "date": "2026-12-18"
   },
-  "PFC.NS": {
-    "date": "2026-12-17"
+  "HDFCLIFE.NS": {
+    "date": "2026-12-18"
   },
-  "M&MFIN.NS": {
-    "date": "2026-12-17"
-  },
-  "JMFINANCIL.NS": {
-    "date": "2026-12-17"
+  "J&KBANK.NS": {
+    "date": "2026-12-18"
   }
 }
