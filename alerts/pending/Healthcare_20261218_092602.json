@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-18T09:26:02.683262+05:30",
+  "stocks": [
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 843.5,
+      "alert_pct_move": 2.403786269216682,
+      "alert_relative_volume": 4.305735410957303
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1760.0,
+      "alert_pct_move": 1.528699163541967,
+      "alert_relative_volume": 3.903959149080832
+    },
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 929.4500122070312,
+      "alert_pct_move": 1.0052162440005368,
+      "alert_relative_volume": 3.0404148918196974
+    }
+  ]
+}
