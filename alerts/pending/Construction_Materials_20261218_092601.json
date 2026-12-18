@@ -1,0 +1,12 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-18T09:26:01.213862+05:30",
+  "stocks": [
+    {
+      "ticker": "AMBUJACEM.NS",
+      "alert_price": 341.20001220703125,
+      "alert_pct_move": -1.0584294133341947,
+      "alert_relative_volume": 5.939257581273476
+    }
+  ]
+}
