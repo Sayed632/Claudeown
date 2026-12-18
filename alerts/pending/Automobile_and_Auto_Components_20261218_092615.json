@@ -1,0 +1,12 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-18T09:26:15.501984+05:30",
+  "stocks": [
+    {
+      "ticker": "JKTYRE.NS",
+      "alert_price": 360.1499938964844,
+      "alert_pct_move": -2.583180415260274,
+      "alert_relative_volume": 3.7298856359720847
+    }
+  ]
+}
