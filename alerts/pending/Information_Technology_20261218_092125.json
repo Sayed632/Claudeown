@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-18T09:21:25.507850+05:30",
+  "stocks": [
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4475.0,
+      "alert_pct_move": 2.3863408613420733,
+      "alert_relative_volume": 8.363351766841241
+    },
+    {
+      "ticker": "OFSS.NS",
+      "alert_price": 9397.5,
+      "alert_pct_move": 1.3754045307443366,
+      "alert_relative_volume": 4.165380610210951
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3710.10009765625,
+      "alert_pct_move": -2.322090146593,
+      "alert_relative_volume": 4.005395744261344
+    }
+  ]
+}
