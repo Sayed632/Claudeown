@@ -1,0 +1,30 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-18T09:21:22.243683+05:30",
+  "stocks": [
+    {
+      "ticker": "CESC.NS",
+      "alert_price": 133.75,
+      "alert_pct_move": 1.364155432655197,
+      "alert_relative_volume": 10.857850336759428
+    },
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 11.829999923706055,
+      "alert_pct_move": 2.2471930487443808,
+      "alert_relative_volume": 5.74272396191418
+    },
+    {
+      "ticker": "ADANIGREEN.NS",
+      "alert_price": 1152.199951171875,
+      "alert_pct_move": 3.540609329163987,
+      "alert_relative_volume": 3.955846110959463
+    },
+    {
+      "ticker": "ADANIPOWER.NS",
+      "alert_price": 194.08999633789062,
+      "alert_pct_move": 1.34189223480465,
+      "alert_relative_volume": 3.084865863166353
+    }
+  ]
+}
