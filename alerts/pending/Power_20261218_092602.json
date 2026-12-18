@@ -1,0 +1,24 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-18T09:26:02.871011+05:30",
+  "stocks": [
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 58.119998931884766,
+      "alert_pct_move": -3.9497594710689783,
+      "alert_relative_volume": 13.293692287892926
+    },
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 11.739999771118164,
+      "alert_pct_move": 1.4693178978215011,
+      "alert_relative_volume": 6.537315210287245
+    },
+    {
+      "ticker": "ADANIGREEN.NS",
+      "alert_price": 1139.0999755859375,
+      "alert_pct_move": 2.3634009349216516,
+      "alert_relative_volume": 3.402082345139718
+    }
+  ]
+}
