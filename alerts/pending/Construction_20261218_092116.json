@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-18T09:21:16.744522+05:30",
+  "stocks": [
+    {
+      "ticker": "KEC.NS",
+      "alert_price": 300.5,
+      "alert_pct_move": 1.3149001403335265,
+      "alert_relative_volume": 4.12868370471341
+    }
+  ]
+}
