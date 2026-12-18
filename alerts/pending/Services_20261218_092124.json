@@ -1,0 +1,24 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-18T09:21:24.896740+05:30",
+  "stocks": [
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 215.7899932861328,
+      "alert_pct_move": 2.31863420159632,
+      "alert_relative_volume": 11.350095129141716
+    },
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5496.0,
+      "alert_pct_move": -3.7478108581436076,
+      "alert_relative_volume": 10.145682904378502
+    },
+    {
+      "ticker": "FSL.NS",
+      "alert_price": 297.29998779296875,
+      "alert_pct_move": 1.174062146603389,
+      "alert_relative_volume": 3.7386122072781753
+    }
+  ]
+}
