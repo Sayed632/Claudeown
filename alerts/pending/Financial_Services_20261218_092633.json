@@ -1,0 +1,42 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-18T09:26:33.742155+05:30",
+  "stocks": [
+    {
+      "ticker": "BSE.NS",
+      "alert_price": 4091.300048828125,
+      "alert_pct_move": 3.4986098868738935,
+      "alert_relative_volume": 21.54484070016641
+    },
+    {
+      "ticker": "ANANDRATHI.NS",
+      "alert_price": 2546.10009765625,
+      "alert_pct_move": 1.6407224613273454,
+      "alert_relative_volume": 15.2362355848562
+    },
+    {
+      "ticker": "YESBANK.NS",
+      "alert_price": 18.280000686645508,
+      "alert_pct_move": 3.10209339317223,
+      "alert_relative_volume": 9.873730816591113
+    },
+    {
+      "ticker": "CHOICEIN.NS",
+      "alert_price": 379.75,
+      "alert_pct_move": -1.7782088587132234,
+      "alert_relative_volume": 4.452108683124058
+    },
+    {
+      "ticker": "FIVESTAR.NS",
+      "alert_price": 349.79998779296875,
+      "alert_pct_move": -3.51675642788348,
+      "alert_relative_volume": 3.9404299632492066
+    },
+    {
+      "ticker": "HDFCLIFE.NS",
+      "alert_price": 597.5499877929688,
+      "alert_pct_move": -1.0678828157336506,
+      "alert_relative_volume": 3.9178114272387417
+    }
+  ]
+}
