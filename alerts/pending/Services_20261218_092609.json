@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-18T09:26:09.473016+05:30",
+  "stocks": [
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5500.0,
+      "alert_pct_move": -3.677758318739054,
+      "alert_relative_volume": 8.096171214125228
+    },
+    {
+      "ticker": "FSL.NS",
+      "alert_price": 297.79998779296875,
+      "alert_pct_move": 1.3442169839743512,
+      "alert_relative_volume": 3.5519968497642482
+    }
+  ]
+}
