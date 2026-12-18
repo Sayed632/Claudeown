@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-18T09:25:52.806833+05:30",
+  "stocks": [
+    {
+      "ticker": "NATIONALUM.NS",
+      "alert_price": 299.29998779296875,
+      "alert_pct_move": 1.4404338843701796,
+      "alert_relative_volume": 4.132740408010883
+    },
+    {
+      "ticker": "LLOYDSME.NS",
+      "alert_price": 1615.5,
+      "alert_pct_move": 2.2468354430379747,
+      "alert_relative_volume": 3.529498280704933
+    }
+  ]
+}
