@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-18T09:21:25.819369+05:30",
+  "stocks": [
+    {
+      "ticker": "INDGN.NS",
+      "alert_price": 718.7000122070312,
+      "alert_pct_move": 1.3109652485070307,
+      "alert_relative_volume": 7.569647947491555
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1765.9000244140625,
+      "alert_pct_move": 1.869052461151572,
+      "alert_relative_volume": 4.824309828518645
+    },
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 844.5499877929688,
+      "alert_pct_move": 2.5312583801075634,
+      "alert_relative_volume": 3.9880966846163175
+    }
+  ]
+}
