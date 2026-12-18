@@ -1,0 +1,66 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-18T09:21:45.819518+05:30",
+  "stocks": [
+    {
+      "ticker": "KIRLOSBROS.NS",
+      "alert_price": 1723.5999755859375,
+      "alert_pct_move": 8.395698512655247,
+      "alert_relative_volume": 26.473362295644222
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1654.0,
+      "alert_pct_move": 2.7010245265445514,
+      "alert_relative_volume": 7.673336866184482
+    },
+    {
+      "ticker": "INOXINDIA.NS",
+      "alert_price": 2655.699951171875,
+      "alert_pct_move": -1.1427915533011606,
+      "alert_relative_volume": 7.372529919013091
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 814.0,
+      "alert_pct_move": 1.4836086243949178,
+      "alert_relative_volume": 6.966212651919692
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 2274.0,
+      "alert_pct_move": -1.9404915912031047,
+      "alert_relative_volume": 6.53333375462789
+    },
+    {
+      "ticker": "PREMIERENE.NS",
+      "alert_price": 766.9500122070312,
+      "alert_pct_move": -1.051472537171128,
+      "alert_relative_volume": 5.941586949102172
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1290.0999755859375,
+      "alert_pct_move": -1.0052160893773534,
+      "alert_relative_volume": 5.307913553777463
+    },
+    {
+      "ticker": "PTCIL.NS",
+      "alert_price": 25975.0,
+      "alert_pct_move": 2.810211755392836,
+      "alert_relative_volume": 4.708903314211394
+    },
+    {
+      "ticker": "RHIM.NS",
+      "alert_price": 356.54998779296875,
+      "alert_pct_move": 2.0025748088842605,
+      "alert_relative_volume": 3.4194637577015268
+    },
+    {
+      "ticker": "WELCORP.NS",
+      "alert_price": 2253.60009765625,
+      "alert_pct_move": 2.9417206249206114,
+      "alert_relative_volume": 3.151982959162951
+    }
+  ]
+}

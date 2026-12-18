@@ -1,41 +1,32 @@
 {
-  "SIEMENS.NS": {
-    "date": "2026-12-17"
+  "KIRLOSBROS.NS": {
+    "date": "2026-12-18"
   },
-  "CGPOWER.NS": {
-    "date": "2026-12-17"
-  },
-  "GRAPHITE.NS": {
-    "date": "2026-12-17"
-  },
-  "INOXWIND.NS": {
-    "date": "2026-12-17"
-  },
-  "POWERINDIA.NS": {
-    "date": "2026-12-17"
-  },
-  "KIRLOSENG.NS": {
-    "date": "2026-12-17"
+  "RRKABEL.NS": {
+    "date": "2026-12-18"
   },
   "INOXINDIA.NS": {
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
-  "APARINDS.NS": {
-    "date": "2026-12-17"
+  "GRAPHITE.NS": {
+    "date": "2026-12-18"
+  },
+  "WAAREEENER.NS": {
+    "date": "2026-12-18"
+  },
+  "PREMIERENE.NS": {
+    "date": "2026-12-18"
+  },
+  "SHYAMMETL.NS": {
+    "date": "2026-12-18"
+  },
+  "PTCIL.NS": {
+    "date": "2026-12-18"
+  },
+  "RHIM.NS": {
+    "date": "2026-12-18"
   },
   "WELCORP.NS": {
-    "date": "2026-12-17"
-  },
-  "APLAPOLLO.NS": {
-    "date": "2026-12-17"
-  },
-  "ABB.NS": {
-    "date": "2026-12-17"
-  },
-  "GVT&D.NS": {
-    "date": "2026-12-17"
-  },
-  "BHEL.NS": {
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   }
 }
