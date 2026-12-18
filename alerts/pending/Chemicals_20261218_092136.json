@@ -1,0 +1,24 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-18T09:21:36.968688+05:30",
+  "stocks": [
+    {
+      "ticker": "RCF.NS",
+      "alert_price": 104.0999984741211,
+      "alert_pct_move": 6.4743807388722,
+      "alert_relative_volume": 81.78130423765221
+    },
+    {
+      "ticker": "FACT.NS",
+      "alert_price": 817.4500122070312,
+      "alert_pct_move": 4.1934898892311665,
+      "alert_relative_volume": 36.946589712350544
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 345.95001220703125,
+      "alert_pct_move": 2.5340896458848348,
+      "alert_relative_volume": 6.091242738377671
+    }
+  ]
+}
