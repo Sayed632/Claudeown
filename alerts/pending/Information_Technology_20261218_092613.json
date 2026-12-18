@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-18T09:26:13.222031+05:30",
+  "stocks": [
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 4512.0,
+      "alert_pct_move": 3.2328871433241195,
+      "alert_relative_volume": 6.718847017939765
+    },
+    {
+      "ticker": "TATAELXSI.NS",
+      "alert_price": 3657.5,
+      "alert_pct_move": -3.706922755393311,
+      "alert_relative_volume": 4.648977236856948
+    },
+    {
+      "ticker": "SAGILITY.NS",
+      "alert_price": 43.09000015258789,
+      "alert_pct_move": -1.0562550919201907,
+      "alert_relative_volume": 3.7680451188996793
+    }
+  ]
+}
