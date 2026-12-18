@@ -1,0 +1,24 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-18T09:21:26.209516+05:30",
+  "stocks": [
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 567.3499755859375,
+      "alert_pct_move": 7.483186857431072,
+      "alert_relative_volume": 13.852732224505397
+    },
+    {
+      "ticker": "DOMS.NS",
+      "alert_price": 2419.300048828125,
+      "alert_pct_move": 3.0059223878735275,
+      "alert_relative_volume": 6.707020793657793
+    },
+    {
+      "ticker": "RADICO.NS",
+      "alert_price": 4347.2001953125,
+      "alert_pct_move": -1.087595100967008,
+      "alert_relative_volume": 4.040775261780151
+    }
+  ]
+}
