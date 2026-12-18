@@ -1,0 +1,12 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-18T09:21:26.137961+05:30",
+  "stocks": [
+    {
+      "ticker": "ATHERENERG.NS",
+      "alert_price": 2148.60009765625,
+      "alert_pct_move": -1.2137886135057472,
+      "alert_relative_volume": 3.9301567926861094
+    }
+  ]
+}
