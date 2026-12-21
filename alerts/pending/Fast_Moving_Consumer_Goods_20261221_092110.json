@@ -1,0 +1,30 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-21T09:21:10.633210+05:30",
+  "stocks": [
+    {
+      "ticker": "PATANJALI.NS",
+      "alert_price": 307.1499938964844,
+      "alert_pct_move": -1.364804137219343,
+      "alert_relative_volume": 8.823763656222994
+    },
+    {
+      "ticker": "EMAMILTD.NS",
+      "alert_price": 413.3500061035156,
+      "alert_pct_move": 2.26372924793425,
+      "alert_relative_volume": 8.174473658347303
+    },
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 554.5,
+      "alert_pct_move": -3.110254791654469,
+      "alert_relative_volume": 6.25236205476238
+    },
+    {
+      "ticker": "COLPAL.NS",
+      "alert_price": 1691.0,
+      "alert_pct_move": -1.3994169096209912,
+      "alert_relative_volume": 3.3648280157178703
+    }
+  ]
+}
