@@ -1,0 +1,18 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-21T09:26:16.229014+05:30",
+  "stocks": [
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 11.430000305175781,
+      "alert_pct_move": -2.2241170619357242,
+      "alert_relative_volume": 4.376458054459978
+    },
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 56.959999084472656,
+      "alert_pct_move": -1.9958703866660445,
+      "alert_relative_volume": 3.007122576044052
+    }
+  ]
+}
