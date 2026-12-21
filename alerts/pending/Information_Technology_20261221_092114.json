@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-21T09:21:14.158067+05:30",
+  "stocks": [
+    {
+      "ticker": "AFFLE.NS",
+      "alert_price": 1539.300048828125,
+      "alert_pct_move": 6.53332568475412,
+      "alert_relative_volume": 70.6269149888136
+    },
+    {
+      "ticker": "PERSISTENT.NS",
+      "alert_price": 6363.0,
+      "alert_pct_move": -1.026598226784881,
+      "alert_relative_volume": 3.0036067918057716
+    }
+  ]
+}
