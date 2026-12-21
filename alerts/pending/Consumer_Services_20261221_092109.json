@@ -1,0 +1,36 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-21T09:21:09.645373+05:30",
+  "stocks": [
+    {
+      "ticker": "TBOTEK.NS",
+      "alert_price": 1475.0999755859375,
+      "alert_pct_move": -2.1232831609302423,
+      "alert_relative_volume": 6.363738920225624
+    },
+    {
+      "ticker": "NYKAA.NS",
+      "alert_price": 380.5,
+      "alert_pct_move": -1.1688311688311688,
+      "alert_relative_volume": 3.4708159686838087
+    },
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 405.5,
+      "alert_pct_move": -1.157830591102986,
+      "alert_relative_volume": 3.3578892499295776
+    },
+    {
+      "ticker": "ABFRL.NS",
+      "alert_price": 34.47999954223633,
+      "alert_pct_move": -2.2121350437516374,
+      "alert_relative_volume": 3.255802647544726
+    },
+    {
+      "ticker": "LEMONTREE.NS",
+      "alert_price": 119.69000244140625,
+      "alert_pct_move": -2.516693572741474,
+      "alert_relative_volume": 3.252960981309401
+    }
+  ]
+}
