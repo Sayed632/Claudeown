@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-21T09:21:17.018899+05:30",
+  "stocks": [
+    {
+      "ticker": "HAL.NS",
+      "alert_price": 5827.0,
+      "alert_pct_move": 4.773891935628877,
+      "alert_relative_volume": 20.321003640658503
+    },
+    {
+      "ticker": "ACE.NS",
+      "alert_price": 1298.5999755859375,
+      "alert_pct_move": -5.959884667468683,
+      "alert_relative_volume": 19.580924717049456
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 2090.10009765625,
+      "alert_pct_move": -1.363846264452572,
+      "alert_relative_volume": 10.99980604396553
+    },
+    {
+      "ticker": "USHAMART.NS",
+      "alert_price": 453.0,
+      "alert_pct_move": 4.582709542473051,
+      "alert_relative_volume": 9.775830549981569
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1881.5999755859375,
+      "alert_pct_move": 1.7081067884290542,
+      "alert_relative_volume": 5.237111316610796
+    },
+    {
+      "ticker": "KIRLOSENG.NS",
+      "alert_price": 1686.0999755859375,
+      "alert_pct_move": 2.5109390522718895,
+      "alert_relative_volume": 4.762275655256683
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1920.0,
+      "alert_pct_move": 3.220258330211192,
+      "alert_relative_volume": 4.642581895640403
+    },
+    {
+      "ticker": "BDL.NS",
+      "alert_price": 1130.9000244140625,
+      "alert_pct_move": 1.4806173401400895,
+      "alert_relative_volume": 3.8745545675334134
+    },
+    {
+      "ticker": "KEI.NS",
+      "alert_price": 3727.89990234375,
+      "alert_pct_move": 2.3698320071729713,
+      "alert_relative_volume": 3.442369647749885
+    },
+    {
+      "ticker": "GRSE.NS",
+      "alert_price": 2187.800048828125,
+      "alert_pct_move": 1.2682904889344533,
+      "alert_relative_volume": 3.3987096429791936
+    },
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 420.6499938964844,
+      "alert_pct_move": -1.2674554749919167,
+      "alert_relative_volume": 3.3135837989794004
+    },
+    {
+      "ticker": "GRAPHITE.NS",
+      "alert_price": 857.5499877929688,
+      "alert_pct_move": -1.2437367532234027,
+      "alert_relative_volume": 3.219421064459622
+    }
+  ]
+}
