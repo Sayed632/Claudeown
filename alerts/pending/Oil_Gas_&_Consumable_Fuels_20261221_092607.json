@@ -1,0 +1,18 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-21T09:26:07.631348+05:30",
+  "stocks": [
+    {
+      "ticker": "CHENNPETRO.NS",
+      "alert_price": 1191.5,
+      "alert_pct_move": 3.142317379021785,
+      "alert_relative_volume": 9.2674650430742
+    },
+    {
+      "ticker": "AEGISVOPAK.NS",
+      "alert_price": 315.95001220703125,
+      "alert_pct_move": 1.15255515708956,
+      "alert_relative_volume": 6.437179589564394
+    }
+  ]
+}
