@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-21T09:26:04.001748+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENT.NS",
+      "alert_price": 2241.5,
+      "alert_pct_move": -6.0482876131637004,
+      "alert_relative_volume": 184.73981616888616
+    },
+    {
+      "ticker": "NMDC.NS",
+      "alert_price": 66.05000305175781,
+      "alert_pct_move": -1.3442777259275214,
+      "alert_relative_volume": 4.400299678147233
+    }
+  ]
+}
