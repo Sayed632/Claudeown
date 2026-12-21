@@ -1,0 +1,24 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-21T09:21:11.159341+05:30",
+  "stocks": [
+    {
+      "ticker": "CROMPTON.NS",
+      "alert_price": 222.50999450683594,
+      "alert_pct_move": 2.3881773457122466,
+      "alert_relative_volume": 8.454677046922036
+    },
+    {
+      "ticker": "KALYANKJIL.NS",
+      "alert_price": 692.0499877929688,
+      "alert_pct_move": -4.650041411908516,
+      "alert_relative_volume": 6.905804710375961
+    },
+    {
+      "ticker": "KAJARIACER.NS",
+      "alert_price": 1141.5999755859375,
+      "alert_pct_move": 1.7196761933642395,
+      "alert_relative_volume": 3.8586668504842287
+    }
+  ]
+}
