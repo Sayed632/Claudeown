@@ -1,0 +1,72 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-21T09:21:19.538984+05:30",
+  "stocks": [
+    {
+      "ticker": "NH.NS",
+      "alert_price": 1931.4000244140625,
+      "alert_pct_move": -8.719688380594933,
+      "alert_relative_volume": 57.74999206961818
+    },
+    {
+      "ticker": "BLUEJET.NS",
+      "alert_price": 499.1499938964844,
+      "alert_pct_move": 1.206403394604032,
+      "alert_relative_volume": 10.790857057941318
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1145.0999755859375,
+      "alert_pct_move": 2.1498640130185103,
+      "alert_relative_volume": 10.72541384251578
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1331.199951171875,
+      "alert_pct_move": -3.9330303760139267,
+      "alert_relative_volume": 10.021968700613405
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1867.199951171875,
+      "alert_pct_move": 1.79914954086201,
+      "alert_relative_volume": 9.683278170010952
+    },
+    {
+      "ticker": "VIJAYA.NS",
+      "alert_price": 1525.800048828125,
+      "alert_pct_move": -3.0129610866337657,
+      "alert_relative_volume": 4.901630374446894
+    },
+    {
+      "ticker": "AUROPHARMA.NS",
+      "alert_price": 1955.9000244140625,
+      "alert_pct_move": 1.373483967278779,
+      "alert_relative_volume": 4.6146452996769725
+    },
+    {
+      "ticker": "INDGN.NS",
+      "alert_price": 712.4500122070312,
+      "alert_pct_move": 1.5537060229098254,
+      "alert_relative_volume": 4.160777415577056
+    },
+    {
+      "ticker": "SAILIFE.NS",
+      "alert_price": 2084.89990234375,
+      "alert_pct_move": -1.2971711334086378,
+      "alert_relative_volume": 3.589683344314767
+    },
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 863.7000122070312,
+      "alert_pct_move": -2.035956639252711,
+      "alert_relative_volume": 3.5356717919249085
+    },
+    {
+      "ticker": "GLAND.NS",
+      "alert_price": 3305.199951171875,
+      "alert_pct_move": -1.3225869182900432,
+      "alert_relative_volume": 3.1603295506419546
+    }
+  ]
+}

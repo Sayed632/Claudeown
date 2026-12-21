@@ -1,14 +1,35 @@
 {
-  "INDGN.NS": {
-    "date": "2026-12-18"
+  "NH.NS": {
+    "date": "2026-12-21"
+  },
+  "BLUEJET.NS": {
+    "date": "2026-12-21"
+  },
+  "APLLTD.NS": {
+    "date": "2026-12-21"
+  },
+  "DRREDDY.NS": {
+    "date": "2026-12-21"
   },
   "POLYMED.NS": {
-    "date": "2026-12-18"
+    "date": "2026-12-21"
+  },
+  "VIJAYA.NS": {
+    "date": "2026-12-21"
+  },
+  "AUROPHARMA.NS": {
+    "date": "2026-12-21"
+  },
+  "INDGN.NS": {
+    "date": "2026-12-21"
+  },
+  "SAILIFE.NS": {
+    "date": "2026-12-21"
   },
   "NATCOPHARM.NS": {
-    "date": "2026-12-18"
+    "date": "2026-12-21"
   },
-  "AKUMS.NS": {
-    "date": "2026-12-18"
+  "GLAND.NS": {
+    "date": "2026-12-21"
   }
 }
