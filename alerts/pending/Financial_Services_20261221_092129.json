@@ -1,0 +1,72 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-21T09:21:29.152762+05:30",
+  "stocks": [
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 948.4000244140625,
+      "alert_pct_move": -1.0330756031528865,
+      "alert_relative_volume": 7.460244448357894
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 195.13999938964844,
+      "alert_pct_move": -6.631579239402662,
+      "alert_relative_volume": 6.820819082047139
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 90.3499984741211,
+      "alert_pct_move": -3.8829803466796875,
+      "alert_relative_volume": 6.359723061328615
+    },
+    {
+      "ticker": "BSE.NS",
+      "alert_price": 4372.7001953125,
+      "alert_pct_move": 1.2879038335579769,
+      "alert_relative_volume": 4.860523368199527
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 310.5,
+      "alert_pct_move": -1.5223558448471943,
+      "alert_relative_volume": 4.3346090510111335
+    },
+    {
+      "ticker": "CANBK.NS",
+      "alert_price": 126.66000366210938,
+      "alert_pct_move": -2.2307983956540895,
+      "alert_relative_volume": 4.115182390231411
+    },
+    {
+      "ticker": "RECLTD.NS",
+      "alert_price": 281.3999938964844,
+      "alert_pct_move": -1.7801068424138307,
+      "alert_relative_volume": 4.098246616295121
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 138.77999877929688,
+      "alert_pct_move": -1.3225260369906293,
+      "alert_relative_volume": 3.8095469503301236
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 28.889999389648438,
+      "alert_pct_move": -1.5672946706730302,
+      "alert_relative_volume": 3.307820849630474
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 167.89999389648438,
+      "alert_pct_move": -2.3780519018834787,
+      "alert_relative_volume": 3.134297078700445
+    },
+    {
+      "ticker": "INDIANB.NS",
+      "alert_price": 904.75,
+      "alert_pct_move": -2.437049245799345,
+      "alert_relative_volume": 3.054042009304768
+    }
+  ]
+}

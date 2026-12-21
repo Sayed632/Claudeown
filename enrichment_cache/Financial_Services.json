@@ -1,23 +1,35 @@
 {
+  "AUBANK.NS": {
+    "date": "2026-12-21"
+  },
+  "CUB.NS": {
+    "date": "2026-12-21"
+  },
+  "MAHABANK.NS": {
+    "date": "2026-12-21"
+  },
   "BSE.NS": {
-    "date": "2026-12-18"
+    "date": "2026-12-21"
   },
-  "ANANDRATHI.NS": {
-    "date": "2026-12-18"
+  "PFC.NS": {
+    "date": "2026-12-21"
   },
-  "YESBANK.NS": {
-    "date": "2026-12-18"
+  "CANBK.NS": {
+    "date": "2026-12-21"
   },
-  "HDFCLIFE.NS": {
-    "date": "2026-12-18"
+  "RECLTD.NS": {
+    "date": "2026-12-21"
   },
   "J&KBANK.NS": {
-    "date": "2026-12-18"
+    "date": "2026-12-21"
   },
-  "CHOICEIN.NS": {
-    "date": "2026-12-18"
+  "IOB.NS": {
+    "date": "2026-12-21"
   },
-  "FIVESTAR.NS": {
-    "date": "2026-12-18"
+  "BANKINDIA.NS": {
+    "date": "2026-12-21"
+  },
+  "INDIANB.NS": {
+    "date": "2026-12-21"
   }
 }
