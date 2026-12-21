@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-21T09:26:11.498617+05:30",
+  "stocks": [
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 28460.0,
+      "alert_pct_move": -1.4542936288088644,
+      "alert_relative_volume": 42.16297319222783
+    },
+    {
+      "ticker": "HAL.NS",
+      "alert_price": 5916.0,
+      "alert_pct_move": 6.374179627798256,
+      "alert_relative_volume": 25.085921391009325
+    },
+    {
+      "ticker": "ACE.NS",
+      "alert_price": 1301.699951171875,
+      "alert_pct_move": -5.73539516561261,
+      "alert_relative_volume": 17.37011913908693
+    },
+    {
+      "ticker": "USHAMART.NS",
+      "alert_price": 450.0,
+      "alert_pct_move": 3.890108817026209,
+      "alert_relative_volume": 10.492184038204618
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 2089.39990234375,
+      "alert_pct_move": -1.3968899318664465,
+      "alert_relative_volume": 9.301319745304745
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1296.5,
+      "alert_pct_move": 1.0522213561964147,
+      "alert_relative_volume": 8.05835295367944
+    },
+    {
+      "ticker": "BDL.NS",
+      "alert_price": 1143.699951171875,
+      "alert_pct_move": 2.6292108862091985,
+      "alert_relative_volume": 5.7960526067406395
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1897.199951171875,
+      "alert_pct_move": 2.5513487119932434,
+      "alert_relative_volume": 5.541792330891857
+    },
+    {
+      "ticker": "KIRLOSENG.NS",
+      "alert_price": 1693.699951171875,
+      "alert_pct_move": 2.972999811046324,
+      "alert_relative_volume": 4.937154044543843
+    },
+    {
+      "ticker": "KEI.NS",
+      "alert_price": 3735.699951171875,
+      "alert_pct_move": 2.5840249064192435,
+      "alert_relative_volume": 4.594435715821587
+    },
+    {
+      "ticker": "ZENTEC.NS",
+      "alert_price": 1926.5999755859375,
+      "alert_pct_move": 3.5750766557078357,
+      "alert_relative_volume": 4.204460365674018
+    },
+    {
+      "ticker": "INOXINDIA.NS",
+      "alert_price": 2705.39990234375,
+      "alert_pct_move": 1.121327692870097,
+      "alert_relative_volume": 3.6196144732218736
+    }
+  ]
+}
