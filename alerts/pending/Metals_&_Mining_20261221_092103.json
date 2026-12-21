@@ -1,0 +1,24 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-21T09:21:03.072635+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENT.NS",
+      "alert_price": 2249.199951171875,
+      "alert_pct_move": -5.72554677091847,
+      "alert_relative_volume": 233.40213991235814
+    },
+    {
+      "ticker": "JSL.NS",
+      "alert_price": 714.5499877929688,
+      "alert_pct_move": 1.0178854111173297,
+      "alert_relative_volume": 7.328760301649908
+    },
+    {
+      "ticker": "NMDC.NS",
+      "alert_price": 66.1500015258789,
+      "alert_pct_move": -1.1949148003423256,
+      "alert_relative_volume": 5.162230851866447
+    }
+  ]
+}
