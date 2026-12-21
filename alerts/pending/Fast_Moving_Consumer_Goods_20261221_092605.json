@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-21T09:26:05.592610+05:30",
+  "stocks": [
+    {
+      "ticker": "EMAMILTD.NS",
+      "alert_price": 410.95001220703125,
+      "alert_pct_move": 1.6699653132476031,
+      "alert_relative_volume": 8.502587517736446
+    },
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 550.9000244140625,
+      "alert_pct_move": -3.7392912520291284,
+      "alert_relative_volume": 5.360215158613923
+    }
+  ]
+}
