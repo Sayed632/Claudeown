@@ -1,0 +1,60 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-21T09:26:14.341732+05:30",
+  "stocks": [
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 945.0,
+      "alert_pct_move": -1.387873104704879,
+      "alert_relative_volume": 9.125448608177932
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 193.27000427246094,
+      "alert_pct_move": -7.526313745234001,
+      "alert_relative_volume": 8.49848827535393
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 90.3499984741211,
+      "alert_pct_move": -3.8829803466796875,
+      "alert_relative_volume": 6.740330067134223
+    },
+    {
+      "ticker": "CGCL.NS",
+      "alert_price": 240.72000122070312,
+      "alert_pct_move": -6.6035499567586715,
+      "alert_relative_volume": 3.626198703963045
+    },
+    {
+      "ticker": "CANBK.NS",
+      "alert_price": 126.61000061035156,
+      "alert_pct_move": -2.2693958874178186,
+      "alert_relative_volume": 3.6201754467025156
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 310.1499938964844,
+      "alert_pct_move": -1.633363176615772,
+      "alert_relative_volume": 3.37428140222218
+    },
+    {
+      "ticker": "MCX.NS",
+      "alert_price": 4090.89990234375,
+      "alert_pct_move": -1.1979253147264823,
+      "alert_relative_volume": 3.3188477245562327
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 28.75,
+      "alert_pct_move": -2.044294288488459,
+      "alert_relative_volume": 3.3021499300582318
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 167.99000549316406,
+      "alert_pct_move": -2.3257165371501687,
+      "alert_relative_volume": 3.051499887027791
+    }
+  ]
+}
