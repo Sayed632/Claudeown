@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-21T09:25:57.028892+05:30",
+  "stocks": [
+    {
+      "ticker": "KPIL.NS",
+      "alert_price": 1323.9000244140625,
+      "alert_pct_move": -1.2678051823758112,
+      "alert_relative_volume": 3.5062272056099637
+    }
+  ]
+}
