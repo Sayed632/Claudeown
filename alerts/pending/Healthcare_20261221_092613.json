@@ -1,0 +1,66 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-21T09:26:13.722434+05:30",
+  "stocks": [
+    {
+      "ticker": "NH.NS",
+      "alert_price": 1939.0,
+      "alert_pct_move": -8.360504301162862,
+      "alert_relative_volume": 70.35158026075096
+    },
+    {
+      "ticker": "APLLTD.NS",
+      "alert_price": 1134.199951171875,
+      "alert_pct_move": 1.1775157155999108,
+      "alert_relative_volume": 11.708343769211503
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1869.9000244140625,
+      "alert_pct_move": 1.9463566782552053,
+      "alert_relative_volume": 8.2956492821321
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1572.4000244140625,
+      "alert_pct_move": -1.4910366799810646,
+      "alert_relative_volume": 7.954749569634112
+    },
+    {
+      "ticker": "DRREDDY.NS",
+      "alert_price": 1326.4000244140625,
+      "alert_pct_move": -4.279420426309681,
+      "alert_relative_volume": 7.947776752983254
+    },
+    {
+      "ticker": "VIJAYA.NS",
+      "alert_price": 1526.9000244140625,
+      "alert_pct_move": -2.943041456575417,
+      "alert_relative_volume": 5.845776568918211
+    },
+    {
+      "ticker": "INDGN.NS",
+      "alert_price": 711.2999877929688,
+      "alert_pct_move": 1.3897797975412807,
+      "alert_relative_volume": 4.31431613759161
+    },
+    {
+      "ticker": "LUPIN.NS",
+      "alert_price": 2246.300048828125,
+      "alert_pct_move": -1.6936521300601752,
+      "alert_relative_volume": 4.193117977935849
+    },
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 854.8499755859375,
+      "alert_pct_move": -3.039760458911811,
+      "alert_relative_volume": 3.170709935016213
+    },
+    {
+      "ticker": "ALKEM.NS",
+      "alert_price": 5292.0,
+      "alert_pct_move": -1.8636995827538245,
+      "alert_relative_volume": 3.0979349680599726
+    }
+  ]
+}
