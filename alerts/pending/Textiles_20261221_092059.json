@@ -1,0 +1,18 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-21T09:20:59.254510+05:30",
+  "stocks": [
+    {
+      "ticker": "ALOKINDS.NS",
+      "alert_price": 7.610000133514404,
+      "alert_pct_move": -2.0592001004487854,
+      "alert_relative_volume": 4.934980876734853
+    },
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 279.0,
+      "alert_pct_move": -4.090750823707113,
+      "alert_relative_volume": 3.6297286967832156
+    }
+  ]
+}
