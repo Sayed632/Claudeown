@@ -1,0 +1,12 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-22T09:21:11.956059+05:30",
+  "stocks": [
+    {
+      "ticker": "MRPL.NS",
+      "alert_price": 150.02999877929688,
+      "alert_pct_move": -1.8385223933017867,
+      "alert_relative_volume": 3.0427511891626073
+    }
+  ]
+}
