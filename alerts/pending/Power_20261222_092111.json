@@ -1,0 +1,18 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-22T09:21:11.759523+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIENSOL.NS",
+      "alert_price": 1272.800048828125,
+      "alert_pct_move": -3.209121762119772,
+      "alert_relative_volume": 19.660969547575842
+    },
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 10.920000076293945,
+      "alert_pct_move": -1.4440419540959022,
+      "alert_relative_volume": 7.3586211077631924
+    }
+  ]
+}
