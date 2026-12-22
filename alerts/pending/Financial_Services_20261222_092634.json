@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-22T09:26:34.675454+05:30",
+  "stocks": [
+    {
+      "ticker": "IIFL.NS",
+      "alert_price": 448.95001220703125,
+      "alert_pct_move": -2.0401431016754104,
+      "alert_relative_volume": 18.806463046430817
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 199.24000549316406,
+      "alert_pct_move": 3.2331634679606545,
+      "alert_relative_volume": 16.0577856183718
+    },
+    {
+      "ticker": "GICRE.NS",
+      "alert_price": 319.70001220703125,
+      "alert_pct_move": -1.4184322414696167,
+      "alert_relative_volume": 7.9428329845173105
+    },
+    {
+      "ticker": "UTIAMC.NS",
+      "alert_price": 807.0499877929688,
+      "alert_pct_move": -1.6632172792778173,
+      "alert_relative_volume": 6.197440546992622
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 27.440000534057617,
+      "alert_pct_move": -3.073115324256348,
+      "alert_relative_volume": 6.034936715309559
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 302.79998779296875,
+      "alert_pct_move": -1.8158256207343793,
+      "alert_relative_volume": 4.958790790992892
+    },
+    {
+      "ticker": "CGCL.NS",
+      "alert_price": 227.50999450683594,
+      "alert_pct_move": -11.728872845866688,
+      "alert_relative_volume": 4.754027025747793
+    },
+    {
+      "ticker": "CANFINHOME.NS",
+      "alert_price": 757.6500244140625,
+      "alert_pct_move": -2.884060667292652,
+      "alert_relative_volume": 4.680195655203849
+    },
+    {
+      "ticker": "CHOLAHLDNG.NS",
+      "alert_price": 1363.0999755859375,
+      "alert_pct_move": -4.511385247920315,
+      "alert_relative_volume": 3.5051271484063915
+    },
+    {
+      "ticker": "IREDA.NS",
+      "alert_price": 110.05999755859375,
+      "alert_pct_move": -2.5413997510194766,
+      "alert_relative_volume": 3.222684318872631
+    },
+    {
+      "ticker": "IDBI.NS",
+      "alert_price": 72.47000122070312,
+      "alert_pct_move": -1.1997236151660509,
+      "alert_relative_volume": 3.043348761528515
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 134.72999572753906,
+      "alert_pct_move": -1.8861137915355284,
+      "alert_relative_volume": 3.0420244173402673
+    }
+  ]
+}
