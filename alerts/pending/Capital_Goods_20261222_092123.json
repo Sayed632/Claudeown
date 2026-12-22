@@ -1,0 +1,36 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-22T09:21:23.923719+05:30",
+  "stocks": [
+    {
+      "ticker": "BEML.NS",
+      "alert_price": 2444.5,
+      "alert_pct_move": 2.143575542152463,
+      "alert_relative_volume": 11.172397872611413
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 275.0,
+      "alert_pct_move": -1.8908269795870818,
+      "alert_relative_volume": 4.583752916463576
+    },
+    {
+      "ticker": "FINPIPE.NS",
+      "alert_price": 134.0,
+      "alert_pct_move": -1.7811279089899248,
+      "alert_relative_volume": 3.2059978158307043
+    },
+    {
+      "ticker": "COCHINSHIP.NS",
+      "alert_price": 1078.0999755859375,
+      "alert_pct_move": -1.4984033270043398,
+      "alert_relative_volume": 3.15351584082775
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 717.5499877929688,
+      "alert_pct_move": -1.6043897438507027,
+      "alert_relative_volume": 3.0819121043360256
+    }
+  ]
+}
