@@ -1,0 +1,30 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-22T09:21:09.859644+05:30",
+  "stocks": [
+    {
+      "ticker": "GODREJAGRO.NS",
+      "alert_price": 574.8499755859375,
+      "alert_pct_move": 1.2951498829845813,
+      "alert_relative_volume": 4.1304776767415365
+    },
+    {
+      "ticker": "AWL.NS",
+      "alert_price": 154.32000732421875,
+      "alert_pct_move": -1.6568894182163612,
+      "alert_relative_volume": 3.383144768962336
+    },
+    {
+      "ticker": "GODFRYPHLP.NS",
+      "alert_price": 1603.0,
+      "alert_pct_move": -1.6504094736566968,
+      "alert_relative_volume": 3.3271072385719824
+    },
+    {
+      "ticker": "BBTC.NS",
+      "alert_price": 1207.5,
+      "alert_pct_move": -1.7653719519909719,
+      "alert_relative_volume": 3.2315076423921334
+    }
+  ]
+}
