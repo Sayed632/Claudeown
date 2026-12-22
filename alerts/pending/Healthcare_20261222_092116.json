@@ -1,0 +1,30 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-22T09:21:16.406596+05:30",
+  "stocks": [
+    {
+      "ticker": "LUPIN.NS",
+      "alert_price": 2151.5,
+      "alert_pct_move": -5.842450765864333,
+      "alert_relative_volume": 16.654963225159843
+    },
+    {
+      "ticker": "LAURUSLABS.NS",
+      "alert_price": 2793.60009765625,
+      "alert_pct_move": 3.8281422828209246,
+      "alert_relative_volume": 13.065684184688907
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1517.800048828125,
+      "alert_pct_move": -3.0035786383824687,
+      "alert_relative_volume": 6.9480982171621175
+    },
+    {
+      "ticker": "NEULANDLAB.NS",
+      "alert_price": 22460.0,
+      "alert_pct_move": -2.5385116077240184,
+      "alert_relative_volume": 3.0612691450883194
+    }
+  ]
+}
