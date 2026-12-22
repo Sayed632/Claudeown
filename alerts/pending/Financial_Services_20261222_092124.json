@@ -1,0 +1,78 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-22T09:21:24.390772+05:30",
+  "stocks": [
+    {
+      "ticker": "IIFL.NS",
+      "alert_price": 452.75,
+      "alert_pct_move": -1.2109945321394788,
+      "alert_relative_volume": 17.547095195927604
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 200.27999877929688,
+      "alert_pct_move": 3.7720200928999352,
+      "alert_relative_volume": 14.861719883674146
+    },
+    {
+      "ticker": "CANFINHOME.NS",
+      "alert_price": 757.2000122070312,
+      "alert_pct_move": -2.941743445341558,
+      "alert_relative_volume": 6.4874891633019764
+    },
+    {
+      "ticker": "CHOLAHLDNG.NS",
+      "alert_price": 1361.0,
+      "alert_pct_move": -4.658493870402802,
+      "alert_relative_volume": 4.649189415620531
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 135.22999572753906,
+      "alert_pct_move": -1.522000790274556,
+      "alert_relative_volume": 4.320066789933762
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 304.0,
+      "alert_pct_move": -1.4267165964864608,
+      "alert_relative_volume": 4.0269653595503
+    },
+    {
+      "ticker": "APTUS.NS",
+      "alert_price": 155.30999755859375,
+      "alert_pct_move": -1.7149769906312273,
+      "alert_relative_volume": 4.008156810924606
+    },
+    {
+      "ticker": "IOB.NS",
+      "alert_price": 27.690000534057617,
+      "alert_pct_move": -2.19003512391669,
+      "alert_relative_volume": 3.9823560513397678
+    },
+    {
+      "ticker": "NIACL.NS",
+      "alert_price": 136.66000366210938,
+      "alert_pct_move": -1.7823743987478886,
+      "alert_relative_volume": 3.958245338134983
+    },
+    {
+      "ticker": "IRFC.NS",
+      "alert_price": 75.48999786376953,
+      "alert_pct_move": -1.165225741885727,
+      "alert_relative_volume": 3.236705367106339
+    },
+    {
+      "ticker": "IFCI.NS",
+      "alert_price": 50.36000061035156,
+      "alert_pct_move": -1.5444787721612276,
+      "alert_relative_volume": 3.1588383138865748
+    },
+    {
+      "ticker": "SBILIFE.NS",
+      "alert_price": 1781.0999755859375,
+      "alert_pct_move": -1.5803711309942583,
+      "alert_relative_volume": 3.1481354877373517
+    }
+  ]
+}
