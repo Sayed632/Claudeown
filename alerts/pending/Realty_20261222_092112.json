@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-22T09:21:12.050327+05:30",
+  "stocks": [
+    {
+      "ticker": "SOBHA.NS",
+      "alert_price": 1296.0,
+      "alert_pct_move": -2.306646777407183,
+      "alert_relative_volume": 3.083261998173327
+    }
+  ]
+}
