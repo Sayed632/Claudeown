@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-22T09:21:15.618363+05:30",
+  "stocks": [
+    {
+      "ticker": "PGEL.NS",
+      "alert_price": 551.3499755859375,
+      "alert_pct_move": 1.8284168724186594,
+      "alert_relative_volume": 5.849944274355698
+    }
+  ]
+}
