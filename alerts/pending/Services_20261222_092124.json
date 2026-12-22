@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-22T09:21:24.251589+05:30",
+  "stocks": [
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 213.88999938964844,
+      "alert_pct_move": 3.6740836220997504,
+      "alert_relative_volume": 30.022307864659854
+    },
+    {
+      "ticker": "BLUEDART.NS",
+      "alert_price": 4404.10009765625,
+      "alert_pct_move": -1.2201391127901762,
+      "alert_relative_volume": 3.1990171990171987
+    }
+  ]
+}
