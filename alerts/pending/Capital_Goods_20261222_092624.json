@@ -1,0 +1,42 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-22T09:26:24.105878+05:30",
+  "stocks": [
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 1970.9000244140625,
+      "alert_pct_move": -1.454998779296875,
+      "alert_relative_volume": 8.503217607110404
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 271.45001220703125,
+      "alert_pct_move": -3.1573228581351724,
+      "alert_relative_volume": 6.553791588213899
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 31.530000686645508,
+      "alert_pct_move": -1.4071258975363712,
+      "alert_relative_volume": 5.09722042027604
+    },
+    {
+      "ticker": "FINPIPE.NS",
+      "alert_price": 133.66000366210938,
+      "alert_pct_move": -2.030337288263739,
+      "alert_relative_volume": 3.2777498781628385
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 28265.0,
+      "alert_pct_move": -2.1295013850415514,
+      "alert_relative_volume": 3.263901803979914
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 714.5499877929688,
+      "alert_pct_move": -2.015771300244258,
+      "alert_relative_volume": 3.1492107559512084
+    }
+  ]
+}
