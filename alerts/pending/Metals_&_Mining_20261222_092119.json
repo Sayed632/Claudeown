@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-22T09:21:19.668401+05:30",
+  "stocks": [
+    {
+      "ticker": "GRAVITA.NS",
+      "alert_price": 1338.0999755859375,
+      "alert_pct_move": -1.2253617911167556,
+      "alert_relative_volume": 4.231236681678826
+    }
+  ]
+}
