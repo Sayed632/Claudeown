@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-22T09:26:09.174061+05:30",
+  "stocks": [
+    {
+      "ticker": "VENTIVE.NS",
+      "alert_price": 536.2000122070312,
+      "alert_pct_move": 2.661310499507851,
+      "alert_relative_volume": 7.185511468367821
+    },
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 397.1499938964844,
+      "alert_pct_move": -1.0587942363287672,
+      "alert_relative_volume": 3.297269332766057
+    }
+  ]
+}
