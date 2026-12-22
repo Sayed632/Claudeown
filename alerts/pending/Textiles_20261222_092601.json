@@ -1,0 +1,18 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-22T09:26:01.048976+05:30",
+  "stocks": [
+    {
+      "ticker": "KPRMILL.NS",
+      "alert_price": 1211.800048828125,
+      "alert_pct_move": -2.140030602847709,
+      "alert_relative_volume": 4.614272343296303
+    },
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 264.3500061035156,
+      "alert_pct_move": -3.9949154734591286,
+      "alert_relative_volume": 3.5130001665057
+    }
+  ]
+}
