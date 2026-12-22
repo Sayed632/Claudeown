@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-22T09:26:09.105481+05:30",
+  "stocks": [
+    {
+      "ticker": "GODREJAGRO.NS",
+      "alert_price": 582.0,
+      "alert_pct_move": 2.555066079295154,
+      "alert_relative_volume": 9.147591918790088
+    },
+    {
+      "ticker": "GODFRYPHLP.NS",
+      "alert_price": 1603.5,
+      "alert_pct_move": -1.619732745482541,
+      "alert_relative_volume": 3.22517246786958
+    }
+  ]
+}
