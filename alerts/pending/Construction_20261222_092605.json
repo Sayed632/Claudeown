@@ -1,0 +1,30 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-22T09:26:05.000988+05:30",
+  "stocks": [
+    {
+      "ticker": "ENGINERSIN.NS",
+      "alert_price": 331.5,
+      "alert_pct_move": 1.7964090935543482,
+      "alert_relative_volume": 14.96653298670686
+    },
+    {
+      "ticker": "TECHNOE.NS",
+      "alert_price": 978.75,
+      "alert_pct_move": 2.939631107054369,
+      "alert_relative_volume": 6.4650187863540065
+    },
+    {
+      "ticker": "NCC.NS",
+      "alert_price": 111.93000030517578,
+      "alert_pct_move": -2.3213160988951724,
+      "alert_relative_volume": 4.994206995825004
+    },
+    {
+      "ticker": "RVNL.NS",
+      "alert_price": 179.02000427246094,
+      "alert_pct_move": -1.583281869521327,
+      "alert_relative_volume": 3.9497557143908666
+    }
+  ]
+}
