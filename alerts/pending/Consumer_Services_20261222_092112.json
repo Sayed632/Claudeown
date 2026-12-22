@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-22T09:21:12.432924+05:30",
+  "stocks": [
+    {
+      "ticker": "ETERNAL.NS",
+      "alert_price": 397.3500061035156,
+      "alert_pct_move": -1.0089655840934535,
+      "alert_relative_volume": 3.4098673006672993
+    }
+  ]
+}
