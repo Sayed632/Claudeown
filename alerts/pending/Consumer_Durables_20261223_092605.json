@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-23T09:26:05.790798+05:30",
+  "stocks": [
+    {
+      "ticker": "KALYANKJIL.NS",
+      "alert_price": 718.0,
+      "alert_pct_move": 2.4251069900142657,
+      "alert_relative_volume": 6.842078435060814
+    },
+    {
+      "ticker": "HAVELLS.NS",
+      "alert_price": 1025.9000244140625,
+      "alert_pct_move": -1.6300699589638221,
+      "alert_relative_volume": 5.716369878637903
+    }
+  ]
+}
