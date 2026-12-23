@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-23T09:26:02.092406+05:30",
+  "stocks": [
+    {
+      "ticker": "SCI.NS",
+      "alert_price": 227.83999633789062,
+      "alert_pct_move": -2.1558035984295096,
+      "alert_relative_volume": 8.820059049885195
+    }
+  ]
+}
