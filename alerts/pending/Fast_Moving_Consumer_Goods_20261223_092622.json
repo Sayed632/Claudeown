@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-23T09:26:22.609267+05:30",
+  "stocks": [
+    {
+      "ticker": "LTFOODS.NS",
+      "alert_price": 411.70001220703125,
+      "alert_pct_move": -4.278073386508137,
+      "alert_relative_volume": 3.3056397903564654
+    }
+  ]
+}
