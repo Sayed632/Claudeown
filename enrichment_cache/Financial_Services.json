@@ -1,53 +1,35 @@
 {
-  "IIFL.NS": {
-    "date": "2026-12-22"
-  },
-  "CUB.NS": {
-    "date": "2026-12-22"
-  },
-  "CANFINHOME.NS": {
-    "date": "2026-12-22"
-  },
-  "CHOLAHLDNG.NS": {
-    "date": "2026-12-22"
-  },
-  "J&KBANK.NS": {
-    "date": "2026-12-22"
-  },
-  "PFC.NS": {
-    "date": "2026-12-22"
-  },
-  "APTUS.NS": {
-    "date": "2026-12-22"
-  },
-  "IOB.NS": {
-    "date": "2026-12-22"
-  },
-  "NIACL.NS": {
-    "date": "2026-12-22"
-  },
-  "IRFC.NS": {
-    "date": "2026-12-22"
-  },
-  "IFCI.NS": {
-    "date": "2026-12-22"
-  },
-  "SBILIFE.NS": {
-    "date": "2026-12-22"
-  },
-  "GICRE.NS": {
-    "date": "2026-12-22"
-  },
-  "UTIAMC.NS": {
-    "date": "2026-12-22"
+  "IREDA.NS": {
+    "date": "2026-12-23"
   },
   "CGCL.NS": {
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
-  "IREDA.NS": {
-    "date": "2026-12-22"
+  "MAHABANK.NS": {
+    "date": "2026-12-23"
   },
-  "IDBI.NS": {
-    "date": "2026-12-22"
+  "IIFL.NS": {
+    "date": "2026-12-23"
+  },
+  "IRFC.NS": {
+    "date": "2026-12-23"
+  },
+  "AUBANK.NS": {
+    "date": "2026-12-23"
+  },
+  "JIOFIN.NS": {
+    "date": "2026-12-23"
+  },
+  "PFC.NS": {
+    "date": "2026-12-23"
+  },
+  "NIVABUPA.NS": {
+    "date": "2026-12-23"
+  },
+  "CUB.NS": {
+    "date": "2026-12-23"
+  },
+  "RECLTD.NS": {
+    "date": "2026-12-23"
   }
 }

@@ -1,0 +1,72 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-23T09:21:58.715422+05:30",
+  "stocks": [
+    {
+      "ticker": "IREDA.NS",
+      "alert_price": 117.27999877929688,
+      "alert_pct_move": 6.8318455851671995,
+      "alert_relative_volume": 52.517224421874005
+    },
+    {
+      "ticker": "CGCL.NS",
+      "alert_price": 221.86000061035156,
+      "alert_pct_move": 11.465036220843073,
+      "alert_relative_volume": 34.63584988444429
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 87.83000183105469,
+      "alert_pct_move": 4.100982543363526,
+      "alert_relative_volume": 7.037431137787342
+    },
+    {
+      "ticker": "IIFL.NS",
+      "alert_price": 448.6000061035156,
+      "alert_pct_move": 1.0132852821783325,
+      "alert_relative_volume": 6.691285755227009
+    },
+    {
+      "ticker": "IRFC.NS",
+      "alert_price": 78.51000213623047,
+      "alert_pct_move": 2.80214654011416,
+      "alert_relative_volume": 6.018701230118553
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 939.5,
+      "alert_pct_move": -1.5095947211981446,
+      "alert_relative_volume": 5.2598378338910825
+    },
+    {
+      "ticker": "JIOFIN.NS",
+      "alert_price": 204.77999877929688,
+      "alert_pct_move": 1.4867677758692739,
+      "alert_relative_volume": 4.685549710411926
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 308.3500061035156,
+      "alert_pct_move": 1.9338863152117767,
+      "alert_relative_volume": 4.561632655065108
+    },
+    {
+      "ticker": "NIVABUPA.NS",
+      "alert_price": 74.0,
+      "alert_pct_move": 2.521473659087409,
+      "alert_relative_volume": 4.33113107194114
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 198.61000061035156,
+      "alert_pct_move": 2.4819388456403444,
+      "alert_relative_volume": 3.751186527817114
+    },
+    {
+      "ticker": "RECLTD.NS",
+      "alert_price": 284.75,
+      "alert_pct_move": 1.9330566595668373,
+      "alert_relative_volume": 3.554690351802721
+    }
+  ]
+}
