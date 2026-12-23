@@ -1,0 +1,12 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-23T09:21:39.135640+05:30",
+  "stocks": [
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 875.8499755859375,
+      "alert_pct_move": 2.5885769353953147,
+      "alert_relative_volume": 29.85244695399484
+    }
+  ]
+}
