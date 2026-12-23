@@ -1,0 +1,66 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-23T09:26:15.329717+05:30",
+  "stocks": [
+    {
+      "ticker": "IREDA.NS",
+      "alert_price": 118.86000061035156,
+      "alert_pct_move": 8.271089389706807,
+      "alert_relative_volume": 53.65763023523143
+    },
+    {
+      "ticker": "CGCL.NS",
+      "alert_price": 222.00999450683594,
+      "alert_pct_move": 11.540394893242519,
+      "alert_relative_volume": 30.941081085104116
+    },
+    {
+      "ticker": "IRFC.NS",
+      "alert_price": 78.83000183105469,
+      "alert_pct_move": 3.2211588267655973,
+      "alert_relative_volume": 12.748730063666525
+    },
+    {
+      "ticker": "MAHABANK.NS",
+      "alert_price": 88.30000305175781,
+      "alert_pct_move": 4.658054020669084,
+      "alert_relative_volume": 7.350772926574896
+    },
+    {
+      "ticker": "JIOFIN.NS",
+      "alert_price": 205.2100067138672,
+      "alert_pct_move": 1.6998750893650216,
+      "alert_relative_volume": 7.23619231249965
+    },
+    {
+      "ticker": "PFC.NS",
+      "alert_price": 308.54998779296875,
+      "alert_pct_move": 1.9999959646177685,
+      "alert_relative_volume": 5.880621975395199
+    },
+    {
+      "ticker": "CUB.NS",
+      "alert_price": 197.8699951171875,
+      "alert_pct_move": 2.1000990718987356,
+      "alert_relative_volume": 4.4614002463817215
+    },
+    {
+      "ticker": "RECLTD.NS",
+      "alert_price": 284.70001220703125,
+      "alert_pct_move": 1.9151623363606203,
+      "alert_relative_volume": 4.2620246154130115
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 942.0,
+      "alert_pct_move": -1.2475127486627486,
+      "alert_relative_volume": 4.0472836183990015
+    },
+    {
+      "ticker": "NIVABUPA.NS",
+      "alert_price": 73.97000122070312,
+      "alert_pct_move": 2.4799125906889046,
+      "alert_relative_volume": 3.146312657875354
+    }
+  ]
+}
