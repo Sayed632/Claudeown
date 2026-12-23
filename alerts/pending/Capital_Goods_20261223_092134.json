@@ -1,0 +1,54 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-23T09:21:34.827275+05:30",
+  "stocks": [
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 1969.0999755859375,
+      "alert_pct_move": 2.3706771814888223,
+      "alert_relative_volume": 8.333851449432789
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 27775.0,
+      "alert_pct_move": -1.297085998578536,
+      "alert_relative_volume": 7.170574347226442
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 31.799999237060547,
+      "alert_pct_move": 2.5145027975061076,
+      "alert_relative_volume": 7.003695778044108
+    },
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 50.630001068115234,
+      "alert_pct_move": 2.15899851730203,
+      "alert_relative_volume": 6.555872332239444
+    },
+    {
+      "ticker": "ESCORTS.NS",
+      "alert_price": 2416.699951171875,
+      "alert_pct_move": 2.8864596895114008,
+      "alert_relative_volume": 4.575131850376497
+    },
+    {
+      "ticker": "PREMIERENE.NS",
+      "alert_price": 718.5,
+      "alert_pct_move": 3.04768734313374,
+      "alert_relative_volume": 4.217133179863401
+    },
+    {
+      "ticker": "MAHSEAMLES.NS",
+      "alert_price": 520.0,
+      "alert_pct_move": 1.3151485630784217,
+      "alert_relative_volume": 3.729726749313823
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2670.39990234375,
+      "alert_pct_move": 3.1839220380119784,
+      "alert_relative_volume": 3.3630926934550978
+    }
+  ]
+}
