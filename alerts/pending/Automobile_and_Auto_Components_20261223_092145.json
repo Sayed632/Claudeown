@@ -1,0 +1,24 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-23T09:21:45.982019+05:30",
+  "stocks": [
+    {
+      "ticker": "JBMA.NS",
+      "alert_price": 417.6000061035156,
+      "alert_pct_move": -2.2586293496745173,
+      "alert_relative_volume": 6.5093611222885785
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 2795.0,
+      "alert_pct_move": 2.1284370147072256,
+      "alert_relative_volume": 5.706060984282935
+    },
+    {
+      "ticker": "MARUTI.NS",
+      "alert_price": 13445.0,
+      "alert_pct_move": -1.4223916709436175,
+      "alert_relative_volume": 3.6452297577273898
+    }
+  ]
+}
