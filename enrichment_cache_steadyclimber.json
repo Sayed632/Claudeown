@@ -1,17 +1,32 @@
 {
   "CYIENT.NS": {
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "LAURUSLABS.NS": {
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   "DIVISLAB.NS": {
-    "date": "2026-12-22"
+    "date": "2026-12-23"
+  },
+  "LTTS.NS": {
+    "date": "2026-12-23"
+  },
+  "ANGELONE.NS": {
+    "date": "2026-12-23"
+  },
+  "KOTAKBANK.NS": {
+    "date": "2026-12-23"
   },
   "INDGN.NS": {
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
-  "GLAND.NS": {
-    "date": "2026-12-22"
+  "BSE.NS": {
+    "date": "2026-12-23"
+  },
+  "PNB.NS": {
+    "date": "2026-12-23"
+  },
+  "AUROPHARMA.NS": {
+    "date": "2026-12-23"
   }
 }
