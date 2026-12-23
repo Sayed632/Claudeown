@@ -1,0 +1,24 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-23T09:21:44.945817+05:30",
+  "stocks": [
+    {
+      "ticker": "DABUR.NS",
+      "alert_price": 373.45001220703125,
+      "alert_pct_move": -1.1383157625330906,
+      "alert_relative_volume": 4.746951101418648
+    },
+    {
+      "ticker": "LTFOODS.NS",
+      "alert_price": 410.6000061035156,
+      "alert_pct_move": -4.533829277674267,
+      "alert_relative_volume": 4.340904104877346
+    },
+    {
+      "ticker": "HONASA.NS",
+      "alert_price": 569.6500244140625,
+      "alert_pct_move": 1.7504776735710839,
+      "alert_relative_volume": 3.3184660050655044
+    }
+  ]
+}
