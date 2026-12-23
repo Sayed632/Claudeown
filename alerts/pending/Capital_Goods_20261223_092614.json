@@ -1,0 +1,72 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-23T09:26:14.527932+05:30",
+  "stocks": [
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 1947.0,
+      "alert_pct_move": 1.221731219131791,
+      "alert_relative_volume": 9.192793921261877
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 31.65999984741211,
+      "alert_pct_move": 2.0631830438553678,
+      "alert_relative_volume": 7.56646689429811
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 27855.0,
+      "alert_pct_move": -1.0127931769722816,
+      "alert_relative_volume": 6.7866242782673725
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1714.699951171875,
+      "alert_pct_move": 1.4495326415678387,
+      "alert_relative_volume": 6.7044110768796905
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2707.699951171875,
+      "alert_pct_move": 4.62519131266905,
+      "alert_relative_volume": 6.198726391184783
+    },
+    {
+      "ticker": "ESCORTS.NS",
+      "alert_price": 2415.39990234375,
+      "alert_pct_move": 2.8311125533125443,
+      "alert_relative_volume": 5.002883433089109
+    },
+    {
+      "ticker": "PREMIERENE.NS",
+      "alert_price": 707.2999877929688,
+      "alert_pct_move": 1.44137508683668,
+      "alert_relative_volume": 3.9613360286224353
+    },
+    {
+      "ticker": "JWL.NS",
+      "alert_price": 201.10000610351562,
+      "alert_pct_move": 1.6683533876864043,
+      "alert_relative_volume": 3.9547618432098273
+    },
+    {
+      "ticker": "MAHSEAMLES.NS",
+      "alert_price": 521.1500244140625,
+      "alert_pct_move": 1.5392156676205553,
+      "alert_relative_volume": 3.55446865641955
+    },
+    {
+      "ticker": "TITAGARH.NS",
+      "alert_price": 712.4500122070312,
+      "alert_pct_move": 1.0567393201462767,
+      "alert_relative_volume": 3.4139197780596278
+    },
+    {
+      "ticker": "JYOTICNC.NS",
+      "alert_price": 1193.0999755859375,
+      "alert_pct_move": 1.6442260994179354,
+      "alert_relative_volume": 3.2596600400540714
+    }
+  ]
+}
