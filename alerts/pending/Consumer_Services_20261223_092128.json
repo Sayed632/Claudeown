@@ -1,0 +1,24 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-23T09:21:28.759736+05:30",
+  "stocks": [
+    {
+      "ticker": "FIRSTCRY.NS",
+      "alert_price": 171.07000732421875,
+      "alert_pct_move": 4.139528139586101,
+      "alert_relative_volume": 11.162635007810128
+    },
+    {
+      "ticker": "DMART.NS",
+      "alert_price": 3450.5,
+      "alert_pct_move": -2.525492381424649,
+      "alert_relative_volume": 7.375457538553247
+    },
+    {
+      "ticker": "BLS.NS",
+      "alert_price": 259.4700012207031,
+      "alert_pct_move": -6.477076507558886,
+      "alert_relative_volume": 5.844236295921403
+    }
+  ]
+}
