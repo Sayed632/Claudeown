@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-23T09:26:12.556697+05:30",
+  "stocks": [
+    {
+      "ticker": "NATCOPHARM.NS",
+      "alert_price": 871.4500122070312,
+      "alert_pct_move": 2.0732078719802343,
+      "alert_relative_volume": 26.902950960668548
+    },
+    {
+      "ticker": "POLYMED.NS",
+      "alert_price": 1977.9000244140625,
+      "alert_pct_move": 2.58817554014847,
+      "alert_relative_volume": 3.1744941503010704
+    }
+  ]
+}
