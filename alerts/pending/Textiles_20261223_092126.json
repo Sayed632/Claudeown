@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-23T09:21:26.121539+05:30",
+  "stocks": [
+    {
+      "ticker": "PAGEIND.NS",
+      "alert_price": 29740.0,
+      "alert_pct_move": -1.6696974706563068,
+      "alert_relative_volume": 3.37379948119367
+    }
+  ]
+}
