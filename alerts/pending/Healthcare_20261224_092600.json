@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-24T09:26:00.751698+05:30",
+  "stocks": [
+    {
+      "ticker": "COHANCE.NS",
+      "alert_price": 610.5999755859375,
+      "alert_pct_move": 1.7327496113610403,
+      "alert_relative_volume": 11.175714751624577
+    },
+    {
+      "ticker": "FORTIS.NS",
+      "alert_price": 920.4500122070312,
+      "alert_pct_move": 1.594924084661286,
+      "alert_relative_volume": 8.076076480011
+    },
+    {
+      "ticker": "MAXHEALTH.NS",
+      "alert_price": 1123.0,
+      "alert_pct_move": 1.2623985572587917,
+      "alert_relative_volume": 4.918516147376044
+    }
+  ]
+}
