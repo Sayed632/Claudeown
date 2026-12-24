@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-24T09:21:13.199761+05:30",
+  "stocks": [
+    {
+      "ticker": "JBMA.NS",
+      "alert_price": 486.29998779296875,
+      "alert_pct_move": -1.248862678772148,
+      "alert_relative_volume": 47.970576742515014
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 3100.0,
+      "alert_pct_move": -5.198776758409786,
+      "alert_relative_volume": 24.599245444478843
+    },
+    {
+      "ticker": "OLECTRA.NS",
+      "alert_price": 980.3499755859375,
+      "alert_pct_move": -4.764916229338971,
+      "alert_relative_volume": 8.574957759762647
+    },
+    {
+      "ticker": "CEATLTD.NS",
+      "alert_price": 3530.199951171875,
+      "alert_pct_move": 1.0881392970424952,
+      "alert_relative_volume": 3.66810614971196
+    }
+  ]
+}
