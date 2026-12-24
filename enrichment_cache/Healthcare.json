@@ -1,8 +1,11 @@
 {
-  "NATCOPHARM.NS": {
-    "date": "2026-12-23"
+  "COHANCE.NS": {
+    "date": "2026-12-24"
   },
-  "POLYMED.NS": {
-    "date": "2026-12-23"
+  "FORTIS.NS": {
+    "date": "2026-12-24"
+  },
+  "MAXHEALTH.NS": {
+    "date": "2026-12-24"
   }
 }
