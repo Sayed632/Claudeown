@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-24T09:26:01.336005+05:30",
+  "stocks": [
+    {
+      "ticker": "TECHNOE.NS",
+      "alert_price": 928.0,
+      "alert_pct_move": -2.109704641350211,
+      "alert_relative_volume": 3.1091299013141267
+    }
+  ]
+}
