@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-24T09:21:09.318576+05:30",
+  "stocks": [
+    {
+      "ticker": "AMBER.NS",
+      "alert_price": 6508.0,
+      "alert_pct_move": 1.38650880199408,
+      "alert_relative_volume": 4.16414615819977
+    }
+  ]
+}
