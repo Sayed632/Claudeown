@@ -1,0 +1,24 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-24T09:21:23.569964+05:30",
+  "stocks": [
+    {
+      "ticker": "ADANIGREEN.NS",
+      "alert_price": 1067.0,
+      "alert_pct_move": 1.1853959222380275,
+      "alert_relative_volume": 10.273886131922549
+    },
+    {
+      "ticker": "ADANIENSOL.NS",
+      "alert_price": 1256.0,
+      "alert_pct_move": 2.080622161733835,
+      "alert_relative_volume": 5.3528370569096175
+    },
+    {
+      "ticker": "SJVN.NS",
+      "alert_price": 63.630001068115234,
+      "alert_pct_move": -5.91452956934813,
+      "alert_relative_volume": 5.185485468822865
+    }
+  ]
+}
