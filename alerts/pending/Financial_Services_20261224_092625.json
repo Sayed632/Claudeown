@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-24T09:26:25.476364+05:30",
+  "stocks": [
+    {
+      "ticker": "GODIGIT.NS",
+      "alert_price": 250.8000030517578,
+      "alert_pct_move": 2.117262548458769,
+      "alert_relative_volume": 9.70550544224672
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1599.9000244140625,
+      "alert_pct_move": -4.569041192122726,
+      "alert_relative_volume": 6.243025599343645
+    },
+    {
+      "ticker": "CAMS.NS",
+      "alert_price": 718.2000122070312,
+      "alert_pct_move": -2.065857214599567,
+      "alert_relative_volume": 4.406909217680948
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2495.199951171875,
+      "alert_pct_move": 1.8573703272612607,
+      "alert_relative_volume": 4.112419858278137
+    },
+    {
+      "ticker": "MANAPPURAM.NS",
+      "alert_price": 261.79998779296875,
+      "alert_pct_move": 1.610709875720669,
+      "alert_relative_volume": 3.073171621379827
+    }
+  ]
+}
