@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-24T09:25:53.221075+05:30",
+  "stocks": [
+    {
+      "ticker": "BHARTIARTL.NS",
+      "alert_price": 1956.0,
+      "alert_pct_move": -1.7085427135678393,
+      "alert_relative_volume": 3.0136402044700077
+    }
+  ]
+}
