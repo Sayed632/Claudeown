@@ -1,0 +1,12 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-24T09:25:57.921479+05:30",
+  "stocks": [
+    {
+      "ticker": "INDIACEM.NS",
+      "alert_price": 254.0,
+      "alert_pct_move": -1.8357487922705313,
+      "alert_relative_volume": 6.249295180030095
+    }
+  ]
+}
