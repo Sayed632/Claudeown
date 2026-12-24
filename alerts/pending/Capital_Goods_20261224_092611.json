@@ -1,0 +1,30 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-24T09:26:11.195653+05:30",
+  "stocks": [
+    {
+      "ticker": "ASTRAL.NS",
+      "alert_price": 1141.0,
+      "alert_pct_move": -2.286542115984469,
+      "alert_relative_volume": 6.154706998554887
+    },
+    {
+      "ticker": "DATAPATTNS.NS",
+      "alert_price": 5326.0,
+      "alert_pct_move": 2.077581652768738,
+      "alert_relative_volume": 5.880033584276562
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 1909.0,
+      "alert_pct_move": -1.0470636369032003,
+      "alert_relative_volume": 5.270904345720108
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2723.800048828125,
+      "alert_pct_move": 1.106163653605234,
+      "alert_relative_volume": 3.0857830174045593
+    }
+  ]
+}
