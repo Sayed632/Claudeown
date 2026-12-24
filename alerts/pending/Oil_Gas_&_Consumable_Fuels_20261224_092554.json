@@ -1,0 +1,12 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-24T09:25:54.267278+05:30",
+  "stocks": [
+    {
+      "ticker": "AEGISVOPAK.NS",
+      "alert_price": 327.75,
+      "alert_pct_move": 2.421875,
+      "alert_relative_volume": 16.835075371992637
+    }
+  ]
+}
