@@ -1,0 +1,30 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-24T09:21:16.597333+05:30",
+  "stocks": [
+    {
+      "ticker": "CGCL.NS",
+      "alert_price": 231.14999389648438,
+      "alert_pct_move": 2.387490928772693,
+      "alert_relative_volume": 9.898268141303719
+    },
+    {
+      "ticker": "PAYTM.NS",
+      "alert_price": 1592.9000244140625,
+      "alert_pct_move": -4.9865777265694895,
+      "alert_relative_volume": 7.8167049285170105
+    },
+    {
+      "ticker": "GODIGIT.NS",
+      "alert_price": 252.64999389648438,
+      "alert_pct_move": 2.8705161310123573,
+      "alert_relative_volume": 6.1679032529812226
+    },
+    {
+      "ticker": "MUTHOOTFIN.NS",
+      "alert_price": 2490.300048828125,
+      "alert_pct_move": 1.6573498169368837,
+      "alert_relative_volume": 5.001907136281782
+    }
+  ]
+}
