@@ -1,0 +1,12 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-24T09:26:09.085744+05:30",
+  "stocks": [
+    {
+      "ticker": "SAGILITY.NS",
+      "alert_price": 40.959999084472656,
+      "alert_pct_move": -4.007497440478383,
+      "alert_relative_volume": 14.360707888010737
+    }
+  ]
+}
