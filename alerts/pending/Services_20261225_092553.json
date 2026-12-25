@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-25T09:25:53.575104+05:30",
+  "stocks": [
+    {
+      "ticker": "MMTC.NS",
+      "alert_price": 51.33000183105469,
+      "alert_pct_move": 6.251294497858013,
+      "alert_relative_volume": 70.21830836793052
+    },
+    {
+      "ticker": "BLUEDART.NS",
+      "alert_price": 4545.10009765625,
+      "alert_pct_move": 2.9467745788505093,
+      "alert_relative_volume": 7.804325242341753
+    }
+  ]
+}
