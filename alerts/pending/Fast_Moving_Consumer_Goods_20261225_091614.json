@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-25T09:16:14.277154+05:30",
+  "stocks": [
+    {
+      "ticker": "UNITDSPR.NS",
+      "alert_price": 1341.0,
+      "alert_pct_move": -3.573736457673366,
+      "alert_relative_volume": 4.935381095821897
+    }
+  ]
+}
