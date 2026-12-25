@@ -1,0 +1,24 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-25T09:26:27.700373+05:30",
+  "stocks": [
+    {
+      "ticker": "HOMEFIRST.NS",
+      "alert_price": 965.0,
+      "alert_pct_move": 6.576838808341927,
+      "alert_relative_volume": 7.243488891358826
+    },
+    {
+      "ticker": "YESBANK.NS",
+      "alert_price": 19.649999618530273,
+      "alert_pct_move": 6.38874038464418,
+      "alert_relative_volume": 4.6017554234271305
+    },
+    {
+      "ticker": "J&KBANK.NS",
+      "alert_price": 137.67999267578125,
+      "alert_pct_move": 3.831060587055991,
+      "alert_relative_volume": 3.1072118653039045
+    }
+  ]
+}
