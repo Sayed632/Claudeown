@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-25T09:25:59.285093+05:30",
+  "stocks": [
+    {
+      "ticker": "JUBLINGREA.NS",
+      "alert_price": 662.4000244140625,
+      "alert_pct_move": 14.890302391597887,
+      "alert_relative_volume": 106.08273014205713
+    },
+    {
+      "ticker": "CLEAN.NS",
+      "alert_price": 629.0,
+      "alert_pct_move": 3.4879915486692115,
+      "alert_relative_volume": 24.065420665497157
+    }
+  ]
+}
