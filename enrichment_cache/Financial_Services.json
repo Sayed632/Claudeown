@@ -1,20 +1,11 @@
 {
-  "CGCL.NS": {
-    "date": "2026-12-24"
+  "HOMEFIRST.NS": {
+    "date": "2026-12-25"
   },
-  "PAYTM.NS": {
-    "date": "2026-12-24"
+  "YESBANK.NS": {
+    "date": "2026-12-25"
   },
-  "GODIGIT.NS": {
-    "date": "2026-12-24"
-  },
-  "MUTHOOTFIN.NS": {
-    "date": "2026-12-24"
-  },
-  "CAMS.NS": {
-    "date": "2026-12-24"
-  },
-  "MANAPPURAM.NS": {
-    "date": "2026-12-24"
+  "J&KBANK.NS": {
+    "date": "2026-12-25"
   }
 }
