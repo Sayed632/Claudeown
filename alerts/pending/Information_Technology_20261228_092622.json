@@ -1,0 +1,30 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-28T09:26:22.010253+05:30",
+  "stocks": [
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1404.0999755859375,
+      "alert_pct_move": -4.755119923197219,
+      "alert_relative_volume": 5.072509189699523
+    },
+    {
+      "ticker": "OFSS.NS",
+      "alert_price": 9221.5,
+      "alert_pct_move": -1.374331550802139,
+      "alert_relative_volume": 3.4418593958930126
+    },
+    {
+      "ticker": "HEXT.NS",
+      "alert_price": 458.75,
+      "alert_pct_move": -2.69381946721728,
+      "alert_relative_volume": 3.2677494831717255
+    },
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 362.95001220703125,
+      "alert_pct_move": -1.1977661149798646,
+      "alert_relative_volume": 3.1340933059678546
+    }
+  ]
+}
