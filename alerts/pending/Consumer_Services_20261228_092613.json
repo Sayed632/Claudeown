@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-28T09:26:13.506243+05:30",
+  "stocks": [
+    {
+      "ticker": "FIRSTCRY.NS",
+      "alert_price": 174.97999572753906,
+      "alert_pct_move": 1.8154283172972216,
+      "alert_relative_volume": 28.872960228965418
+    }
+  ]
+}
