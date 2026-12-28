@@ -1,0 +1,48 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-28T09:26:23.307255+05:30",
+  "stocks": [
+    {
+      "ticker": "YESBANK.NS",
+      "alert_price": 20.389999389648438,
+      "alert_pct_move": 3.55509820520339,
+      "alert_relative_volume": 28.398451145947053
+    },
+    {
+      "ticker": "BANKINDIA.NS",
+      "alert_price": 157.75,
+      "alert_pct_move": -2.743524680621403,
+      "alert_relative_volume": 8.699081090430914
+    },
+    {
+      "ticker": "CANFINHOME.NS",
+      "alert_price": 764.9000244140625,
+      "alert_pct_move": 1.1973340107750048,
+      "alert_relative_volume": 4.423640949704497
+    },
+    {
+      "ticker": "GODIGIT.NS",
+      "alert_price": 254.25,
+      "alert_pct_move": 1.1336540066461316,
+      "alert_relative_volume": 3.785111718305506
+    },
+    {
+      "ticker": "CENTRALBK.NS",
+      "alert_price": 31.520000457763672,
+      "alert_pct_move": -1.098212652190647,
+      "alert_relative_volume": 3.3079024027641224
+    },
+    {
+      "ticker": "CAMS.NS",
+      "alert_price": 710.0,
+      "alert_pct_move": -1.457321304649549,
+      "alert_relative_volume": 3.2963880112383803
+    },
+    {
+      "ticker": "LTF.NS",
+      "alert_price": 265.8999938964844,
+      "alert_pct_move": 1.4691876675671904,
+      "alert_relative_volume": 3.072767719053583
+    }
+  ]
+}
