@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-28T09:21:12.539756+05:30",
+  "stocks": [
+    {
+      "ticker": "DOMS.NS",
+      "alert_price": 2195.800048828125,
+      "alert_pct_move": -1.8549143652742188,
+      "alert_relative_volume": 3.0168159344283176
+    }
+  ]
+}
