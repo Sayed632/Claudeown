@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-28T09:21:16.883532+05:30",
+  "stocks": [
+    {
+      "ticker": "GMDCLTD.NS",
+      "alert_price": 444.95001220703125,
+      "alert_pct_move": -3.659195338994222,
+      "alert_relative_volume": 4.927847887464083
+    }
+  ]
+}
