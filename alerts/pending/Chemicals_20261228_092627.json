@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-28T09:26:27.426733+05:30",
+  "stocks": [
+    {
+      "ticker": "JUBLINGREA.NS",
+      "alert_price": 642.3499755859375,
+      "alert_pct_move": -3.026879240510388,
+      "alert_relative_volume": 6.577834304874607
+    },
+    {
+      "ticker": "LINDEINDIA.NS",
+      "alert_price": 6197.5,
+      "alert_pct_move": 1.1588998612584673,
+      "alert_relative_volume": 5.8591313288620634
+    }
+  ]
+}
