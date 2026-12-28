@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:04:21.995708+05:30",
+  "generated_at": "2026-12-28T09:13:21.604175+05:30",
   "methodology": "Blend Score = 0.20x(1Y CAGR) + 0.40x(3Y CAGR) + 0.40x(5Y CAGR). Direct-Growth plans only. Own calculation, not a Value Research/Morningstar/CRISIL rating.",
   "categories": {
     "Large Cap": [
@@ -14,18 +14,10 @@
       {
         "code": 118870,
         "name": "Taurus Large Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 16.5,
-        "cagr_3y": 13.11,
-        "cagr_5y": 13.55,
-        "blend_score": 13.96
-      },
-      {
-        "code": 120392,
-        "name": "Invesco India Large Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 12.21,
-        "cagr_3y": 13.94,
-        "cagr_5y": 13.51,
-        "blend_score": 13.42
+        "cagr_1y": 12.51,
+        "cagr_3y": 12.62,
+        "cagr_5y": 13.21,
+        "blend_score": 12.84
       },
       {
         "code": 118643,
@@ -34,6 +26,14 @@
         "cagr_3y": 9.84,
         "cagr_5y": 16.44,
         "blend_score": 12.39
+      },
+      {
+        "code": 120392,
+        "name": "Invesco India Large Cap Fund - Direct Plan - Growth",
+        "cagr_1y": 8.51,
+        "cagr_3y": 13.06,
+        "cagr_5y": 13.14,
+        "blend_score": 12.18
       },
       {
         "code": 119367,
@@ -46,52 +46,52 @@
       {
         "code": 118479,
         "name": "BANDHAN LARGE CAP FUND - Direct Plan - Growth",
-        "cagr_1y": 8.06,
-        "cagr_3y": 12.25,
-        "cagr_5y": 12.69,
-        "blend_score": 11.59
-      },
-      {
-        "code": 119308,
-        "name": "L&T India Large Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 4.54,
-        "cagr_3y": 14.67,
-        "cagr_5y": 11.48,
-        "blend_score": 11.36
+        "cagr_1y": 4.93,
+        "cagr_3y": 11.83,
+        "cagr_5y": 12.32,
+        "blend_score": 10.65
       },
       {
         "code": 118632,
         "name": "Nippon India Large Cap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 3.82,
-        "cagr_3y": 10.72,
-        "cagr_5y": 15.42,
-        "blend_score": 11.22
+        "cagr_1y": 0.55,
+        "cagr_3y": 10.4,
+        "cagr_5y": 15.04,
+        "blend_score": 10.28
       },
       {
         "code": 148980,
         "name": "BANK OF INDIA LARGE CAP FUND - Direct Plan - Growth",
-        "cagr_1y": 8.64,
-        "cagr_3y": 9.77,
-        "cagr_5y": 11.69,
-        "blend_score": 10.31
+        "cagr_1y": 5.22,
+        "cagr_3y": 9.57,
+        "cagr_5y": 11.3,
+        "blend_score": 9.39
       },
       {
         "code": 118617,
         "name": "Edelweiss Large Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 5.62,
-        "cagr_3y": 10.23,
-        "cagr_5y": 12.56,
-        "blend_score": 10.24
+        "cagr_1y": 2.36,
+        "cagr_3y": 9.71,
+        "cagr_5y": 12.09,
+        "blend_score": 9.19
+      },
+      {
+        "code": 119133,
+        "name": "Groww Large Cap Fund - Direct Plan - Growth",
+        "cagr_1y": 3.16,
+        "cagr_3y": 9.32,
+        "cagr_5y": 11.29,
+        "blend_score": 8.87
       }
     ],
     "Mid Cap": [
       {
         "code": 120403,
         "name": "Invesco India Mid Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 19.02,
-        "cagr_3y": 23.14,
-        "cagr_5y": 21.31,
-        "blend_score": 21.58
+        "cagr_1y": 16.93,
+        "cagr_3y": 22.95,
+        "cagr_5y": 20.99,
+        "blend_score": 20.96
       },
       {
         "code": 120002,
@@ -102,14 +102,6 @@
         "blend_score": 19.69
       },
       {
-        "code": 147704,
-        "name": "Motilal Oswal Large and Midcap Fund - Direct Plan - Growth",
-        "cagr_1y": 17.21,
-        "cagr_3y": 18.05,
-        "cagr_5y": 19.54,
-        "blend_score": 18.48
-      },
-      {
         "code": 140461,
         "name": "IDBI Midcap Fund Growth Direct",
         "cagr_1y": 18.37,
@@ -118,52 +110,60 @@
         "blend_score": 18.22
       },
       {
-        "code": 120381,
-        "name": "ICICI Prudential Mid Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 11.08,
-        "cagr_3y": 16.35,
-        "cagr_5y": 17.1,
-        "blend_score": 15.59
+        "code": 147704,
+        "name": "Motilal Oswal Large and Midcap Fund - Direct Plan - Growth",
+        "cagr_1y": 11.05,
+        "cagr_3y": 17.64,
+        "cagr_5y": 19.03,
+        "blend_score": 16.88
       },
       {
-        "code": 140228,
-        "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 7.32,
-        "cagr_3y": 16.25,
-        "cagr_5y": 18.49,
-        "blend_score": 15.36
+        "code": 120381,
+        "name": "ICICI Prudential Mid Cap Fund - Direct Plan - Growth",
+        "cagr_1y": 5.87,
+        "cagr_3y": 15.63,
+        "cagr_5y": 16.65,
+        "blend_score": 14.09
       },
       {
         "code": 120505,
         "name": "Axis Midcap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 15.37,
-        "cagr_3y": 15.7,
-        "cagr_5y": 14.43,
-        "blend_score": 15.13
+        "cagr_1y": 11.49,
+        "cagr_3y": 15.07,
+        "cagr_5y": 14.21,
+        "blend_score": 14.01
       },
       {
-        "code": 118668,
-        "name": "Nippon India Growth Mid Cap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 9.84,
-        "cagr_3y": 13.66,
-        "cagr_5y": 18.57,
-        "blend_score": 14.86
-      },
-      {
-        "code": 148073,
-        "name": "Union Midcap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 12.81,
-        "cagr_3y": 14.67,
-        "cagr_5y": 15.63,
-        "blend_score": 14.68
+        "code": 140228,
+        "name": "Edelweiss Mid Cap Fund - Direct Plan - Growth",
+        "cagr_1y": 2.96,
+        "cagr_3y": 15.57,
+        "cagr_5y": 17.85,
+        "blend_score": 13.96
       },
       {
         "code": 118989,
         "name": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 6.16,
-        "cagr_3y": 13.73,
-        "cagr_5y": 19.69,
-        "blend_score": 14.6
+        "cagr_1y": 3.27,
+        "cagr_3y": 13.42,
+        "cagr_5y": 19.3,
+        "blend_score": 13.74
+      },
+      {
+        "code": 148073,
+        "name": "Union Midcap Fund - Direct Plan - Growth Option",
+        "cagr_1y": 8.82,
+        "cagr_3y": 14.23,
+        "cagr_5y": 15.1,
+        "blend_score": 13.5
+      },
+      {
+        "code": 118668,
+        "name": "Nippon India Growth Mid Cap Fund - Direct Plan - Growth Option",
+        "cagr_1y": 5.21,
+        "cagr_3y": 12.96,
+        "cagr_5y": 18.08,
+        "blend_score": 13.46
       }
     ],
     "Small Cap": [
@@ -178,74 +178,74 @@
       {
         "code": 145137,
         "name": "Invesco India Small Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 29.82,
-        "cagr_3y": 21.27,
-        "cagr_5y": 21.93,
-        "blend_score": 23.24
+        "cagr_1y": 26.92,
+        "cagr_3y": 20.83,
+        "cagr_5y": 21.71,
+        "blend_score": 22.4
       },
       {
         "code": 147919,
         "name": "ITI Small Cap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 29.86,
-        "cagr_3y": 19.48,
-        "cagr_5y": 20.65,
-        "blend_score": 22.03
+        "cagr_1y": 24.82,
+        "cagr_3y": 18.93,
+        "cagr_5y": 20.5,
+        "blend_score": 20.74
       },
       {
         "code": 145678,
         "name": "BANK OF INDIA SMALL CAP FUND - Direct Plan - Growth",
-        "cagr_1y": 32.22,
-        "cagr_3y": 16.5,
-        "cagr_5y": 18.68,
-        "blend_score": 20.51
+        "cagr_1y": 27.8,
+        "cagr_3y": 16.26,
+        "cagr_5y": 18.23,
+        "blend_score": 19.35
       },
       {
         "code": 129649,
         "name": "Union Small Cap Fund - Direct Plan - Growth Option",
-        "cagr_1y": 32.47,
-        "cagr_3y": 15.82,
-        "cagr_5y": 18.32,
-        "blend_score": 20.15
+        "cagr_1y": 27.65,
+        "cagr_3y": 15.61,
+        "cagr_5y": 17.94,
+        "blend_score": 18.95
       },
       {
         "code": 147946,
         "name": "BANDHAN Small Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 13.82,
-        "cagr_3y": 18.08,
-        "cagr_5y": 20.41,
-        "blend_score": 18.16
+        "cagr_1y": 9.45,
+        "cagr_3y": 17.41,
+        "cagr_5y": 19.93,
+        "blend_score": 16.83
       },
       {
         "code": 119556,
         "name": "Aditya Birla Sun Life Small Cap Fund - Direct Plan - GROWTH",
-        "cagr_1y": 24.06,
-        "cagr_3y": 13.58,
-        "cagr_5y": 14.79,
-        "blend_score": 16.16
+        "cagr_1y": 20.73,
+        "cagr_3y": 13.37,
+        "cagr_5y": 14.55,
+        "blend_score": 15.31
       },
       {
         "code": 119212,
         "name": "DSP Small Cap Fund - Direct Plan - Growth",
-        "cagr_1y": 18.52,
-        "cagr_3y": 13.44,
-        "cagr_5y": 16.6,
-        "blend_score": 15.72
+        "cagr_1y": 15.8,
+        "cagr_3y": 13.65,
+        "cagr_5y": 16.68,
+        "blend_score": 15.29
       },
       {
         "code": 149019,
         "name": "PGIM India Small Cap Fund - Direct Plan - Direct Growth",
-        "cagr_1y": 22.27,
-        "cagr_3y": 14.1,
-        "cagr_5y": 13.47,
-        "blend_score": 15.48
+        "cagr_1y": 18.96,
+        "cagr_3y": 13.98,
+        "cagr_5y": 13.12,
+        "blend_score": 14.63
       },
       {
         "code": 148815,
         "name": "Aditya Birla Sun Life Nifty Smallcap 50 Index Fund - Direct Plan - GROWTH",
-        "cagr_1y": 21.22,
-        "cagr_3y": 13.38,
-        "cagr_5y": 14.56,
-        "blend_score": 15.42
+        "cagr_1y": 16.61,
+        "cagr_3y": 12.99,
+        "cagr_5y": 14.33,
+        "blend_score": 14.25
       }
     ]
   }
