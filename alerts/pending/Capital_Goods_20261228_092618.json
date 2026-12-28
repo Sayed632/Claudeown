@@ -1,0 +1,18 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-28T09:26:18.250641+05:30",
+  "stocks": [
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 54.0,
+      "alert_pct_move": 2.214647223914273,
+      "alert_relative_volume": 4.026903740716626
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2650.300048828125,
+      "alert_pct_move": -2.166849434177741,
+      "alert_relative_volume": 3.381557047951762
+    }
+  ]
+}
