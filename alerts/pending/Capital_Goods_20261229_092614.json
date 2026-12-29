@@ -1,0 +1,30 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-29T09:26:14.473761+05:30",
+  "stocks": [
+    {
+      "ticker": "TIMKEN.NS",
+      "alert_price": 3205.0,
+      "alert_pct_move": 1.723428116597665,
+      "alert_relative_volume": 8.376200616784352
+    },
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 51.4900016784668,
+      "alert_pct_move": -4.471242632998814,
+      "alert_relative_volume": 4.89204105707367
+    },
+    {
+      "ticker": "HAL.NS",
+      "alert_price": 5490.5,
+      "alert_pct_move": -2.736935341009743,
+      "alert_relative_volume": 3.6476239372422654
+    },
+    {
+      "ticker": "SUZLON.NS",
+      "alert_price": 31.649999618530273,
+      "alert_pct_move": -1.7080780477564548,
+      "alert_relative_volume": 3.0991102185746664
+    }
+  ]
+}
