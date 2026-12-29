@@ -1,0 +1,42 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-29T09:21:30.041443+05:30",
+  "stocks": [
+    {
+      "ticker": "HUDCO.NS",
+      "alert_price": 151.6999969482422,
+      "alert_pct_move": 4.082330667747641,
+      "alert_relative_volume": 27.61997903714045
+    },
+    {
+      "ticker": "IREDA.NS",
+      "alert_price": 117.36000061035156,
+      "alert_pct_move": 3.0196651129722345,
+      "alert_relative_volume": 6.000637352900433
+    },
+    {
+      "ticker": "YESBANK.NS",
+      "alert_price": 20.8700008392334,
+      "alert_pct_move": -1.5566033576892149,
+      "alert_relative_volume": 5.908289442912308
+    },
+    {
+      "ticker": "NUVAMA.NS",
+      "alert_price": 1788.800048828125,
+      "alert_pct_move": 2.2989862634944207,
+      "alert_relative_volume": 5.430968300649108
+    },
+    {
+      "ticker": "NIVABUPA.NS",
+      "alert_price": 75.01000213623047,
+      "alert_pct_move": 1.4196904607294036,
+      "alert_relative_volume": 5.288228282640242
+    },
+    {
+      "ticker": "SAMMAANCAP.NS",
+      "alert_price": 120.25,
+      "alert_pct_move": 2.865695834383273,
+      "alert_relative_volume": 4.572295590745636
+    }
+  ]
+}

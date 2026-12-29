@@ -1,26 +1,20 @@
 {
+  "HUDCO.NS": {
+    "date": "2026-12-29"
+  },
+  "IREDA.NS": {
+    "date": "2026-12-29"
+  },
   "YESBANK.NS": {
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
-  "BANKINDIA.NS": {
-    "date": "2026-12-28"
+  "NUVAMA.NS": {
+    "date": "2026-12-29"
   },
-  "CANFINHOME.NS": {
-    "date": "2026-12-28"
+  "NIVABUPA.NS": {
+    "date": "2026-12-29"
   },
-  "LTF.NS": {
-    "date": "2026-12-28"
-  },
-  "J&KBANK.NS": {
-    "date": "2026-12-28"
-  },
-  "GODIGIT.NS": {
-    "date": "2026-12-28"
-  },
-  "CENTRALBK.NS": {
-    "date": "2026-12-28"
-  },
-  "CAMS.NS": {
-    "date": "2026-12-28"
+  "SAMMAANCAP.NS": {
+    "date": "2026-12-29"
   }
 }
