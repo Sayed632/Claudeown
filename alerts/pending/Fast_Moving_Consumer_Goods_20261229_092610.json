@@ -1,0 +1,18 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-29T09:26:10.931184+05:30",
+  "stocks": [
+    {
+      "ticker": "TATACONSUM.NS",
+      "alert_price": 1076.0999755859375,
+      "alert_pct_move": -4.3296649295957765,
+      "alert_relative_volume": 16.034908149488178
+    },
+    {
+      "ticker": "GODFRYPHLP.NS",
+      "alert_price": 1597.699951171875,
+      "alert_pct_move": -1.4981534419312577,
+      "alert_relative_volume": 4.01144765968099
+    }
+  ]
+}
