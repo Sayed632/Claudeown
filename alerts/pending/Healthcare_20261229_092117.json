@@ -1,0 +1,24 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-29T09:21:17.409894+05:30",
+  "stocks": [
+    {
+      "ticker": "AGARWALEYE.NS",
+      "alert_price": 591.25,
+      "alert_pct_move": 1.922086689074633,
+      "alert_relative_volume": 7.727052460252367
+    },
+    {
+      "ticker": "AKUMS.NS",
+      "alert_price": 973.25,
+      "alert_pct_move": 4.129885473456875,
+      "alert_relative_volume": 4.8941686724904185
+    },
+    {
+      "ticker": "DIVISLAB.NS",
+      "alert_price": 13117.0,
+      "alert_pct_move": 1.2582985950285626,
+      "alert_relative_volume": 4.869929383821369
+    }
+  ]
+}
