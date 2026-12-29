@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2026-12-29T09:26:02.570249+05:30",
+  "stocks": [
+    {
+      "ticker": "RVNL.NS",
+      "alert_price": 180.22999572753906,
+      "alert_pct_move": -1.3789353064081737,
+      "alert_relative_volume": 6.1047900638365284
+    }
+  ]
+}
