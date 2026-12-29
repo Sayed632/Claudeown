@@ -1,0 +1,18 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-29T09:26:10.325976+05:30",
+  "stocks": [
+    {
+      "ticker": "IKS.NS",
+      "alert_price": 1484.9000244140625,
+      "alert_pct_move": 2.562506861079807,
+      "alert_relative_volume": 152.48576439708017
+    },
+    {
+      "ticker": "CYIENT.NS",
+      "alert_price": 1372.0999755859375,
+      "alert_pct_move": -6.925788832429136,
+      "alert_relative_volume": 3.5903086566969034
+    }
+  ]
+}
