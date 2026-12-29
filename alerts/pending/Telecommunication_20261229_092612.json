@@ -1,0 +1,12 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-29T09:26:12.249227+05:30",
+  "stocks": [
+    {
+      "ticker": "TEJASNET.NS",
+      "alert_price": 398.95001220703125,
+      "alert_pct_move": -3.6352627519248193,
+      "alert_relative_volume": 5.893754499268092
+    }
+  ]
+}
