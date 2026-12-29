@@ -1,0 +1,30 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-29T09:26:13.744859+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 29.530000686645508,
+      "alert_pct_move": 5.051583228251612,
+      "alert_relative_volume": 8.882909940441966
+    },
+    {
+      "ticker": "TVSMOTOR.NS",
+      "alert_price": 4295.7998046875,
+      "alert_pct_move": 1.3160331294221699,
+      "alert_relative_volume": 4.167845550284651
+    },
+    {
+      "ticker": "UNOMINDA.NS",
+      "alert_price": 1389.300048828125,
+      "alert_pct_move": 4.067419387874532,
+      "alert_relative_volume": 3.2061426817228647
+    },
+    {
+      "ticker": "BOSCHLTD.NS",
+      "alert_price": 2810.0,
+      "alert_pct_move": 1.62748643761302,
+      "alert_relative_volume": 3.0194458752615843
+    }
+  ]
+}
