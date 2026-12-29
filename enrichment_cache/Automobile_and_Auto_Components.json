@@ -1,14 +1,8 @@
 {
-  "OLECTRA.NS": {
-    "date": "2026-12-28"
+  "OLAELEC.NS": {
+    "date": "2026-12-29"
   },
-  "JBMA.NS": {
-    "date": "2026-12-28"
-  },
-  "BOSCHLTD.NS": {
-    "date": "2026-12-28"
-  },
-  "FORCEMOT.NS": {
-    "date": "2026-12-28"
+  "UNOMINDA.NS": {
+    "date": "2026-12-29"
   }
 }

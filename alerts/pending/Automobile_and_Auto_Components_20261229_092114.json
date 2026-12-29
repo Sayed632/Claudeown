@@ -1,0 +1,18 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-29T09:21:14.545777+05:30",
+  "stocks": [
+    {
+      "ticker": "OLAELEC.NS",
+      "alert_price": 28.93000030517578,
+      "alert_pct_move": 2.917110199287055,
+      "alert_relative_volume": 5.46888796844122
+    },
+    {
+      "ticker": "UNOMINDA.NS",
+      "alert_price": 1395.5999755859375,
+      "alert_pct_move": 4.539324013927903,
+      "alert_relative_volume": 3.144112392334648
+    }
+  ]
+}
