@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-29T09:26:03.792712+05:30",
+  "stocks": [
+    {
+      "ticker": "BATAINDIA.NS",
+      "alert_price": 574.5,
+      "alert_pct_move": -1.4664244870895542,
+      "alert_relative_volume": 3.450628162222754
+    }
+  ]
+}
