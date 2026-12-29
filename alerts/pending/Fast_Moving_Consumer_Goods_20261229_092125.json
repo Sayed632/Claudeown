@@ -1,0 +1,12 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-29T09:21:25.664969+05:30",
+  "stocks": [
+    {
+      "ticker": "TATACONSUM.NS",
+      "alert_price": 1072.699951171875,
+      "alert_pct_move": -4.631943047169191,
+      "alert_relative_volume": 15.828098768455892
+    }
+  ]
+}
