@@ -1,0 +1,12 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-29T09:21:11.247489+05:30",
+  "stocks": [
+    {
+      "ticker": "COROMANDEL.NS",
+      "alert_price": 2105.0,
+      "alert_pct_move": 1.582861191053298,
+      "alert_relative_volume": 3.892612559134694
+    }
+  ]
+}
