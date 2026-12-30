@@ -1,0 +1,36 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-30T09:26:02.998420+05:30",
+  "stocks": [
+    {
+      "ticker": "TBOTEK.NS",
+      "alert_price": 1518.800048828125,
+      "alert_pct_move": 2.5800401102309944,
+      "alert_relative_volume": 9.60697402208531
+    },
+    {
+      "ticker": "INDIAMART.NS",
+      "alert_price": 1404.800048828125,
+      "alert_pct_move": -1.2651110052199899,
+      "alert_relative_volume": 7.84663140951943
+    },
+    {
+      "ticker": "IRCTC.NS",
+      "alert_price": 429.79998779296875,
+      "alert_pct_move": 1.4636406043719528,
+      "alert_relative_volume": 4.427591070546778
+    },
+    {
+      "ticker": "TRENT.NS",
+      "alert_price": 3342.0,
+      "alert_pct_move": 2.389705882352941,
+      "alert_relative_volume": 3.6308493072800174
+    },
+    {
+      "ticker": "ITCHOTELS.NS",
+      "alert_price": 200.44000244140625,
+      "alert_pct_move": 1.8806530674671287,
+      "alert_relative_volume": 3.087641854085137
+    }
+  ]
+}
