@@ -1,0 +1,24 @@
+{
+  "sector": "Fast Moving Consumer Goods",
+  "alert_time": "2026-12-30T09:21:11.040667+05:30",
+  "stocks": [
+    {
+      "ticker": "EMAMILTD.NS",
+      "alert_price": 441.70001220703125,
+      "alert_pct_move": 8.47249483442041,
+      "alert_relative_volume": 79.61669055160093
+    },
+    {
+      "ticker": "GILLETTE.NS",
+      "alert_price": 7251.5,
+      "alert_pct_move": -1.4741847826086956,
+      "alert_relative_volume": 9.932922239974646
+    },
+    {
+      "ticker": "GODFRYPHLP.NS",
+      "alert_price": 1614.0,
+      "alert_pct_move": 1.509433962264151,
+      "alert_relative_volume": 5.838811899919595
+    }
+  ]
+}
