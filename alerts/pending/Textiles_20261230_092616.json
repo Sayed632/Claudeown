@@ -1,0 +1,12 @@
+{
+  "sector": "Textiles",
+  "alert_time": "2026-12-30T09:26:16.028101+05:30",
+  "stocks": [
+    {
+      "ticker": "WELSPUNLIV.NS",
+      "alert_price": 276.45001220703125,
+      "alert_pct_move": 3.3651148211700814,
+      "alert_relative_volume": 4.205620184337061
+    }
+  ]
+}
