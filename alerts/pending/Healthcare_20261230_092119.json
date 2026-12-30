@@ -1,0 +1,48 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-30T09:21:19.121820+05:30",
+  "stocks": [
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2337.60009765625,
+      "alert_pct_move": 4.497098688254359,
+      "alert_relative_volume": 12.574054107186878
+    },
+    {
+      "ticker": "GLAXO.NS",
+      "alert_price": 2962.60009765625,
+      "alert_pct_move": 5.370607296744427,
+      "alert_relative_volume": 8.15443254411171
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1642.9000244140625,
+      "alert_pct_move": 2.272161320049372,
+      "alert_relative_volume": 6.190037799426713
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "alert_price": 1851.300048828125,
+      "alert_pct_move": 2.9644076100180756,
+      "alert_relative_volume": 6.072187018403654
+    },
+    {
+      "ticker": "SAILIFE.NS",
+      "alert_price": 2273.699951171875,
+      "alert_pct_move": 1.5044621058872767,
+      "alert_relative_volume": 3.7628306552197546
+    },
+    {
+      "ticker": "TORNTPHARM.NS",
+      "alert_price": 5088.5,
+      "alert_pct_move": -1.1941747572815533,
+      "alert_relative_volume": 3.597943303589865
+    },
+    {
+      "ticker": "LAURUSLABS.NS",
+      "alert_price": 2788.0,
+      "alert_pct_move": -2.9146482082056995,
+      "alert_relative_volume": 3.4374478694719666
+    }
+  ]
+}
