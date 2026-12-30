@@ -1,0 +1,24 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-30T09:26:09.535224+05:30",
+  "stocks": [
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "alert_price": 5482.60009765625,
+      "alert_pct_move": 4.348984521667741,
+      "alert_relative_volume": 7.6260528255440345
+    },
+    {
+      "ticker": "LINDEINDIA.NS",
+      "alert_price": 5997.0,
+      "alert_pct_move": -3.274193548387097,
+      "alert_relative_volume": 5.8471005296634315
+    },
+    {
+      "ticker": "SUMICHEM.NS",
+      "alert_price": 343.75,
+      "alert_pct_move": 2.9654017419471668,
+      "alert_relative_volume": 4.888221269132217
+    }
+  ]
+}
