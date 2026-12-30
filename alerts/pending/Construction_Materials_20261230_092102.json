@@ -1,0 +1,36 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-30T09:21:02.735368+05:30",
+  "stocks": [
+    {
+      "ticker": "AMBUJACEM.NS",
+      "alert_price": 337.6499938964844,
+      "alert_pct_move": 3.225309567750375,
+      "alert_relative_volume": 15.554152413008945
+    },
+    {
+      "ticker": "INDIACEM.NS",
+      "alert_price": 248.14999389648438,
+      "alert_pct_move": -1.1945053047608274,
+      "alert_relative_volume": 7.5918803031750155
+    },
+    {
+      "ticker": "ACC.NS",
+      "alert_price": 1087.0999755859375,
+      "alert_pct_move": 2.4792539165949568,
+      "alert_relative_volume": 6.968873261315857
+    },
+    {
+      "ticker": "DALBHARAT.NS",
+      "alert_price": 1378.5999755859375,
+      "alert_pct_move": 3.5762566180268593,
+      "alert_relative_volume": 5.431529293297458
+    },
+    {
+      "ticker": "SHREECEM.NS",
+      "alert_price": 22680.0,
+      "alert_pct_move": 1.521933751119069,
+      "alert_relative_volume": 4.386100124238155
+    }
+  ]
+}
