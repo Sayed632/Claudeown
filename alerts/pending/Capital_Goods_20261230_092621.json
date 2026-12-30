@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-30T09:26:21.924316+05:30",
+  "stocks": [
+    {
+      "ticker": "KIRLOSBROS.NS",
+      "alert_price": 1678.5,
+      "alert_pct_move": 3.394109569871718,
+      "alert_relative_volume": 51.407851439979346
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2418.10009765625,
+      "alert_pct_move": -6.452853533564733,
+      "alert_relative_volume": 27.44223655067918
+    },
+    {
+      "ticker": "JYOTICNC.NS",
+      "alert_price": 1214.0999755859375,
+      "alert_pct_move": 2.5422276677312077,
+      "alert_relative_volume": 9.926010534649805
+    },
+    {
+      "ticker": "INOXWIND.NS",
+      "alert_price": 50.15999984741211,
+      "alert_pct_move": 1.3333330250749684,
+      "alert_relative_volume": 9.517047763098482
+    },
+    {
+      "ticker": "THERMAX.NS",
+      "alert_price": 2607.699951171875,
+      "alert_pct_move": -1.8370054141963108,
+      "alert_relative_volume": 8.167674840072491
+    },
+    {
+      "ticker": "HBLENGINE.NS",
+      "alert_price": 748.8499755859375,
+      "alert_pct_move": 1.1617663743245525,
+      "alert_relative_volume": 6.897462951605347
+    },
+    {
+      "ticker": "KIRLOSENG.NS",
+      "alert_price": 1607.4000244140625,
+      "alert_pct_move": -2.687978151203122,
+      "alert_relative_volume": 4.221847653083099
+    },
+    {
+      "ticker": "RHIM.NS",
+      "alert_price": 344.54998779296875,
+      "alert_pct_move": 1.592214062705413,
+      "alert_relative_volume": 4.091340312382211
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1880.0999755859375,
+      "alert_pct_move": 1.4351214235736445,
+      "alert_relative_volume": 3.7635449354222525
+    },
+    {
+      "ticker": "SHYAMMETL.NS",
+      "alert_price": 1274.0999755859375,
+      "alert_pct_move": 1.8709542918057407,
+      "alert_relative_volume": 3.5541589861646
+    },
+    {
+      "ticker": "FINCABLES.NS",
+      "alert_price": 986.4000244140625,
+      "alert_pct_move": -1.1920227911867018,
+      "alert_relative_volume": 3.2127830948085014
+    },
+    {
+      "ticker": "HONAUT.NS",
+      "alert_price": 27595.0,
+      "alert_pct_move": -1.1994271392767633,
+      "alert_relative_volume": 3.1426921039362243
+    }
+  ]
+}

@@ -1,17 +1,38 @@
 {
-  "TIMKEN.NS": {
-    "date": "2026-12-29"
+  "KIRLOSBROS.NS": {
+    "date": "2026-12-30"
   },
-  "HAL.NS": {
-    "date": "2026-12-29"
+  "KAYNES.NS": {
+    "date": "2026-12-30"
+  },
+  "JYOTICNC.NS": {
+    "date": "2026-12-30"
   },
   "INOXWIND.NS": {
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
-  "ACE.NS": {
-    "date": "2026-12-29"
+  "THERMAX.NS": {
+    "date": "2026-12-30"
   },
-  "SUZLON.NS": {
-    "date": "2026-12-29"
+  "HBLENGINE.NS": {
+    "date": "2026-12-30"
+  },
+  "KIRLOSENG.NS": {
+    "date": "2026-12-30"
+  },
+  "RHIM.NS": {
+    "date": "2026-12-30"
+  },
+  "MAZDOCK.NS": {
+    "date": "2026-12-30"
+  },
+  "SHYAMMETL.NS": {
+    "date": "2026-12-30"
+  },
+  "FINCABLES.NS": {
+    "date": "2026-12-30"
+  },
+  "HONAUT.NS": {
+    "date": "2026-12-30"
   }
 }
