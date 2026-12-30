@@ -1,0 +1,24 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-30T09:21:04.972692+05:30",
+  "stocks": [
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 11.039999961853027,
+      "alert_pct_move": 1.098900043229742,
+      "alert_relative_volume": 4.493997176910662
+    },
+    {
+      "ticker": "TATAPOWER.NS",
+      "alert_price": 320.6499938964844,
+      "alert_pct_move": 1.4233750077102374,
+      "alert_relative_volume": 4.076137548717133
+    },
+    {
+      "ticker": "TORNTPOWER.NS",
+      "alert_price": 1217.4000244140625,
+      "alert_pct_move": 4.015721037217991,
+      "alert_relative_volume": 3.9387308140109667
+    }
+  ]
+}
