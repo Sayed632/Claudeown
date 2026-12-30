@@ -1,0 +1,42 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-30T09:26:12.625304+05:30",
+  "stocks": [
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2339.0,
+      "alert_pct_move": 4.559678140366563,
+      "alert_relative_volume": 18.671926877789275
+    },
+    {
+      "ticker": "MEDANTA.NS",
+      "alert_price": 1639.199951171875,
+      "alert_pct_move": 2.0418280788918897,
+      "alert_relative_volume": 7.02590622211942
+    },
+    {
+      "ticker": "IPCALAB.NS",
+      "alert_price": 1853.800048828125,
+      "alert_pct_move": 3.1034509915531148,
+      "alert_relative_volume": 6.526839975315343
+    },
+    {
+      "ticker": "GLAXO.NS",
+      "alert_price": 2968.300048828125,
+      "alert_pct_move": 5.57333709379581,
+      "alert_relative_volume": 6.226029471134437
+    },
+    {
+      "ticker": "GLAND.NS",
+      "alert_price": 3366.699951171875,
+      "alert_pct_move": 1.2510857506198783,
+      "alert_relative_volume": 5.228311923328963
+    },
+    {
+      "ticker": "SAILIFE.NS",
+      "alert_price": 2287.39990234375,
+      "alert_pct_move": 2.1160670689174106,
+      "alert_relative_volume": 4.148957071237958
+    }
+  ]
+}
