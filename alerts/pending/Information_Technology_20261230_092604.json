@@ -1,0 +1,30 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-30T09:26:04.418412+05:30",
+  "stocks": [
+    {
+      "ticker": "LATENTVIEW.NS",
+      "alert_price": 170.41000366210938,
+      "alert_pct_move": -2.5337410023848186,
+      "alert_relative_volume": 4.405318832040543
+    },
+    {
+      "ticker": "IKS.NS",
+      "alert_price": 1463.0,
+      "alert_pct_move": 2.4581535811893236,
+      "alert_relative_volume": 4.2637684253379735
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 203.8300018310547,
+      "alert_pct_move": -1.8443618239006743,
+      "alert_relative_volume": 4.130035755770722
+    },
+    {
+      "ticker": "OFSS.NS",
+      "alert_price": 9162.5,
+      "alert_pct_move": 1.6812784374653202,
+      "alert_relative_volume": 4.070776144388374
+    }
+  ]
+}
