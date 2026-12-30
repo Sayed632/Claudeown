@@ -1,8 +1,11 @@
 {
-  "FIRSTCRY.NS": {
-    "date": "2026-12-28"
+  "TBOTEK.NS": {
+    "date": "2026-12-30"
   },
-  "NAUKRI.NS": {
-    "date": "2026-12-28"
+  "IRCTC.NS": {
+    "date": "2026-12-30"
+  },
+  "TRENT.NS": {
+    "date": "2026-12-30"
   }
 }

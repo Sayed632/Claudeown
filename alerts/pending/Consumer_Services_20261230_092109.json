@@ -1,0 +1,24 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-30T09:21:09.141404+05:30",
+  "stocks": [
+    {
+      "ticker": "TBOTEK.NS",
+      "alert_price": 1522.0,
+      "alert_pct_move": 2.796165412449012,
+      "alert_relative_volume": 7.15515520511029
+    },
+    {
+      "ticker": "IRCTC.NS",
+      "alert_price": 427.95001220703125,
+      "alert_pct_move": 1.0269136073743608,
+      "alert_relative_volume": 6.2016159278405585
+    },
+    {
+      "ticker": "TRENT.NS",
+      "alert_price": 3338.699951171875,
+      "alert_pct_move": 2.2886014452167585,
+      "alert_relative_volume": 3.6135048825395915
+    }
+  ]
+}
