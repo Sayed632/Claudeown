@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-30T09:21:08.824345+05:30",
+  "stocks": [
+    {
+      "ticker": "IKS.NS",
+      "alert_price": 1472.300048828125,
+      "alert_pct_move": 3.109463103502783,
+      "alert_relative_volume": 6.140008055267325
+    },
+    {
+      "ticker": "OFSS.NS",
+      "alert_price": 9213.0,
+      "alert_pct_move": 2.2417045832870937,
+      "alert_relative_volume": 3.8457787854408934
+    },
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4569.0,
+      "alert_pct_move": 1.5897720956086714,
+      "alert_relative_volume": 3.2077607760798337
+    }
+  ]
+}
