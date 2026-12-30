@@ -1,0 +1,30 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-30T09:26:08.195266+05:30",
+  "stocks": [
+    {
+      "ticker": "AMBUJACEM.NS",
+      "alert_price": 337.3999938964844,
+      "alert_pct_move": 3.148880342640277,
+      "alert_relative_volume": 10.971096475003858
+    },
+    {
+      "ticker": "JKCEMENT.NS",
+      "alert_price": 5137.0,
+      "alert_pct_move": 2.9458917835671343,
+      "alert_relative_volume": 8.01961512808558
+    },
+    {
+      "ticker": "ACC.NS",
+      "alert_price": 1086.4000244140625,
+      "alert_pct_move": 2.413270588950106,
+      "alert_relative_volume": 6.297891296395835
+    },
+    {
+      "ticker": "DALBHARAT.NS",
+      "alert_price": 1369.5,
+      "alert_pct_move": 2.8925619834710745,
+      "alert_relative_volume": 4.505239118925461
+    }
+  ]
+}
