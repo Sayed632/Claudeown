@@ -1,0 +1,18 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-30T09:21:14.846048+05:30",
+  "stocks": [
+    {
+      "ticker": "LLOYDSME.NS",
+      "alert_price": 1593.5,
+      "alert_pct_move": 3.1191321846153652,
+      "alert_relative_volume": 4.899548757327267
+    },
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 366.75,
+      "alert_pct_move": -1.1855028880080098,
+      "alert_relative_volume": 3.883602836141508
+    }
+  ]
+}
