@@ -1,0 +1,66 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-30T09:21:20.086585+05:30",
+  "stocks": [
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 148.9499969482422,
+      "alert_pct_move": 2.6391964993947794,
+      "alert_relative_volume": 21.01510497254125
+    },
+    {
+      "ticker": "IRFC.NS",
+      "alert_price": 76.5,
+      "alert_pct_move": 1.431983369497595,
+      "alert_relative_volume": 12.033584833885667
+    },
+    {
+      "ticker": "ABCAPITAL.NS",
+      "alert_price": 414.95001220703125,
+      "alert_pct_move": 2.9014289416072536,
+      "alert_relative_volume": 9.518305565303303
+    },
+    {
+      "ticker": "BAJAJFINSV.NS",
+      "alert_price": 1859.800048828125,
+      "alert_pct_move": 2.530460543374733,
+      "alert_relative_volume": 9.035802565027673
+    },
+    {
+      "ticker": "ABSLAMC.NS",
+      "alert_price": 908.4000244140625,
+      "alert_pct_move": 3.882441732872134,
+      "alert_relative_volume": 5.324424654587358
+    },
+    {
+      "ticker": "JIOFIN.NS",
+      "alert_price": 204.1300048828125,
+      "alert_pct_move": 1.2499401144942752,
+      "alert_relative_volume": 4.6117656998317305
+    },
+    {
+      "ticker": "RECLTD.NS",
+      "alert_price": 283.1000061035156,
+      "alert_pct_move": 1.2880164949966457,
+      "alert_relative_volume": 4.610639525894936
+    },
+    {
+      "ticker": "360ONE.NS",
+      "alert_price": 1299.0999755859375,
+      "alert_pct_move": 2.2913366603100394,
+      "alert_relative_volume": 4.338474694678236
+    },
+    {
+      "ticker": "APTUS.NS",
+      "alert_price": 165.02999877929688,
+      "alert_pct_move": 2.071997931267495,
+      "alert_relative_volume": 4.325907483130027
+    },
+    {
+      "ticker": "IDFCFIRSTB.NS",
+      "alert_price": 80.94000244140625,
+      "alert_pct_move": 2.0680949893255827,
+      "alert_relative_volume": 3.201641039992516
+    }
+  ]
+}
