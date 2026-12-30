@@ -1,0 +1,12 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-30T09:21:11.363869+05:30",
+  "stocks": [
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5410.5,
+      "alert_pct_move": 2.0849056603773586,
+      "alert_relative_volume": 3.5255504678577494
+    }
+  ]
+}
