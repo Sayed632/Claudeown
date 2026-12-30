@@ -1,0 +1,18 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-30T09:21:10.279586+05:30",
+  "stocks": [
+    {
+      "ticker": "DIXON.NS",
+      "alert_price": 10908.0,
+      "alert_pct_move": -10.0,
+      "alert_relative_volume": 45.026652022135764
+    },
+    {
+      "ticker": "AMBER.NS",
+      "alert_price": 6290.5,
+      "alert_pct_move": -1.526299311208516,
+      "alert_relative_volume": 3.2566368855742094
+    }
+  ]
+}
