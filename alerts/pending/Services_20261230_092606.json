@@ -1,0 +1,18 @@
+{
+  "sector": "Services",
+  "alert_time": "2026-12-30T09:26:06.038121+05:30",
+  "stocks": [
+    {
+      "ticker": "INDIGO.NS",
+      "alert_price": 5427.0,
+      "alert_pct_move": 2.3962264150943398,
+      "alert_relative_volume": 3.3287527560047447
+    },
+    {
+      "ticker": "JSWINFRA.NS",
+      "alert_price": 334.20001220703125,
+      "alert_pct_move": 2.973355346486186,
+      "alert_relative_volume": 3.202216104115536
+    }
+  ]
+}
