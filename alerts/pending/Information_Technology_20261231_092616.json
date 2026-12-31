@@ -1,0 +1,12 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-31T09:26:16.864125+05:30",
+  "stocks": [
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 341.54998779296875,
+      "alert_pct_move": -3.7616247768686897,
+      "alert_relative_volume": 5.573389247462602
+    }
+  ]
+}
