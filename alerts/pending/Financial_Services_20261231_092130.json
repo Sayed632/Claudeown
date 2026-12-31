@@ -1,0 +1,36 @@
+{
+  "sector": "Financial Services",
+  "alert_time": "2026-12-31T09:21:30.403585+05:30",
+  "stocks": [
+    {
+      "ticker": "YESBANK.NS",
+      "alert_price": 20.510000228881836,
+      "alert_pct_move": -6.857403258361194,
+      "alert_relative_volume": 15.441702662561323
+    },
+    {
+      "ticker": "BAJFINANCE.NS",
+      "alert_price": 1091.199951171875,
+      "alert_pct_move": -2.1696317655094357,
+      "alert_relative_volume": 4.379774005294754
+    },
+    {
+      "ticker": "AUBANK.NS",
+      "alert_price": 952.2000122070312,
+      "alert_pct_move": -2.7176109437757576,
+      "alert_relative_volume": 3.8383661793852557
+    },
+    {
+      "ticker": "ABCAPITAL.NS",
+      "alert_price": 399.1499938964844,
+      "alert_pct_move": -1.0167405092413204,
+      "alert_relative_volume": 3.6711034859508995
+    },
+    {
+      "ticker": "BANDHANBNK.NS",
+      "alert_price": 147.11000061035156,
+      "alert_pct_move": -1.268455966207005,
+      "alert_relative_volume": 3.0576952268883266
+    }
+  ]
+}

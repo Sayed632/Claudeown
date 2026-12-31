@@ -1,38 +1,17 @@
 {
-  "BANDHANBNK.NS": {
-    "date": "2026-12-30"
+  "YESBANK.NS": {
+    "date": "2026-12-31"
   },
-  "IRFC.NS": {
-    "date": "2026-12-30"
+  "BAJFINANCE.NS": {
+    "date": "2026-12-31"
+  },
+  "AUBANK.NS": {
+    "date": "2026-12-31"
   },
   "ABCAPITAL.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
-  "BAJAJFINSV.NS": {
-    "date": "2026-12-30"
-  },
-  "ABSLAMC.NS": {
-    "date": "2026-12-30"
-  },
-  "JIOFIN.NS": {
-    "date": "2026-12-30"
-  },
-  "RECLTD.NS": {
-    "date": "2026-12-30"
-  },
-  "360ONE.NS": {
-    "date": "2026-12-30"
-  },
-  "APTUS.NS": {
-    "date": "2026-12-30"
-  },
-  "IDFCFIRSTB.NS": {
-    "date": "2026-12-30"
-  },
-  "CAMS.NS": {
-    "date": "2026-12-30"
-  },
-  "MOTILALOFS.NS": {
-    "date": "2026-12-30"
+  "BANDHANBNK.NS": {
+    "date": "2026-12-31"
   }
 }
