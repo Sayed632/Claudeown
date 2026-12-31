@@ -1,17 +1,11 @@
 {
-  "IKS.NS": {
-    "date": "2026-12-30"
+  "NEWGEN.NS": {
+    "date": "2026-12-31"
   },
-  "OFSS.NS": {
-    "date": "2026-12-30"
-  },
-  "LTTS.NS": {
-    "date": "2026-12-30"
-  },
-  "LATENTVIEW.NS": {
-    "date": "2026-12-30"
+  "NETWEB.NS": {
+    "date": "2026-12-31"
   },
   "SONATSOFTW.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 }

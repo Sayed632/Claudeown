@@ -1,0 +1,24 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2026-12-31T09:21:14.075534+05:30",
+  "stocks": [
+    {
+      "ticker": "NEWGEN.NS",
+      "alert_price": 344.6499938964844,
+      "alert_pct_move": -2.8881375531918647,
+      "alert_relative_volume": 7.316313128341289
+    },
+    {
+      "ticker": "NETWEB.NS",
+      "alert_price": 3986.800048828125,
+      "alert_pct_move": 1.1775491735439387,
+      "alert_relative_volume": 4.838959608468101
+    },
+    {
+      "ticker": "SONATSOFTW.NS",
+      "alert_price": 193.97000122070312,
+      "alert_pct_move": 1.800151178456005,
+      "alert_relative_volume": 3.668107917325423
+    }
+  ]
+}
