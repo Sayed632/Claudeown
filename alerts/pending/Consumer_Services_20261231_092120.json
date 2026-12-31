@@ -1,0 +1,12 @@
+{
+  "sector": "Consumer Services",
+  "alert_time": "2026-12-31T09:21:20.084315+05:30",
+  "stocks": [
+    {
+      "ticker": "TBOTEK.NS",
+      "alert_price": 1526.0,
+      "alert_pct_move": -3.2769191083180047,
+      "alert_relative_volume": 17.32333900316625
+    }
+  ]
+}
