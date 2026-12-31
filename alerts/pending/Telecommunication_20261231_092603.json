@@ -1,0 +1,18 @@
+{
+  "sector": "Telecommunication",
+  "alert_time": "2026-12-31T09:26:03.726858+05:30",
+  "stocks": [
+    {
+      "ticker": "TEJASNET.NS",
+      "alert_price": 398.3999938964844,
+      "alert_pct_move": 3.158980140817046,
+      "alert_relative_volume": 24.387239729013015
+    },
+    {
+      "ticker": "HFCL.NS",
+      "alert_price": 160.5,
+      "alert_pct_move": -3.8864634287527697,
+      "alert_relative_volume": 3.4256014493300038
+    }
+  ]
+}
