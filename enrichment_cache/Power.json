@@ -1,14 +1,17 @@
 {
+  "RELINFRA.NS": {
+    "date": "2026-12-31"
+  },
+  "ADANIPOWER.NS": {
+    "date": "2026-12-31"
+  },
+  "RPOWER.NS": {
+    "date": "2026-12-31"
+  },
   "JPPOWER.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
-  "TATAPOWER.NS": {
-    "date": "2026-12-30"
-  },
-  "TORNTPOWER.NS": {
-    "date": "2026-12-30"
-  },
-  "ACMESOLAR.NS": {
-    "date": "2026-12-30"
+  "NAVA.NS": {
+    "date": "2026-12-31"
   }
 }

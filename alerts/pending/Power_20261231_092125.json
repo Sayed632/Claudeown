@@ -1,0 +1,36 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-31T09:21:25.999417+05:30",
+  "stocks": [
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 50.0,
+      "alert_pct_move": -2.931466454546485,
+      "alert_relative_volume": 11.590195976706752
+    },
+    {
+      "ticker": "ADANIPOWER.NS",
+      "alert_price": 184.91000366210938,
+      "alert_pct_move": -1.0647353126598642,
+      "alert_relative_volume": 6.311483783961738
+    },
+    {
+      "ticker": "RPOWER.NS",
+      "alert_price": 14.369999885559082,
+      "alert_pct_move": 1.1971836519534642,
+      "alert_relative_volume": 6.0864587686093925
+    },
+    {
+      "ticker": "JPPOWER.NS",
+      "alert_price": 10.470000267028809,
+      "alert_pct_move": 1.8482542703598108,
+      "alert_relative_volume": 5.324573255443033
+    },
+    {
+      "ticker": "NAVA.NS",
+      "alert_price": 504.29998779296875,
+      "alert_pct_move": 1.0925090954739223,
+      "alert_relative_volume": 5.171450086108522
+    }
+  ]
+}
