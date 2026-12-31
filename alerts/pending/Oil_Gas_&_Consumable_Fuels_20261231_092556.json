@@ -1,0 +1,18 @@
+{
+  "sector": "Oil Gas & Consumable Fuels",
+  "alert_time": "2026-12-31T09:25:56.880632+05:30",
+  "stocks": [
+    {
+      "ticker": "ATGL.NS",
+      "alert_price": 446.6000061035156,
+      "alert_pct_move": -7.267441768361826,
+      "alert_relative_volume": 6.679069228339378
+    },
+    {
+      "ticker": "PETRONET.NS",
+      "alert_price": 331.70001220703125,
+      "alert_pct_move": -1.0146206608644717,
+      "alert_relative_volume": 3.4857443285608216
+    }
+  ]
+}
