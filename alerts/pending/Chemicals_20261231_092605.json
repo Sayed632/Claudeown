@@ -1,0 +1,18 @@
+{
+  "sector": "Chemicals",
+  "alert_time": "2026-12-31T09:26:05.269346+05:30",
+  "stocks": [
+    {
+      "ticker": "FLUOROCHEM.NS",
+      "alert_price": 5490.89990234375,
+      "alert_pct_move": 4.506952670984166,
+      "alert_relative_volume": 5.901156825257822
+    },
+    {
+      "ticker": "CHAMBLFERT.NS",
+      "alert_price": 317.3500061035156,
+      "alert_pct_move": -4.7711909666869845,
+      "alert_relative_volume": 4.99871495407721
+    }
+  ]
+}
