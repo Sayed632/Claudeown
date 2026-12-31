@@ -1,0 +1,42 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2026-12-31T09:21:16.388872+05:30",
+  "stocks": [
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 377.25,
+      "alert_pct_move": 8.389602997027069,
+      "alert_relative_volume": 59.93472264913612
+    },
+    {
+      "ticker": "VEDL.NS",
+      "alert_price": 227.7100067138672,
+      "alert_pct_move": 4.74723186586023,
+      "alert_relative_volume": 15.46152819904433
+    },
+    {
+      "ticker": "NATIONALUM.NS",
+      "alert_price": 286.29998779296875,
+      "alert_pct_move": 5.470611500511418,
+      "alert_relative_volume": 11.178541521079568
+    },
+    {
+      "ticker": "HINDALCO.NS",
+      "alert_price": 910.0499877929688,
+      "alert_pct_move": 3.999771497429102,
+      "alert_relative_volume": 6.14959656330174
+    },
+    {
+      "ticker": "SAIL.NS",
+      "alert_price": 146.22000122070312,
+      "alert_pct_move": 4.0711752460520465,
+      "alert_relative_volume": 4.330989105799838
+    },
+    {
+      "ticker": "HINDZINC.NS",
+      "alert_price": 531.5,
+      "alert_pct_move": 1.7322208022807952,
+      "alert_relative_volume": 3.7722044158429258
+    }
+  ]
+}

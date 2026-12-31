@@ -1,8 +1,20 @@
 {
-  "LLOYDSME.NS": {
-    "date": "2026-12-30"
-  },
   "HINDCOPPER.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  "VEDL.NS": {
+    "date": "2026-12-31"
+  },
+  "NATIONALUM.NS": {
+    "date": "2026-12-31"
+  },
+  "HINDALCO.NS": {
+    "date": "2026-12-31"
+  },
+  "SAIL.NS": {
+    "date": "2026-12-31"
+  },
+  "HINDZINC.NS": {
+    "date": "2026-12-31"
   }
 }
