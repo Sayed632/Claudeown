@@ -1,0 +1,12 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-31T09:21:26.474635+05:30",
+  "stocks": [
+    {
+      "ticker": "CAPLIPOINT.NS",
+      "alert_price": 1983.9000244140625,
+      "alert_pct_move": -2.649786513228297,
+      "alert_relative_volume": 3.564749504963309
+    }
+  ]
+}
