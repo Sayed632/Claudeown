@@ -1,0 +1,18 @@
+{
+  "sector": "Healthcare",
+  "alert_time": "2026-12-31T09:26:09.443013+05:30",
+  "stocks": [
+    {
+      "ticker": "WOCKPHARMA.NS",
+      "alert_price": 2233.5,
+      "alert_pct_move": -3.441273368882948,
+      "alert_relative_volume": 3.2684685648914122
+    },
+    {
+      "ticker": "CAPLIPOINT.NS",
+      "alert_price": 1984.0,
+      "alert_pct_move": -2.644880699167755,
+      "alert_relative_volume": 3.188839290441527
+    }
+  ]
+}
