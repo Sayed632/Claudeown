@@ -1,0 +1,24 @@
+{
+  "sector": "Automobile and Auto Components",
+  "alert_time": "2026-12-31T09:21:21.285587+05:30",
+  "stocks": [
+    {
+      "ticker": "MSUMI.NS",
+      "alert_price": 38.5099983215332,
+      "alert_pct_move": -5.774408299556881,
+      "alert_relative_volume": 11.162009906659298
+    },
+    {
+      "ticker": "TMPV.NS",
+      "alert_price": 243.3000030517578,
+      "alert_pct_move": -2.4654215160244815,
+      "alert_relative_volume": 4.041666975826902
+    },
+    {
+      "ticker": "ATHERENERG.NS",
+      "alert_price": 2063.89990234375,
+      "alert_pct_move": -1.7190522693452381,
+      "alert_relative_volume": 3.7947692466995298
+    }
+  ]
+}
