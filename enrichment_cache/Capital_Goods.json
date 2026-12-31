@@ -1,38 +1,38 @@
 {
-  "KIRLOSBROS.NS": {
-    "date": "2026-12-30"
+  "POLYCAB.NS": {
+    "date": "2026-12-31"
   },
-  "KAYNES.NS": {
-    "date": "2026-12-30"
+  "RRKABEL.NS": {
+    "date": "2026-12-31"
   },
-  "JYOTICNC.NS": {
-    "date": "2026-12-30"
-  },
-  "INOXWIND.NS": {
-    "date": "2026-12-30"
-  },
-  "THERMAX.NS": {
-    "date": "2026-12-30"
-  },
-  "HBLENGINE.NS": {
-    "date": "2026-12-30"
-  },
-  "KIRLOSENG.NS": {
-    "date": "2026-12-30"
-  },
-  "RHIM.NS": {
-    "date": "2026-12-30"
-  },
-  "MAZDOCK.NS": {
-    "date": "2026-12-30"
-  },
-  "SHYAMMETL.NS": {
-    "date": "2026-12-30"
+  "KEI.NS": {
+    "date": "2026-12-31"
   },
   "FINCABLES.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
-  "HONAUT.NS": {
-    "date": "2026-12-30"
+  "KAYNES.NS": {
+    "date": "2026-12-31"
+  },
+  "SYRMA.NS": {
+    "date": "2026-12-31"
+  },
+  "FINPIPE.NS": {
+    "date": "2026-12-31"
+  },
+  "MAZDOCK.NS": {
+    "date": "2026-12-31"
+  },
+  "POWERINDIA.NS": {
+    "date": "2026-12-31"
+  },
+  "TARIL.NS": {
+    "date": "2026-12-31"
+  },
+  "CUMMINSIND.NS": {
+    "date": "2026-12-31"
+  },
+  "GVT&D.NS": {
+    "date": "2026-12-31"
   }
 }

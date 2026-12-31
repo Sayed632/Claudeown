@@ -1,0 +1,78 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2026-12-31T09:21:29.636815+05:30",
+  "stocks": [
+    {
+      "ticker": "POLYCAB.NS",
+      "alert_price": 7254.0,
+      "alert_pct_move": 7.474627750203719,
+      "alert_relative_volume": 36.14381398629968
+    },
+    {
+      "ticker": "RRKABEL.NS",
+      "alert_price": 1542.9000244140625,
+      "alert_pct_move": 3.439263185022048,
+      "alert_relative_volume": 27.4094125888651
+    },
+    {
+      "ticker": "KEI.NS",
+      "alert_price": 3645.699951171875,
+      "alert_pct_move": 5.540917107322006,
+      "alert_relative_volume": 19.12031472573394
+    },
+    {
+      "ticker": "FINCABLES.NS",
+      "alert_price": 970.0,
+      "alert_pct_move": 3.698949613306995,
+      "alert_relative_volume": 16.03970814548948
+    },
+    {
+      "ticker": "KAYNES.NS",
+      "alert_price": 2362.199951171875,
+      "alert_pct_move": 1.4690700675204038,
+      "alert_relative_volume": 5.253720822181142
+    },
+    {
+      "ticker": "SYRMA.NS",
+      "alert_price": 1634.199951171875,
+      "alert_pct_move": -4.376831411827092,
+      "alert_relative_volume": 4.668688552274071
+    },
+    {
+      "ticker": "FINPIPE.NS",
+      "alert_price": 123.8499984741211,
+      "alert_pct_move": -3.55863553962372,
+      "alert_relative_volume": 3.951232301106832
+    },
+    {
+      "ticker": "MAZDOCK.NS",
+      "alert_price": 1830.9000244140625,
+      "alert_pct_move": -2.430054654193312,
+      "alert_relative_volume": 3.775052195754581
+    },
+    {
+      "ticker": "POWERINDIA.NS",
+      "alert_price": 29285.0,
+      "alert_pct_move": -4.2973856209150325,
+      "alert_relative_volume": 3.740569883545701
+    },
+    {
+      "ticker": "TARIL.NS",
+      "alert_price": 257.5,
+      "alert_pct_move": 1.27826941986234,
+      "alert_relative_volume": 3.728283501009236
+    },
+    {
+      "ticker": "CUMMINSIND.NS",
+      "alert_price": 4138.2998046875,
+      "alert_pct_move": -4.436082163041786,
+      "alert_relative_volume": 3.4515239563222915
+    },
+    {
+      "ticker": "GVT&D.NS",
+      "alert_price": 3916.0,
+      "alert_pct_move": 1.5902677148577817,
+      "alert_relative_volume": 3.445907042861357
+    }
+  ]
+}
