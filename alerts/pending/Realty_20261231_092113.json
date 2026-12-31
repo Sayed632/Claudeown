@@ -1,0 +1,18 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-31T09:21:13.835397+05:30",
+  "stocks": [
+    {
+      "ticker": "PHOENIXLTD.NS",
+      "alert_price": 2428.5,
+      "alert_pct_move": 1.0906194330161088,
+      "alert_relative_volume": 5.623662503598437
+    },
+    {
+      "ticker": "LODHA.NS",
+      "alert_price": 1207.300048828125,
+      "alert_pct_move": -1.0490883545559861,
+      "alert_relative_volume": 3.013951542495633
+    }
+  ]
+}
