@@ -1,8 +1,17 @@
 {
-  "DIXON.NS": {
-    "date": "2026-12-30"
+  "HAVELLS.NS": {
+    "date": "2026-12-31"
+  },
+  "VOLTAS.NS": {
+    "date": "2026-12-31"
+  },
+  "BLUESTARCO.NS": {
+    "date": "2026-12-31"
   },
   "AMBER.NS": {
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  "PGEL.NS": {
+    "date": "2026-12-31"
   }
 }

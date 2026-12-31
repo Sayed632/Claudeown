@@ -1,0 +1,36 @@
+{
+  "sector": "Consumer Durables",
+  "alert_time": "2026-12-31T09:21:13.541763+05:30",
+  "stocks": [
+    {
+      "ticker": "HAVELLS.NS",
+      "alert_price": 1040.300048828125,
+      "alert_pct_move": 2.492615648091133,
+      "alert_relative_volume": 8.893383913119512
+    },
+    {
+      "ticker": "VOLTAS.NS",
+      "alert_price": 1054.5999755859375,
+      "alert_pct_move": -4.973875546363068,
+      "alert_relative_volume": 6.363629555012151
+    },
+    {
+      "ticker": "BLUESTARCO.NS",
+      "alert_price": 1535.699951171875,
+      "alert_pct_move": -6.3597590748856705,
+      "alert_relative_volume": 4.7732215319863815
+    },
+    {
+      "ticker": "AMBER.NS",
+      "alert_price": 5988.0,
+      "alert_pct_move": -1.6748768472906401,
+      "alert_relative_volume": 3.88194911081728
+    },
+    {
+      "ticker": "PGEL.NS",
+      "alert_price": 506.3500061035156,
+      "alert_pct_move": -7.091741999354931,
+      "alert_relative_volume": 3.0059059737022547
+    }
+  ]
+}
