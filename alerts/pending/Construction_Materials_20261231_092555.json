@@ -1,0 +1,18 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-31T09:25:55.557262+05:30",
+  "stocks": [
+    {
+      "ticker": "ULTRACEMCO.NS",
+      "alert_price": 11585.0,
+      "alert_pct_move": -1.1096884336320956,
+      "alert_relative_volume": 3.4396984907909514
+    },
+    {
+      "ticker": "INDIACEM.NS",
+      "alert_price": 236.3000030517578,
+      "alert_pct_move": -1.5621745271094425,
+      "alert_relative_volume": 3.3776410062826274
+    }
+  ]
+}
