@@ -1,0 +1,18 @@
+{
+  "sector": "Power",
+  "alert_time": "2026-12-31T09:26:04.284558+05:30",
+  "stocks": [
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 49.560001373291016,
+      "alert_pct_move": -3.7856668836795753,
+      "alert_relative_volume": 8.295361826826777
+    },
+    {
+      "ticker": "ADANIPOWER.NS",
+      "alert_price": 183.9600067138672,
+      "alert_pct_move": -1.5730269013521296,
+      "alert_relative_volume": 5.595943155104752
+    }
+  ]
+}
