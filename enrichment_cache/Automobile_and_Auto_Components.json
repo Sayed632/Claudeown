@@ -1,8 +1,11 @@
 {
-  "CRAFTSMAN.NS": {
-    "date": "2026-12-30"
+  "MSUMI.NS": {
+    "date": "2026-12-31"
   },
-  "MRF.NS": {
-    "date": "2026-12-30"
+  "TMPV.NS": {
+    "date": "2026-12-31"
+  },
+  "ATHERENERG.NS": {
+    "date": "2026-12-31"
   }
 }
