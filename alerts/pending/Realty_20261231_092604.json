@@ -1,0 +1,12 @@
+{
+  "sector": "Realty",
+  "alert_time": "2026-12-31T09:26:04.555768+05:30",
+  "stocks": [
+    {
+      "ticker": "PHOENIXLTD.NS",
+      "alert_price": 2429.0,
+      "alert_pct_move": 1.111432819763693,
+      "alert_relative_volume": 3.8552792368039754
+    }
+  ]
+}
