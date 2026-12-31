@@ -1,0 +1,18 @@
+{
+  "sector": "Construction Materials",
+  "alert_time": "2026-12-31T09:21:12.809375+05:30",
+  "stocks": [
+    {
+      "ticker": "SHREECEM.NS",
+      "alert_price": 21990.0,
+      "alert_pct_move": -1.566696508504924,
+      "alert_relative_volume": 3.754694127719189
+    },
+    {
+      "ticker": "GRASIM.NS",
+      "alert_price": 3104.0,
+      "alert_pct_move": -2.2670025188916876,
+      "alert_relative_volume": 3.3756061527983907
+    }
+  ]
+}
