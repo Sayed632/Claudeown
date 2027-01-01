@@ -1,0 +1,18 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2027-01-01T09:21:18.858625+05:30",
+  "stocks": [
+    {
+      "ticker": "KEI.NS",
+      "alert_price": 3710.39990234375,
+      "alert_pct_move": 7.413943487697519,
+      "alert_relative_volume": 4.027858452088137
+    },
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 410.25,
+      "alert_pct_move": 3.729456384323641,
+      "alert_relative_volume": 4.009836362023754
+    }
+  ]
+}
