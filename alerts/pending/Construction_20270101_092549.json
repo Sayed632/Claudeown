@@ -1,0 +1,18 @@
+{
+  "sector": "Construction",
+  "alert_time": "2027-01-01T09:25:49.529598+05:30",
+  "stocks": [
+    {
+      "ticker": "KPIL.NS",
+      "alert_price": 1261.5,
+      "alert_pct_move": -1.1286169871088052,
+      "alert_relative_volume": 9.798235042434005
+    },
+    {
+      "ticker": "RVNL.NS",
+      "alert_price": 171.8699951171875,
+      "alert_pct_move": -1.167336889330342,
+      "alert_relative_volume": 4.270857128291095
+    }
+  ]
+}
