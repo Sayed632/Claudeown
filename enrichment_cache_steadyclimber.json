@@ -1,32 +1,32 @@
 {
-  "CYIENT.NS": {
-    "date": "2026-12-31"
+  "FORCEMOT.NS": {
+    "date": "2027-01-01"
   },
   "DIVISLAB.NS": {
-    "date": "2026-12-31"
-  },
-  "FORCEMOT.NS": {
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "LAURUSLABS.NS": {
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "ATHERENERG.NS": {
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "APLLTD.NS": {
-    "date": "2026-12-31"
-  },
-  "MOTILALOFS.NS": {
-    "date": "2026-12-31"
-  },
-  "ANGELONE.NS": {
-    "date": "2026-12-31"
-  },
-  "KOTAKBANK.NS": {
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   "INDGN.NS": {
-    "date": "2026-12-31"
+    "date": "2027-01-01"
+  },
+  "SONACOMS.NS": {
+    "date": "2027-01-01"
+  },
+  "GLAND.NS": {
+    "date": "2027-01-01"
+  },
+  "MANKIND.NS": {
+    "date": "2027-01-01"
+  },
+  "AUROPHARMA.NS": {
+    "date": "2027-01-01"
   }
 }
