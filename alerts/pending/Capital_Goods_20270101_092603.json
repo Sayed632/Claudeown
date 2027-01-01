@@ -1,0 +1,24 @@
+{
+  "sector": "Capital Goods",
+  "alert_time": "2027-01-01T09:26:03.725618+05:30",
+  "stocks": [
+    {
+      "ticker": "ELECON.NS",
+      "alert_price": 409.54998779296875,
+      "alert_pct_move": 3.5524621474004423,
+      "alert_relative_volume": 11.02904661475527
+    },
+    {
+      "ticker": "WAAREEENER.NS",
+      "alert_price": 1853.9000244140625,
+      "alert_pct_move": 1.5279312384481107,
+      "alert_relative_volume": 3.7398978575544604
+    },
+    {
+      "ticker": "KEI.NS",
+      "alert_price": 3690.10009765625,
+      "alert_pct_move": 6.826275815504807,
+      "alert_relative_volume": 3.261921693648913
+    }
+  ]
+}
