@@ -1,11 +1,8 @@
 {
-  "MSUMI.NS": {
-    "date": "2026-12-31"
+  "JBMA.NS": {
+    "date": "2027-01-01"
   },
-  "TMPV.NS": {
-    "date": "2026-12-31"
-  },
-  "ATHERENERG.NS": {
-    "date": "2026-12-31"
+  "OLECTRA.NS": {
+    "date": "2027-01-01"
   }
 }
