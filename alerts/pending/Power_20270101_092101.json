@@ -1,0 +1,18 @@
+{
+  "sector": "Power",
+  "alert_time": "2027-01-01T09:21:01.465987+05:30",
+  "stocks": [
+    {
+      "ticker": "RELINFRA.NS",
+      "alert_price": 48.5,
+      "alert_pct_move": -3.9223446121065706,
+      "alert_relative_volume": 5.831419670904474
+    },
+    {
+      "ticker": "NLCINDIA.NS",
+      "alert_price": 211.36000061035156,
+      "alert_pct_move": 1.2939695681278667,
+      "alert_relative_volume": 4.261912267085601
+    }
+  ]
+}
