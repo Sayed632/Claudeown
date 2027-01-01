@@ -1,0 +1,12 @@
+{
+  "sector": "Construction",
+  "alert_time": "2027-01-01T09:21:04.911608+05:30",
+  "stocks": [
+    {
+      "ticker": "NCC.NS",
+      "alert_price": 107.91000366210938,
+      "alert_pct_move": 1.0298718553122188,
+      "alert_relative_volume": 72.28130938713755
+    }
+  ]
+}
