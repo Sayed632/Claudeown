@@ -1,0 +1,12 @@
+{
+  "sector": "Metals & Mining",
+  "alert_time": "2027-01-01T09:26:13.324224+05:30",
+  "stocks": [
+    {
+      "ticker": "HINDCOPPER.NS",
+      "alert_price": 365.20001220703125,
+      "alert_pct_move": -1.854338560415085,
+      "alert_relative_volume": 5.0135575838837285
+    }
+  ]
+}
