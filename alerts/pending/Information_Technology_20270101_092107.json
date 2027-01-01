@@ -1,0 +1,12 @@
+{
+  "sector": "Information Technology",
+  "alert_time": "2027-01-01T09:21:07.411721+05:30",
+  "stocks": [
+    {
+      "ticker": "LTTS.NS",
+      "alert_price": 4395.60009765625,
+      "alert_pct_move": -1.224691553088968,
+      "alert_relative_volume": 3.1687355143519347
+    }
+  ]
+}

@@ -1,11 +1,5 @@
 {
-  "NEWGEN.NS": {
-    "date": "2026-12-31"
-  },
-  "NETWEB.NS": {
-    "date": "2026-12-31"
-  },
-  "SONATSOFTW.NS": {
-    "date": "2026-12-31"
+  "LTTS.NS": {
+    "date": "2027-01-01"
   }
 }
